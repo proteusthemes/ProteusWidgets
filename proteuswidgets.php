@@ -17,6 +17,7 @@ class ProteusWidgets {
 	function __construct() {
 		add_action( 'admin_enqueue_scripts', array( $this, 'admin_enqueue_js_css' ), 20 );
 		add_action( 'after_setup_theme', array( $this, 'after_theme_setup' ), 11 );
+		add_filter( 'siteorigin_panels_data_pre_save', array( $this, 'unique_widget_ids' ) );
 	}
 
 
@@ -54,5 +55,70 @@ class ProteusWidgets {
 		add_image_size( 'pw-page-box', $page_box_image_size['width'], $page_box_image_size['height'], $page_box_image_size['crop'] );
 		add_image_size( 'pw-inline', $inline_image_size['width'], $inline_image_size['height'], $inline_image_size['crop'] );
 		add_image_size( 'pw-latest-news', $latest_news_image_size['width'], $latest_news_image_size['height'], $latest_news_image_size['crop'] );
+	}
+
+	/**
+	 * Give every widget in a saved Page Builder layout, nested layouts included, its own widget_id
+	 * @see siteorigin_panels_data_pre_save
+	 * @param array $panels_data
+	 * @return array
+	 */
+	public static function unique_widget_ids( $panels_data ) {
+		if ( ! is_array( $panels_data ) || ! isset( $panels_data['widgets'] ) || ! is_array( $panels_data['widgets'] ) ) {
+			return $panels_data;
+		}
+
+		$seen                   = array();
+		$panels_data['widgets'] = self::unique_widget_list_ids( $panels_data['widgets'], $seen );
+
+		return $panels_data;
+	}
+
+	/**
+	 * Replace missing and repeated widget_ids in a list of widgets and in the layouts they hold
+	 */
+	private static function unique_widget_list_ids( $widgets, &$seen ) {
+		foreach ( $widgets as $index => $widget ) {
+			if ( ! is_array( $widget ) ) {
+				continue;
+			}
+
+			if ( isset( $widget['panels_info'] ) && is_array( $widget['panels_info'] ) ) {
+				$id = isset( $widget['panels_info']['widget_id'] ) ? $widget['panels_info']['widget_id'] : '';
+
+				if ( '' === $id || isset( $seen[ $id ] ) ) {
+					$id                                 = wp_generate_uuid4();
+					$widget['panels_info']['widget_id'] = $id;
+				}
+
+				$seen[ $id ] = true;
+			}
+
+			$widgets[ $index ] = self::unique_nested_widget_ids( $widget, $seen );
+		}
+
+		return $widgets;
+	}
+
+	/**
+	 * Find the layouts held at any depth in a widget's values, the way WPML does
+	 */
+	private static function unique_nested_widget_ids( $values, &$seen ) {
+		foreach ( $values as $key => $value ) {
+			if ( 'panels_info' === $key || ! is_array( $value ) ) {
+				continue;
+			}
+
+			if ( isset( $value['widgets'], $value['grids'] ) && is_array( $value['widgets'] ) ) {
+				$value['widgets'] = self::unique_widget_list_ids( $value['widgets'], $seen );
+			}
+			else {
+				$value = self::unique_nested_widget_ids( $value, $seen );
+			}
+
+			$values[ $key ] = $value;
+		}
+
+		return $values;
 	}
 }
