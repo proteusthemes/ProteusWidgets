@@ -44,6 +44,7 @@ if ( ! class_exists( 'PW_Featured_Page' ) ) {
 
 			// Prepare data for mustache template
 			$page_id            = absint( $instance['page_id'] );
+			$page_id            = absint( apply_filters( 'wpml_object_id', $page_id, 'page', true ) );
 			$instance['layout'] = sanitize_key( $instance['layout'] );
 			$thumbnail_size     = 'inline' === $instance['layout'] ? 'thumbnail' : 'page-box';
 

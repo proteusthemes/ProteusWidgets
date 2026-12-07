@@ -39,6 +39,7 @@ if ( ! class_exists( 'PW_Icon_Box' ) ) {
 			) );
 
 			// Prepare data for mustache template
+			$instance['title']    = apply_filters( 'wpml_translate_single_string', $instance['title'], 'Widgets', 'widget title - ' . md5( $instance['title'] ) );
 			$instance['btn_link'] = esc_url( $instance['btn_link'] );
 			$instance['target']   = ! empty ( $instance['new_tab'] ) ? '_blank' : '_self';
 			$instance['icon']     = sanitize_html_class( $instance['icon'] );
