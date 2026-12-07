@@ -39,7 +39,7 @@ if ( ! class_exists( 'PW_Banner' ) ) {
 
 			// Prepare data for mustache template
 			$instance['link']    = esc_url( $instance['link'] );
-			$instance['title']   = esc_html( $instance['title'] );
+			$instance['title']   = esc_html( apply_filters( 'widget_title', $instance['title'], $instance, $this->id_base ) );
 			$instance['content'] = esc_html( $instance['content'] );
 
 			// Mustache widget-banner template rendering
