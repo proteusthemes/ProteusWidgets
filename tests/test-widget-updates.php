@@ -161,6 +161,34 @@ class WidgetUpdatesTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'href=""', $this->render_skype( 'javascript:alert(1)' ) );
 	}
 
+	function test_skype_title_uses_the_wpml_string_translation() {
+		$translate = function ( $value, $domain, $name ) {
+			return 'Widgets' === $domain && 'widget title - ' . md5( 'Call' ) === $name ? '<strong>Llámenos</strong> hoy' : $value;
+		};
+		$this->assertStringContainsString( 'skype-button__title">Call</p>', $this->render_skype( 'skype:echo123?call' ) );
+		add_filter( 'wpml_translate_single_string', $translate, 10, 3 );
+		try {
+			$this->assertStringContainsString( 'skype-button__title"><strong>Llámenos</strong> hoy</p>', $this->render_skype( 'skype:echo123?call' ) );
+		}
+		finally {
+			remove_filter( 'wpml_translate_single_string', $translate, 10 );
+		}
+	}
+
+	function test_icon_box_title_uses_the_wpml_string_translation() {
+		$translate = function ( $value, $domain, $name ) {
+			return 'Widgets' === $domain && 'widget title - ' . md5( 'Free shipping on every order' ) === $name ? '<strong>Livraison gratuite</strong> sur toutes les commandes' : $value;
+		};
+		$this->assertStringContainsString( 'icon-box__title">Free shipping on every order</h4>', $this->render_widget( 'PW_Icon_Box', array( 'title' => 'Free shipping on every order' ) ) );
+		add_filter( 'wpml_translate_single_string', $translate, 10, 3 );
+		try {
+			$this->assertStringContainsString( 'icon-box__title"><strong>Livraison gratuite</strong> sur toutes les commandes</h4>', $this->render_widget( 'PW_Icon_Box', array( 'title' => 'Free shipping on every order' ) ) );
+		}
+		finally {
+			remove_filter( 'wpml_translate_single_string', $translate, 10 );
+		}
+	}
+
 	function render_featured_page( $page_id ) {
 		ob_start();
 		( new PW_Featured_Page() )->widget( array( 'before_widget' => '<div>', 'after_widget' => '</div>', 'before_title' => '', 'after_title' => '', 'widget_id' => 'fp-1' ), array( 'page_id' => $page_id, 'layout' => 'inline' ) );

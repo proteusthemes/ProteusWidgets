@@ -97,6 +97,8 @@ if ( ! class_exists( 'PW_Icon_Box' ) ) {
 				'new_tab'  => '',
 			) );
 
+			$instance['title'] = apply_filters( 'wpml_translate_single_string', $instance['title'], 'Widgets', 'widget title - ' . md5( $instance['title'] ) );
+
 			// Prepare data for template
 			$instance['target']   = ! empty ( $instance['new_tab'] ) ? '_blank' : '_self';
 
