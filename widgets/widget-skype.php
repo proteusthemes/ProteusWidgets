@@ -41,6 +41,8 @@ if ( ! class_exists( 'PW_Skype' ) ) {
 				'skype_username' => '',
 			) );
 
+			$instance['title'] = apply_filters( 'wpml_translate_single_string', $instance['title'], 'Widgets', 'widget title - ' . md5( $instance['title'] ) );
+
 			$instance['skype_username'] = esc_url_raw( $instance['skype_username'], self::allowed_protocols() );
 
 			// Prepare data for template

@@ -72,9 +72,7 @@ if ( ! class_exists( 'PW_Featured_Page' ) ) {
 				$page_id    = $translated ? (int) $translated : $page_id;
 			}
 
-			if ( function_exists( 'wpml_object_id' ) ) {
-				$page_id = wpml_object_id( $page_id, 'page', true );
-			}
+			$page_id = absint( apply_filters( 'wpml_object_id', $page_id, 'page', true ) );
 
 			$instance['layout']         = sanitize_key( $instance['layout'] );
 			$instance['read_more_text'] = empty( $instance['read_more_text'] ) ? esc_html__( 'Read more', 'proteuswidgets' ) : $instance['read_more_text'];

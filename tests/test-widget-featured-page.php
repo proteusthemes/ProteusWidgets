@@ -31,4 +31,22 @@ class WidgetFeaturedPageTest extends WP_UnitTestCase {
 			$this->assertStringContainsString( $expected, $this->render_featured_page( $page_id ) );
 		}
 	}
+
+	function test_wpml_shows_the_translated_page() {
+		$original_id   = self::factory()->post->create( array( 'post_type' => 'page', 'post_title' => 'Original Page' ) );
+		$translated_id = self::factory()->post->create( array( 'post_type' => 'page', 'post_title' => 'Translated Page' ) );
+		$translate     = function ( $page_id ) use ( $original_id, $translated_id ) {
+			return $original_id === $page_id ? $translated_id : $page_id;
+		};
+		add_filter( 'wpml_object_id', $translate );
+		try {
+			$html = $this->render_featured_page( $original_id );
+		}
+		finally {
+			remove_filter( 'wpml_object_id', $translate );
+		}
+		$this->assertStringContainsString( 'Translated Page', $html );
+		$this->assertStringContainsString( 'href="' . esc_url( get_permalink( $translated_id ) ) . '"', $html );
+		$this->assertStringNotContainsString( 'Original Page', $html );
+	}
 }

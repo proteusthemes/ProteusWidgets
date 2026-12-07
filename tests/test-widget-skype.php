@@ -23,4 +23,18 @@ class WidgetSkypeTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'href="tel:+15551234567"', $this->render_skype( 'tel:+15551234567' ) );
 		$this->assertStringContainsString( 'href=""', $this->render_skype( 'javascript:alert(1)' ) );
 	}
+
+	function test_wpml_translates_the_title_and_keeps_its_html() {
+		$translate = function ( $title, $domain, $name ) {
+			return 'Widgets' === $domain && 'widget title - ' . md5( 'Call' ) === $name ? '<strong>Llamar</strong>' : $title;
+		};
+		$this->assertStringContainsString( '>Call</p>', $this->render_skype( 'skype:echo123?call' ) );
+		add_filter( 'wpml_translate_single_string', $translate, 10, 3 );
+		try {
+			$this->assertStringContainsString( '<strong>Llamar</strong>', $this->render_skype( 'skype:echo123?call' ) );
+		}
+		finally {
+			remove_filter( 'wpml_translate_single_string', $translate, 10 );
+		}
+	}
 }

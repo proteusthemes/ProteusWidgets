@@ -8,6 +8,17 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+## [5.1.1] – 2026-12-06
+
+### Fixed
+
+- The Featured Page widget shows the translated page on WPML sites. It checked for a function WPML does not define.
+- Icon Box and Skype widget titles in sidebars can be translated with WPML String Translation, keeping any HTML in the title.
+
+### Removed
+
+- The package's `wpml-config.xml`, which WPML does not read from a theme's `vendor/` folder. Themes declare their widgets in their own `wpml-config.xml`.
+
 ## [5.1.0] – 2026-11-13
 
 Accessibility fixes toward WCAG 2.1 AA.
@@ -96,7 +107,8 @@ Security hardening and bug fixes.
 - Travis CI configuration (`aa4b637`) — replaced by GitHub Actions.
 - `Gruntfile.js`-driven i18n — superseded by WP-CLI scripts.
 
-[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.0...HEAD
+[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.1...HEAD
+[5.1.1]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.0...v5.1.1
 [5.1.0]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.4...v5.1.0
 [5.0.4]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.3...v5.0.4
 [5.0.3]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.2...v5.0.3
