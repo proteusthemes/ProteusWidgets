@@ -13,6 +13,7 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 ### Fixed
 
 - Saving a page in SiteOrigin Page Builder gives every widget its own ID. Pages built before mid-2017 can hold widgets that share one, and WPML then shows one widget's translation on all of them. Re-save such a page to repair it.
+- The Testimonials widget title can be translated with WPML String Translation in themes that print it with its HTML.
 
 ## [5.1.1] – 2026-12-06
 
