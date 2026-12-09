@@ -164,6 +164,9 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 				if ( $this->fields['title_filter'] ) {
 					$instance['title'] = apply_filters( 'widget_title', $instance['title'] , $instance, $this->id_base );
 				}
+				else {
+					$instance['title'] = apply_filters( 'wpml_translate_single_string', $instance['title'], 'Widgets', 'widget title - ' . md5( $instance['title'] ) );
+				}
 
 				$instance['slider_settings'] = 'yes' === $instance['autocycle'] ? esc_attr( empty( $instance['interval'] ) ? 5000 : absint( $instance['interval'] ) ) : 'false';
 			}

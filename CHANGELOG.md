@@ -8,6 +8,13 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+## [5.1.2] – 2026-12-07
+
+### Fixed
+
+- Saving a page in SiteOrigin Page Builder gives every widget its own ID. Pages built before mid-2017 can hold widgets that share one, and WPML then shows one widget's translation on all of them. Re-save such a page to repair it.
+- The Testimonials widget title can be translated with WPML String Translation in themes that print it with its HTML.
+
 ## [5.1.1] – 2026-12-06
 
 ### Fixed
@@ -107,7 +114,8 @@ Security hardening and bug fixes.
 - Travis CI configuration (`aa4b637`) — replaced by GitHub Actions.
 - `Gruntfile.js`-driven i18n — superseded by WP-CLI scripts.
 
-[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.1...HEAD
+[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.2...HEAD
+[5.1.2]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.1...v5.1.2
 [5.1.1]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.0...v5.1.1
 [5.1.0]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.4...v5.1.0
 [5.0.4]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.3...v5.0.4
