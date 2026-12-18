@@ -101,6 +101,7 @@ if ( ! class_exists( 'PW_Latest_News' ) ) {
 			}
 
 			$text = array(
+				/* translators: Followed by the post author's name. */
 				'by'        => esc_html__( 'By', 'proteuswidgets' ),
 				'more_news' => $instance['read_more_text'],
 			);
@@ -214,7 +215,7 @@ if ( ! class_exists( 'PW_Latest_News' ) ) {
 					<label for="<?php echo esc_attr( $this->get_field_id( 'from' ) ); ?>"><?php esc_html_e( 'Post order number from:', 'proteuswidgets' ); ?></label>
 					<input id="<?php echo esc_attr( $this->get_field_id( 'from' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'from' ) ); ?>" type="number" min="1" max="<?php echo esc_attr( $this->max_post_number ); ?>" value="<?php echo esc_attr( $from ); ?>" />
 					<span class="latest-news-to-fields-group" id="<?php echo esc_attr( $this->get_field_id( 'to' ) ); ?>-fields-group">
-					<label for="<?php echo esc_attr( $this->get_field_id( 'to' ) ); ?>"><?php esc_html_e( 'To:', 'proteuswidgets' ); ?></label>
+					<label for="<?php echo esc_attr( $this->get_field_id( 'to' ) ); ?>"><?php /* translators: End of a range of post numbers. Follows "Post order number from:". */ esc_html_e( 'To:', 'proteuswidgets' ); ?></label>
 					<input id="<?php echo esc_attr( $this->get_field_id( 'to' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'to' ) ); ?>" type="number" min="1" max="<?php echo esc_attr( $this->max_post_number ); ?>" value="<?php echo esc_attr( $to ); ?>" />
 				</span>
 				</p>

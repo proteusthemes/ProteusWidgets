@@ -215,13 +215,13 @@ if ( ! class_exists( 'PW_Featured_Page' ) ) {
 
 				<?php if ( $this->fields['tag'] ) : ?>
 				<p>
-					<label for="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>"><?php esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label> <br>
+					<label for="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>"><?php /* translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label> <br>
 					<input id="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'tag' ) ); ?>" type="text" value="<?php echo esc_attr( $tag ); ?>" />
 				</p>
 				<?php endif; ?>
 			</div>
 
-			<small><?php printf( esc_html__( 'If you want to edit the image and text of this widget, please %sread this article%s.', 'proteuswidgets' ), '<a href="https://support.proteusthemes.com/hc/en-us/articles/207428479-How-do-I-change-image-and-text-of-the-Featured-Page-widget-" target="_blank">', '</a>' ); ?></small>
+			<small><?php printf( /* translators: 1: opening link tag, 2: closing link tag. */ esc_html__( 'If you want to edit the image and text of this widget, please %sread this article%s.', 'proteuswidgets' ), '<a href="https://support.proteusthemes.com/hc/en-us/articles/207428479-How-do-I-change-image-and-text-of-the-Featured-Page-widget-" target="_blank">', '</a>' ); ?></small>
 
 			<script type="text/javascript">
 				(function( $ ) {

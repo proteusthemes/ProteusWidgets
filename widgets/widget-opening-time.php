@@ -69,6 +69,7 @@ if ( ! class_exists( 'PW_Opening_Time' ) ) {
 			$instance = wp_parse_args( (array) $instance, array(
 				'title'           => '',
 				'separator'       => esc_html__( '-' , 'proteuswidgets' ),
+				/* translators: Shown for a day the business is closed. */
 				'closed_text'     => esc_html__( 'CLOSED' , 'proteuswidgets' ),
 				'additional_info' => '',
 			) );
@@ -125,6 +126,7 @@ if ( ! class_exists( 'PW_Opening_Time' ) ) {
 			$new_instance = wp_parse_args( (array) $new_instance, array(
 				'title'           => '',
 				'separator'       => esc_html__( '-', 'proteuswidgets' ),
+				/* translators: Shown for a day the business is closed. */
 				'closed_text'     => esc_html__( 'CLOSED', 'proteuswidgets' ),
 				'additional_info' => '',
 			) );
@@ -201,6 +203,7 @@ if ( ! class_exists( 'PW_Opening_Time' ) ) {
 				$closed_text = $instance['closed_text'];
 			}
 			else {
+				/* translators: Shown for a day the business is closed. */
 				$closed_text = esc_html__( 'CLOSED' , 'proteuswidgets' );
 			}
 
@@ -220,9 +223,9 @@ if ( ! class_exists( 'PW_Opening_Time' ) ) {
 			foreach ( $this->days as $day_label => $day ) : ?>
 			<p>
 				<label for="<?php echo esc_attr( $this->get_field_id( $day_label . '_from' ) ); ?>"><b><?php echo esc_html( $day ); ?></b></label> <br />
-				<input type="checkbox" id="<?php echo esc_attr( $this->get_field_id( $day_label . '_opened' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( $day_label . '_opened' ) ); ?>" value="1" <?php echo esc_attr( $opened[ $day_label ] ); ?> /> <?php esc_html_e( 'opened' , 'proteuswidgets' ); ?>
+				<input type="checkbox" id="<?php echo esc_attr( $this->get_field_id( $day_label . '_opened' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( $day_label . '_opened' ) ); ?>" value="1" <?php echo esc_attr( $opened[ $day_label ] ); ?> /> <?php /* translators: Checkbox label: the business is open on this day. */ esc_html_e( 'opened' , 'proteuswidgets' ); ?>
 				<br />
-				<input type="text" id="<?php echo esc_attr( $this->get_field_id( $day_label . '_from' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( $day_label . '_from' ) ); ?>" value="<?php echo esc_attr( $from[ $day_label ] ); ?>" size="5" /> <?php esc_html_e( 'to' , 'proteuswidgets' ) ?>
+				<input type="text" id="<?php echo esc_attr( $this->get_field_id( $day_label . '_from' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( $day_label . '_from' ) ); ?>" value="<?php echo esc_attr( $from[ $day_label ] ); ?>" size="5" /> <?php /* translators: Shown between the opening time and the closing time. */ esc_html_e( 'to' , 'proteuswidgets' ) ?>
 				<input type="text" id="<?php echo esc_attr( $this->get_field_id( $day_label . '_to' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( $day_label . '_to' ) ); ?>" value="<?php echo esc_attr( $to[ $day_label ] ) ?>" size="5" />
 			</p>
 			<?php endforeach; // end days ?>
