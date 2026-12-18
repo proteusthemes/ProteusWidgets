@@ -151,7 +151,7 @@ if ( ! class_exists( 'PW_Google_Map' ) ) {
 
 			<p>
 				<label for="<?php echo esc_attr( $this->get_field_id( 'latLng' ) ); ?>"><?php esc_html_e( 'Latitude and longitude of the map center:', 'proteuswidgets' ); ?></label> <br>
-				<small><?php printf( esc_html__( "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma.", 'proteuswidgets' ), '<a href="https://maps.google.com/" target="_blank">Google Maps</a>', '<a href="http://www.findlatitudeandlongitude.com/" target="_blank">this site</a>' ); ?></small>
+				<small><?php printf( /* translators: 1: link to Google Maps, 2: link to a site that finds coordinates. */ esc_html__( "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma.", 'proteuswidgets' ), '<a href="https://maps.google.com/" target="_blank">Google Maps</a>', '<a href="http://www.findlatitudeandlongitude.com/" target="_blank">this site</a>' ); ?></small>
 				<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'latLng' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'latLng' ) ); ?>" value="<?php echo esc_attr( $latLng ); ?>" />
 			</p>
 
@@ -165,7 +165,7 @@ if ( ! class_exists( 'PW_Google_Map' ) ) {
 			</p>
 
 			<p>
-				<label for="<?php echo esc_attr( $this->get_field_id( 'type' ) ); ?>"><?php esc_html_e( 'Type:', 'proteuswidgets' ); ?></label>
+				<label for="<?php echo esc_attr( $this->get_field_id( 'type' ) ); ?>"><?php /* translators: The map type. */ esc_html_e( 'Type:', 'proteuswidgets' ); ?></label>
 				<select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'type' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'type' ) ); ?>">
 				<?php foreach ( $map_types as $map_type ) : ?>
 					<option value="<?php echo esc_attr( $map_type ); ?>" <?php selected( $type, $map_type ); ?>><?php echo esc_html( ucfirst( $map_type ) ); ?></option>

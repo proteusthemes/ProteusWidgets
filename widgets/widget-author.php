@@ -90,7 +90,7 @@ if ( ! class_exists( 'PW_Author' ) ) {
 
 			</p>
 
-			<p><small><?php printf( esc_html__( 'To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section.', 'proteuswidgets' ), '<a href="https://wordpress.org/plugins/extra-user-details/" target="_blank">', '</a>' ); ?></small></p>
+			<p><small><?php printf( /* translators: 1: opening link tag, 2: closing link tag. */ esc_html__( 'To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section.', 'proteuswidgets' ), '<a href="https://wordpress.org/plugins/extra-user-details/" target="_blank">', '</a>' ); ?></small></p>
 
 			<?php
 

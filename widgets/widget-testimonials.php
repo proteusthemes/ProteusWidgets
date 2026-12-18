@@ -172,7 +172,9 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 			}
 
 			$text = array(
+				/* translators: Previous slide. */
 				'previous'   => esc_html__( 'Previous', 'proteuswidgets' ),
+				/* translators: Next slide. */
 				'next'       => esc_html__( 'Next', 'proteuswidgets' ),
 			);
 
@@ -332,7 +334,7 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 					<?php endif; ?>
 					<div class="pt-sortable-setting__content">
 						<p>
-							<label for="<?php echo esc_attr( $this->get_field_id( 'quote' ) ); ?>-{{id}}-title"><?php esc_html_e( 'Quote:', 'proteuswidgets' ); ?></label>
+							<label for="<?php echo esc_attr( $this->get_field_id( 'quote' ) ); ?>-{{id}}-title"><?php /* translators: The testimonial's quoted text, not a price quote. */ esc_html_e( 'Quote:', 'proteuswidgets' ); ?></label>
 							<textarea rows="4" class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'quote' ) ); ?>-{{id}}-title" name="<?php echo esc_attr( $this->get_field_name( 'testimonials' ) ); ?>[{{id}}][quote]">{{quote}}</textarea>
 						</p>
 

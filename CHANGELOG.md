@@ -8,6 +8,10 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+### Changed
+
+- Short strings with more than one possible meaning and strings with placeholders carry translator comments. No string changes.
+
 ## [5.1.3] – 2026-12-18
 
 ### Fixed

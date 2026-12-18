@@ -92,7 +92,9 @@ if ( ! class_exists( 'PW_About_Us' ) ) {
 			$text = array(
 				'image-alt'  => esc_html__( 'About us image', 'proteuswidgets' ),
 				'read-more'  => esc_html__( 'Read more', 'proteuswidgets' ),
+				/* translators: Previous slide. */
 				'previous'   => esc_html__( 'Previous', 'proteuswidgets' ),
+				/* translators: Next slide. */
 				'next'       => esc_html__( 'Next', 'proteuswidgets' ),
 			);
 
@@ -178,7 +180,7 @@ if ( ! class_exists( 'PW_About_Us' ) ) {
 
 			<script type="text/template" id="js-pt-person-<?php echo esc_attr( $this->current_widget_id ); ?>">
 				<p>
-					<label for="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag"><?php esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label>
+					<label for="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag"><?php /* translators: A small label shown on the widget, not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label>
 					<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag" name="<?php echo esc_attr( $this->get_field_name( 'people' ) ); ?>[{{id}}][tag]" type="text" value="{{tag}}" />
 				</p>
 
