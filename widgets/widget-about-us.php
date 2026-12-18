@@ -180,7 +180,7 @@ if ( ! class_exists( 'PW_About_Us' ) ) {
 
 			<script type="text/template" id="js-pt-person-<?php echo esc_attr( $this->current_widget_id ); ?>">
 				<p>
-					<label for="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag"><?php /* translators: A small label shown on the widget, not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label>
+					<label for="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag"><?php /* translators: Field for a short text of the site owner's choosing, shown as a badge above the person's photo. Not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label>
 					<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'people' ) ); ?>-{{id}}-tag" name="<?php echo esc_attr( $this->get_field_name( 'people' ) ); ?>[{{id}}][tag]" type="text" value="{{tag}}" />
 				</p>
 
