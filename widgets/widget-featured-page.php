@@ -215,7 +215,7 @@ if ( ! class_exists( 'PW_Featured_Page' ) ) {
 
 				<?php if ( $this->fields['tag'] ) : ?>
 				<p>
-					<label for="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>"><?php /* translators: Field for a short text of the site owner's choosing, shown as a badge on the page's picture. Not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label> <br>
+					<label for="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>"><?php /* translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag. */ esc_html_e( 'Tag:', 'proteuswidgets' ); ?></label> <br>
 					<input id="<?php echo esc_attr( $this->get_field_id( 'tag' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'tag' ) ); ?>" type="text" value="<?php echo esc_attr( $tag ); ?>" />
 				</p>
 				<?php endif; ?>
