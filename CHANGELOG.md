@@ -8,6 +8,10 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+### Fixed
+
+- The Number Counter script no longer logs a console error on every scroll when a Number Counter widget has no counters.
+
 ## [5.1.2] – 2026-12-07
 
 ### Fixed

@@ -129,10 +129,16 @@ define( ['jquery', 'underscore'], function( $, _ ){
 		 * Function for detecting if the element is visible on screen
 		 */
 		widgetScrolledIntoView: function() {
+			var $firstCounter = this.$widgetElement.children( '.number-counter' ).first();
+
+			if ( ! $firstCounter.length ) {
+				return false;
+			}
+
 			var docViewTop  = $( window ).scrollTop(),
 				docViewBottom = docViewTop + $( window ).height(),
-				elemTop       = this.$widgetElement.children( '.number-counter' ).first().offset().top,
-				elemBottom    = elemTop + this.$widgetElement.children( '.number-counter' ).first().height();
+				elemTop       = $firstCounter.offset().top,
+				elemBottom    = elemTop + $firstCounter.height();
 
 			return ( ( elemBottom <= docViewBottom ) && ( elemTop >= docViewTop ) );
 		},
