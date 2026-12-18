@@ -8,6 +8,8 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+## [5.1.3] – 2026-12-18
+
 ### Fixed
 
 - The Number Counter script no longer logs a console error on every scroll when a Number Counter widget has no counters.
@@ -118,7 +120,8 @@ Security hardening and bug fixes.
 - Travis CI configuration (`aa4b637`) — replaced by GitHub Actions.
 - `Gruntfile.js`-driven i18n — superseded by WP-CLI scripts.
 
-[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.2...HEAD
+[Unreleased]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.3...HEAD
+[5.1.3]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.2...v5.1.3
 [5.1.2]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.1...v5.1.2
 [5.1.1]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.1.0...v5.1.1
 [5.1.0]: https://github.com/proteusthemes/ProteusWidgets/compare/v5.0.4...v5.1.0
