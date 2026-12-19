@@ -8,8 +8,13 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ## [Unreleased]
 
+### Added
+
+- Finnish, Ukrainian, Greek, Swahili and Mexican Spanish translations. They are machine-translated and not yet reviewed by a native speaker; corrections are welcome.
+
 ### Changed
 
+- The Spanish translation covers every string, and 40 wrong or unnatural strings in it are corrected.
 - Short strings with more than one possible meaning and strings with placeholders carry translator comments. No string changes.
 
 ## [5.1.3] – 2026-12-18

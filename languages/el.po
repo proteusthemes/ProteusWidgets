@@ -1,0 +1,800 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-19 00:11+0000\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Σελίδα Facebook"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Άβαταρ συντάκτη μαρτυρίας"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Σχετικά με εμάς"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Προβάλλει προφίλ ατόμων σε καρουζέλ."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Εικόνα «Σχετικά με εμάς»"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Διαβάστε περισσότερα"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Προηγούμενη"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Επόμενη"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Άτομα"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Σήμα:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "URL εικόνας:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Όνομα:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Περιγραφή:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Σύνδεσμος:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Αφαίρεση ατόμου"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Προσθήκη ατόμου"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Αυτόματη εναλλαγή καρουζέλ:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Ναι"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Όχι"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Διάστημα (σε ms):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Ακορντεόν"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Τίτλος:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL «Διαβάστε περισσότερα»:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Αν αφήσετε αυτό το πεδίο κενό, ο σύνδεσμος «Διαβάστε περισσότερα» δεν θα εμφανίζεται στη μικροεφαρμογή."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Στοιχεία ακορντεόν"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Περιεχόμενο:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Αφαίρεση στοιχείου"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Προσθήκη στοιχείου"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Συντάκτης"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Προβάλλει τα στοιχεία ενός συντάκτη με τη φωτογραφία του από το Gravatar."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Προβολή συντάκτη:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Για να προσθέσετε τα εικονίδια κοινωνικής δικτύωσης σε αυτή τη μικροεφαρμογή, εγκαταστήστε το πρόσθετο %sExtra User Details%s και συμπληρώστε τα στοιχεία στην ενότητα «Χρήστες»."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Banner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Μπλοκ με σύνδεσμο, τίτλο και περιεχόμενο."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Άνοιγμα συνδέσμου σε νέα καρτέλα"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Πλαίσιο φυλλαδίου"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Μικροεφαρμογή για προβολή αρχείων προς λήψη."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "URL αρχείου:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Μεταφόρτωση αρχείου"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Κείμενο φυλλαδίου:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Εικονίδιο φυλλαδίου:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Κάντε κλικ σε ένα από τα παρακάτω εικονίδια ή επιλέξτε χειροκίνητα από τον ιστότοπο %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Πλαίσιο «Μου αρέσει» του Facebook με ρυθμίσεις προσαρμογής."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Σελίδα FB για «Μου αρέσει» (πλήρες URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Πλάτος (σε pixel, ελάχ.: 180, μέγ.: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Ύψος (σε pixel, ελάχ.: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Απόκρυψη εξωφύλλου"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Απόκρυψη προσώπων φίλων"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Εμφάνιση αναρτήσεων σελίδας"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Μικρή κεφαλίδα"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Επιλεγμένη σελίδα"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Προβάλλει τη χαρακτηριστική εικόνα, τον τίτλο και ένα σύντομο απόσπασμα της επιλεγμένης σελίδας."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Σελίδα:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Επεξεργασία κειμένου και εικόνας της επιλεγμένης σελίδας:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Διάταξη:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Με μεγάλη εικόνα"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Με μικρή εικόνα, στη σειρά"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Εμφάνιση «Διαβάστε περισσότερα»;"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Κείμενο «Διαβάστε περισσότερα»:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Αν θέλετε να επεξεργαστείτε την εικόνα και το κείμενο αυτής της μικροεφαρμογής, %sδιαβάστε αυτό το άρθρο%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Χάρτης Google"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Δημιουργεί χάρτη Google με τις συντεταγμένες που δίνετε (επιλέξτε στυλ χάρτη και άλλες ρυθμίσεις)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Γεωγραφικό πλάτος και μήκος του κέντρου του χάρτη:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Θα τα βρείτε στο %s (κάντε δεξί κλικ στον χάρτη και επιλέξτε «Τι υπάρχει εδώ;») ή στο %s. Γεωγραφικό πλάτος και μήκος, χωρισμένα με κόμμα."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Ζουμ (μεγαλύτερο = πιο κοντά):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Τύπος:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Στυλ:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Ύψος χάρτη (σε pixel):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Τοποθεσίες"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Τίτλος τοποθεσίας:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Εμφανίζεται όταν περνάτε το ποντίκι πάνω από την πινέζα."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Γεωγραφικό πλάτος και μήκος της τοποθεσίας:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Ίδια μορφή με αυτή του κέντρου του χάρτη παραπάνω."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL εικονιδίου πινέζας:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Αφαίρεση τοποθεσίας"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Προσθήκη τοποθεσίας"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Πλαίσιο εικονιδίου"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Μπλοκ με σύνδεσμο, τίτλο, κείμενο και εικονίδιο Font Awesome."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Κείμενο:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL μιας σελίδας, προαιρετικό."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Εικονίδιο:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Επισήμανση της μικροεφαρμογής."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Τελευταία νέα"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Προβάλλει ένα ή περισσότερα από τα πιο πρόσφατα άρθρα."
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Από"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Τύπος προβολής:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Πλαίσιο (ένα άρθρο)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Προβεβλημένο (ένα άρθρο)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Στη σειρά (πολλά άρθρα)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Αύξων αριθμός άρθρου από:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Έως:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Σύνδεσμος «Περισσότερα νέα»:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Άρθρα του συντάκτη:"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Όλοι οι χρήστες"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Άρθρα της κατηγορίας:"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Όλες οι κατηγορίες"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Αύξων αριθμός άρθρου:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Μετρητής αριθμών"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Μικροεφαρμογή με πολλούς κινούμενους μετρητές."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Ταχύτητα μέτρησης (σε ms):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Μετρητές"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Αριθμός:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Τιμή γραμμής προόδου:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Εισαγάγετε έναν αριθμό από 0 έως 100, που αντιστοιχεί στο ποσοστό της γραμμής προόδου."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Αφαίρεση μετρητή"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Προσθήκη μετρητή"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Ωράριο λειτουργίας"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Προβάλλει το ωράριο λειτουργίας ανά ημέρα, με προαιρετικό κείμενο."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Κυριακή"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Δευτέρα"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Τρίτη"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Τετάρτη"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Πέμπτη"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Παρασκευή"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Σάββατο"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ΚΛΕΙΣΤΑ"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "ανοιχτά"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "έως"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Διαχωριστικό ωρών:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Κείμενο για τις ημέρες που είναι κλειστά:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Κείμενο κάτω από το ωράριο για επιπλέον πληροφορίες (για παράδειγμα, μεσημεριανό διάλειμμα):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Προφίλ ατόμου"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Μικροεφαρμογή που προβάλλει το προφίλ ενός ατόμου με φωτογραφία."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Φωτογραφία:"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Βρείτε με:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Σύνδεσμος (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Ετικέτα:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Τοποθεσία:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Ακριβής τοποθεσία:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Κουμπί/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Για να απενεργοποιήσετε το κουμπί CTA, αφήστε κενό το πεδίο κειμένου του κουμπιού."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Κείμενο κουμπιού:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "URL κουμπιού:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Άνοιγμα συνδέσμου κουμπιού σε νέα καρτέλα"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Εισαγωγή:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Ετικέτες:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Χωρίστε τις ετικέτες με κόμμα. Παράδειγμα: πρώτη ετικέτα, δεύτερη ετικέτα, τρίτη ετικέτα"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Άνοιγμα συνδέσμων σε νέα καρτέλα"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Στοιχεία λίστας εικονιδίων:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Ορίστε το στοιχείο ως προβεβλημένο!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Το στοιχείο θα εμφανίζεται μεγαλύτερο και με περιγραφή."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Αφαίρεση στοιχείου"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Προσθήκη στοιχείου"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Στοιχεία καρουζέλ:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Σημείωση: για ομαλή μετάβαση μεταξύ των εικόνων σας, χρησιμοποιήστε εικόνες ίδιου μεγέθους. Αν το καρουζέλ περιέχει και βίντεο, χρησιμοποιήστε εικόνες με αναλογία 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Τύπος πολυμέσου:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Εικόνα"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Βίντεο"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Προαιρετικό. Λειτουργεί μόνο με τον τύπο πολυμέσου «Εικόνα». Αν οριστεί, η εικόνα θα παραπέμπει στο συγκεκριμένο URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Αφαίρεση στοιχείου καρουζέλ"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Προσθήκη στοιχείου καρουζέλ"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Δεξιότητες:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Αξιολόγηση:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Απόκρυψη"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Αφαίρεση δεξιότητας"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Προσθήκη δεξιότητας"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Εικονίδια κοινωνικής δικτύωσης:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Επιλογή εικονιδίου κοινωνικού δικτύου:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Αφαίρεση εικονιδίου κοινωνικού δικτύου"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Προσθήκη εικονιδίου κοινωνικού δικτύου"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Τιμοκατάλογος"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Προβάλλει έναν απλό τιμοκατάλογο"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Τίτλος μικροεφαρμογής:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Στοιχεία:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Τιμοκατάλογος"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Σήμα:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Τιμή:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Μπλοκ με σύνδεσμο και εικονίδιο Skype ή τηλεφώνου."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Όνομα χρήστη Skype:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Παραδείγματα χρήσης: %1$sskype:your_skype_username%2$s ή %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Εικονίδια κοινωνικής δικτύωσης"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Εικονίδια κοινωνικής δικτύωσης"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Βήματα"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Προβάλλει τα βήματα της διαδικασίας σας."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Βήματα:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Βήμα:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Αφαίρεση βήματος"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Προσθήκη βήματος"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Μαρτυρίες"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Μαρτυρία"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Παράθεση:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Συντάκτης:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Περιγραφή συντάκτη:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Άβαταρ συντάκτη:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Αφαίρεση μαρτυρίας"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Προσθήκη μαρτυρίας"
