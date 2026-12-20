@@ -10,7 +10,7 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ### Added
 
-- Finnish, Ukrainian, Greek, Swahili and Mexican Spanish translations. They are machine-translated and not yet reviewed by a native speaker; corrections are welcome.
+- Finnish, Ukrainian, Greek and Mexican Spanish translations. They are machine-translated and not yet reviewed by a native speaker; corrections are welcome.
 
 ### Changed
 
