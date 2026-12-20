@@ -1,28 +1,26 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2015-07-06 08:11:28+00:00\n"
-"PO-Revision-Date: 2016-MO-DA HO:MI+ZONE\n"
-"Language: en\n"
-"X-Generator: grunt-wp-i18n 0.5.3\n"
-"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Country: United States\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-Basepath: ../\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-Bookmarks: \n"
-"X-Textdomain-Support: yes\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
 
-#: widgets/views/widget-testimonials.php:46
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook-pagina"
+
+#: widgets/views/widget-testimonials.php:48
 msgid "Testimonial author avatar"
-msgstr "Avatar van auteur:"
+msgstr "Avatar van de auteur van de aanbeveling"
 
 #: widgets/widget-about-us.php:22
 msgid "About Us"
@@ -32,135 +30,102 @@ msgstr "Over ons"
 msgid "Displaying person profiles in a carousel."
 msgstr "Persoonsprofielen weergeven in een carrousel."
 
-#: widgets/widget-about-us.php:89
+#: widgets/widget-about-us.php:93
 msgid "About us image"
-msgstr "Over ons afbeelding"
+msgstr "Afbeelding bij 'Over ons'"
 
-#: widgets/widget-about-us.php:90
-#: widgets/widget-accordion.php:53
-#: widgets/widget-featured-page.php:79
-#: widgets/widget-featured-page.php:164
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
 msgid "Read more"
 msgstr "Lees meer"
 
-#: widgets/widget-about-us.php:91
-#: widgets/widget-testimonials.php:168
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
 msgid "Previous"
 msgstr "Vorige"
 
-#: widgets/widget-about-us.php:92
-#: widgets/widget-testimonials.php:169
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
 msgid "Next"
 msgstr "Volgende"
 
-#: widgets/widget-about-us.php:165
+#: widgets/widget-about-us.php:179
 msgid "People"
 msgstr "Mensen"
 
-#: widgets/widget-about-us.php:169
-#: widgets/widget-featured-page.php:208
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
 msgid "Tag:"
 msgstr "Label:"
 
-#: widgets/widget-about-us.php:174
-#: widgets/widget-person-profile.php:346
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
 msgid "Picture URL:"
-msgstr "Afbeelding URL:"
+msgstr "Afbeelding-URL:"
 
-#: widgets/widget-about-us.php:180
-#: widgets/widget-person-profile.php:321
-#: widgets/widget-person-profile.php:517
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
 msgid "Name:"
 msgstr "Naam:"
 
-#: widgets/widget-about-us.php:185
-#: widgets/widget-person-profile.php:444
-#: widgets/widget-pricing-list.php:137
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
 msgid "Description:"
 msgstr "Beschrijving:"
 
-#: widgets/widget-about-us.php:190
-#: widgets/widget-banner.php:91
-#: widgets/widget-icon-box.php:118
-#: widgets/widget-person-profile.php:489
-#: widgets/widget-person-profile.php:557
-#: widgets/widget-social-icons.php:155
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
 msgid "Link:"
 msgstr "Link:"
 
-#: widgets/widget-about-us.php:197
+#: widgets/widget-about-us.php:211
 msgid "Remove Person"
 msgstr "Persoon verwijderen"
 
-#: widgets/widget-about-us.php:203
+#: widgets/widget-about-us.php:218
 msgid "Add New Person"
-msgstr "Nieuw persoon toevoegen"
+msgstr "Nieuwe persoon toevoegen"
 
-#: widgets/widget-about-us.php:223
-#: widgets/widget-testimonials.php:276
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
 msgid "Automatically cycle the carousel:"
 msgstr "De carrousel automatisch ronddraaien:"
 
-#: widgets/widget-about-us.php:225
-#: widgets/widget-testimonials.php:278
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
 msgid "Yes"
 msgstr "Ja"
 
-#: widgets/widget-about-us.php:226
-#: widgets/widget-testimonials.php:279
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
 msgid "No"
 msgstr "Nee"
 
-#: widgets/widget-about-us.php:231
-#: widgets/widget-testimonials.php:284
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
 msgid "Interval (in milliseconds):"
 msgstr "Interval (in milliseconden):"
 
-#: widgets/widget-accordion.php:18
-#: widgets/widget-accordion.php:138
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
 msgid "Accordion"
 msgstr "Accordeon"
 
-#: widgets/widget-accordion.php:119
-#: widgets/widget-accordion.php:144
-#: widgets/widget-banner.php:81
-#: widgets/widget-brochure-box.php:93
-#: widgets/widget-facebook.php:116
-#: widgets/widget-icon-box.php:108
-#: widgets/widget-number-counter.php:163
-#: widgets/widget-opening-time.php:210
-#: widgets/widget-person-profile.php:339
-#: widgets/widget-pricing-list.php:128
-#: widgets/widget-skype.php:77
-#: widgets/widget-steps.php:197
-#: widgets/widget-testimonials.php:271
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
 msgid "Title:"
 msgstr "Titel:"
 
-#: widgets/widget-accordion.php:124
+#: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "Lees meer URL:"
+msgstr "URL voor 'Lees meer':"
 
-#: widgets/widget-accordion.php:127
+#: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Als je dit veld leeg laat, wordt de 'Lees meer' link niet in de widget weergegeven."
+msgstr "Als je dit veld leeg laat, wordt de link 'Lees meer' niet in de widget weergegeven."
 
-#: widgets/widget-accordion.php:132
+#: widgets/widget-accordion.php:142
 msgid "Accordion items"
 msgstr "Accordeon-items"
 
-#: widgets/widget-accordion.php:148
-#: widgets/widget-banner.php:86
-#: widgets/widget-steps.php:211
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
 msgid "Content:"
 msgstr "Inhoud:"
 
-#: widgets/widget-accordion.php:153
+#: widgets/widget-accordion.php:163
 msgid "Remove Item"
 msgstr "Item verwijderen"
 
-#: widgets/widget-accordion.php:161
-#: widgets/widget-pricing-list.php:151
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
 msgid "Add New Item"
 msgstr "Nieuw item toevoegen"
 
@@ -170,16 +135,17 @@ msgstr "Auteur"
 
 #: widgets/widget-author.php:21
 msgid "Displays author details with a gravatar photo."
-msgstr "Geeft gegevens van auteur weer met een gravatar."
+msgstr "Geeft de gegevens van de auteur weer met een gravatar."
 
-#: widgets/widget-author.php:80
+#: widgets/widget-author.php:83
 msgid "Display author:"
 msgstr "Auteur weergeven:"
 
-#: widgets/widget-author.php:90
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Om sociale pictogrammen aan deze widget toe te voegen, dien je de %sExtra Gebruikersgegevens%s plug-in te installeren en de gegevens in te vullen in de &quot;Gebruikers&quot; sectie."
+msgstr "Om sociale pictogrammen aan deze widget toe te voegen, dien je de plugin %sExtra User Details%s te installeren en de gegevens in te vullen in de sectie &quot;Gebruikers&quot;."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -189,10 +155,7 @@ msgstr "Banner"
 msgid "Linkable block with title and content."
 msgstr "Te linken blok met titel en inhoud."
 
-#: widgets/widget-banner.php:94
-#: widgets/widget-brochure-box.php:105
-#: widgets/widget-icon-box.php:125
-#: widgets/widget-social-icons.php:146
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
 msgstr "Link openen in nieuw tabblad"
 
@@ -204,32 +167,27 @@ msgstr "Brochurevak"
 msgid "Widget for displaying downloadable files."
 msgstr "Widget voor het weergeven van te downloaden bestanden."
 
-#: widgets/widget-brochure-box.php:98
+#: widgets/widget-brochure-box.php:104
 msgid "File URL:"
-msgstr "Bestand URL:"
+msgstr "Bestands-URL:"
 
-#: widgets/widget-brochure-box.php:100
+#: widgets/widget-brochure-box.php:106
 msgid "Upload file"
 msgstr "Bestand uploaden"
 
-#: widgets/widget-brochure-box.php:109
+#: widgets/widget-brochure-box.php:115
 msgid "Brochure text:"
 msgstr "Brochuretekst:"
 
-#: widgets/widget-brochure-box.php:114
+#: widgets/widget-brochure-box.php:120
 msgid "Brochure icon:"
 msgstr "Brochurepictogram:"
 
-#: widgets/widget-brochure-box.php:115
-#: widgets/widget-icon-box.php:130
-#: widgets/widget-number-counter.php:183
-#: widgets/widget-person-profile.php:424
-#: widgets/widget-person-profile.php:563
-#: widgets/widget-social-icons.php:161
-#: widgets/widget-steps.php:203
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
 #, php-format
 msgid "Click on the icon below or manually select from the %s website."
-msgstr "Klik op het pictogram hieronder of selecteer handmatig van de %s website."
+msgstr "Klik hieronder op een pictogram of kies er zelf een op de website van %s."
 
 #: widgets/widget-facebook.php:20
 msgid "Facebook"
@@ -237,64 +195,77 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Facebook like-vak met een paar aangepaste instellingen."
+msgstr "Facebook like-vak met een paar aanpassingsmogelijkheden."
 
-#: widgets/widget-facebook.php:121
+#: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
-msgstr "FB pagina om te liken (de hele URL):"
+msgstr "FB-pagina om te liken (de hele URL):"
 
-#: widgets/widget-facebook.php:126
+#: widgets/widget-facebook.php:132
 msgid "Width (in pixels, Min: 180, Max: 500):"
 msgstr "Breedte (in pixels, min: 180, max: 500):"
 
-#: widgets/widget-facebook.php:131
+#: widgets/widget-facebook.php:137
 msgid "Height (in pixels, Min: 70):"
 msgstr "Hoogte (in pixels, min: 70):"
 
-#: widgets/widget-facebook.php:137
+#: widgets/widget-facebook.php:143
 msgid "Hide cover photo"
 msgstr "Omslagfoto verbergen"
 
-#: widgets/widget-facebook.php:140
+#: widgets/widget-facebook.php:146
 msgid "Hide friend's faces"
 msgstr "Gezichten van vrienden verbergen"
 
-#: widgets/widget-facebook.php:143
+#: widgets/widget-facebook.php:149
 msgid "Show page posts"
 msgstr "Paginaberichten tonen"
 
-#: widgets/widget-facebook.php:146
+#: widgets/widget-facebook.php:152
 msgid "Use small header"
 msgstr "Kleine koptekst gebruiken"
 
 #: widgets/widget-featured-page.php:28
 msgid "Featured Page"
-msgstr "Aanbevolen pagina"
+msgstr "Uitgelichte pagina"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Geeft aanbevolen afbeelding, titel en kort fragment van geselecteerde pagina weer."
+msgstr "Geeft de uitgelichte afbeelding, titel en een kort fragment van de geselecteerde pagina weer."
 
-#: widgets/widget-featured-page.php:171
+#: widgets/widget-featured-page.php:181
 msgid "Page:"
 msgstr "Pagina:"
 
-#: widgets/widget-featured-page.php:184
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Tekst en afbeelding van de geselecteerde uitgelichte pagina bewerken:"
+
+#: widgets/widget-featured-page.php:194
 msgid "Layout:"
 msgstr "Lay-out:"
 
-#: widgets/widget-featured-page.php:186
+#: widgets/widget-featured-page.php:196
 msgid "With big picture"
 msgstr "Met grote afbeelding"
 
-#: widgets/widget-featured-page.php:187
+#: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
 msgstr "Met kleine afbeelding, inline"
 
-#: widgets/widget-featured-page.php:201
-#: widgets/widget-latest-news.php:220
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Link 'Lees meer' tonen?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Lees meer tekst:"
+msgstr "Tekst voor 'Lees meer':"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Lees %sdit artikel%s als je de afbeelding en tekst van deze widget wilt bewerken."
 
 #: widgets/widget-google-map.php:30
 msgid "Google Map"
@@ -302,62 +273,64 @@ msgstr "Google Map"
 
 #: widgets/widget-google-map.php:31
 msgid "Generates Google map with given coordinates (select map skin and other settings)."
-msgstr "Genereert Google map met gegeven coördinaten (selecteer kaartweergave en andere instellingen)."
+msgstr "Genereert een Google-kaart met de opgegeven coördinaten (kies de kaartstijl en andere instellingen)."
 
-#: widgets/widget-google-map.php:143
+#: widgets/widget-google-map.php:153
 msgid "Latitude and longitude of the map center:"
-msgstr "Geografische breedte en hoogte van midden van kaart:"
+msgstr "Breedte- en lengtegraad van het midden van de kaart:"
 
-#: widgets/widget-google-map.php:144
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Haal deze van %s (klik rechts op kaart en selecteer 'Wat is hier?) of %s. Geografische breedte en hoogte gescheiden door komma."
+msgstr "Haal deze op via %s (klik met rechts op de kaart en kies 'Wat is hier?') of %s. Breedte- en lengtegraad gescheiden door een komma."
 
-#: widgets/widget-google-map.php:149
+#: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
-msgstr "Inzoomen (meer is weergave dichterbij):"
+msgstr "Zoom (hoger is dichterbij):"
 
-#: widgets/widget-google-map.php:158
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
 msgid "Type:"
 msgstr "Type:"
 
-#: widgets/widget-google-map.php:167
+#: widgets/widget-google-map.php:177
 msgid "Style:"
 msgstr "Stijl:"
 
-#: widgets/widget-google-map.php:176
+#: widgets/widget-google-map.php:186
 msgid "Height of map (in pixels):"
 msgstr "Hoogte van kaart (in pixels):"
 
-#: widgets/widget-google-map.php:181
+#: widgets/widget-google-map.php:191
 msgid "Locations"
 msgstr "Locaties"
 
-#: widgets/widget-google-map.php:185
+#: widgets/widget-google-map.php:195
 msgid "Title of location:"
 msgstr "Titel van locatie:"
 
-#: widgets/widget-google-map.php:186
+#: widgets/widget-google-map.php:196
 msgid "This is shown on pin mouse hover."
 msgstr "Dit wordt getoond door de pin met de muis aan te wijzen."
 
-#: widgets/widget-google-map.php:191
+#: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
-msgstr "Geografische breedte en hoogte van deze locatie:"
+msgstr "Breedte- en lengtegraad van deze locatie:"
 
-#: widgets/widget-google-map.php:192
+#: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
-msgstr "Voor het midden van de kaart dezelfde opmaak als hierboven."
+msgstr "Dezelfde notatie als hierboven bij het midden van de kaart."
 
-#: widgets/widget-google-map.php:197
+#: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
-msgstr "Aangepaste pin-pictogram URL:"
+msgstr "URL van aangepast pin-pictogram:"
 
-#: widgets/widget-google-map.php:203
+#: widgets/widget-google-map.php:213
 msgid "Remove Location"
 msgstr "Locatie verwijderen"
 
-#: widgets/widget-google-map.php:209
+#: widgets/widget-google-map.php:220
 msgid "Add New Location"
 msgstr "Nieuwe locatie toevoegen"
 
@@ -367,27 +340,23 @@ msgstr "Pictogramvak"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Te linken blok met geweldig pictogram met titel, tekst en lettertype."
+msgstr "Te linken blok met titel, tekst en Font Awesome-pictogram."
 
-#: widgets/widget-icon-box.php:113
-#: widgets/widget-person-profile.php:418
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
 msgstr "Tekst:"
 
-#: widgets/widget-icon-box.php:119
+#: widgets/widget-icon-box.php:127
 msgid "URL to any page, optional."
-msgstr "URL naar elke pagina, optioneel."
+msgstr "URL van een willekeurige pagina, optioneel."
 
-#: widgets/widget-icon-box.php:129
-#: widgets/widget-number-counter.php:182
-#: widgets/widget-person-profile.php:423
-#: widgets/widget-steps.php:202
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
 msgid "Icon:"
 msgstr "Pictogram:"
 
-#: widgets/widget-icon-box.php:181
+#: widgets/widget-icon-box.php:189
 msgid "Highlight this widget."
-msgstr ""
+msgstr "Deze widget uitlichten."
 
 #: widgets/widget-latest-news.php:16
 msgid "Latest News"
@@ -397,76 +366,103 @@ msgstr "Laatste nieuws"
 msgid "Displays one or more latest posts."
 msgstr "Geeft een of meer van de laatste berichten weer."
 
-#: widgets/widget-latest-news.php:104
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
 msgid "By"
 msgstr "Door"
 
-#: widgets/widget-latest-news.php:195
+#: widgets/widget-latest-news.php:204
 msgid "Display type:"
 msgstr "Type weergave:"
 
-#: widgets/widget-latest-news.php:197
+#: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
 msgstr "Vak (één bericht)"
 
-#: widgets/widget-latest-news.php:201
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Uitgelicht (één bericht)"
+
+#: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
 msgstr "Inline (meerdere berichten)"
 
-#: widgets/widget-latest-news.php:206
-#: widgets/widget-latest-news.php:289
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Nummer volgorde berichten vanaf:"
+msgstr "Volgnummer berichten van:"
 
-#: widgets/widget-latest-news.php:209
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
 msgid "To:"
-msgstr "Aan:"
+msgstr "Tot:"
 
-#: widgets/widget-latest-news.php:215
+#: widgets/widget-latest-news.php:224
 msgid "More news link:"
 msgstr "Link voor meer nieuws:"
 
-#: widgets/widget-latest-news.php:272
-#: widgets/widget-latest-news.php:285
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Berichten van (auteur):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Alle gebruikers"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Berichten uit (categorie):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Alle categorieën"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Nummer volgorde berichten:"
+msgstr "Volgnummer bericht:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
-msgstr "Nummerteller"
+msgstr "Getallenteller"
 
 #: widgets/widget-number-counter.php:19
 msgid "Widget with multiple animated counters."
 msgstr "Widget met meerdere geanimeerde tellers."
 
-#: widgets/widget-number-counter.php:153
+#: widgets/widget-number-counter.php:163
 msgid "Counting Speed (in milliseconds):"
 msgstr "Telsnelheid (in milliseconden):"
 
-#: widgets/widget-number-counter.php:159
+#: widgets/widget-number-counter.php:169
 msgid "Counters"
 msgstr "Tellers"
 
-#: widgets/widget-number-counter.php:168
+#: widgets/widget-number-counter.php:178
 msgid "Number:"
-msgstr "Nummer:"
+msgstr "Getal:"
 
-#: widgets/widget-number-counter.php:193
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Waarde voortgangsbalk:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Voer een getal van 0 tot 100 in: het percentage van de voortgangsbalk."
+
+#: widgets/widget-number-counter.php:203
 msgid "Remove Counter"
 msgstr "Teller verwijderen"
 
-#: widgets/widget-number-counter.php:199
+#: widgets/widget-number-counter.php:210
 msgid "Add New Counter"
 msgstr "Nieuwe teller toevoegen"
 
-#: widgets/widget-opening-time.php:25
-#: widgets/widget-opening-time.php:159
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
 msgid "Opening Time"
 msgstr "Openingstijd"
 
 #: widgets/widget-opening-time.php:26
 msgid "Widget shows opening times per day with optional text."
-msgstr "Widget toont openingstijden per dag met optioneel tekst."
+msgstr "Widget toont openingstijden per dag met optionele tekst."
 
 #: widgets/widget-opening-time.php:34
 msgid "Sunday"
@@ -496,33 +492,34 @@ msgstr "Vrijdag"
 msgid "Saturday"
 msgstr "Zaterdag"
 
-#: widgets/widget-opening-time.php:71
-#: widgets/widget-opening-time.php:191
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
 msgid "-"
 msgstr "-"
 
-#: widgets/widget-opening-time.php:72
-#: widgets/widget-opening-time.php:198
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
 msgid "CLOSED"
 msgstr "GESLOTEN"
 
-#: widgets/widget-opening-time.php:217
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
 msgid "opened"
 msgstr "geopend"
 
-#: widgets/widget-opening-time.php:219
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
 msgid "to"
-msgstr "van"
+msgstr "tot"
 
-#: widgets/widget-opening-time.php:225
+#: widgets/widget-opening-time.php:234
 msgid "Separator between hours:"
 msgstr "Scheidingsteken tussen uren:"
 
-#: widgets/widget-opening-time.php:230
+#: widgets/widget-opening-time.php:239
 msgid "Text used for closed days:"
 msgstr "Tekst gebruikt voor gesloten dagen:"
 
-#: widgets/widget-opening-time.php:235
+#: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
 msgstr "Tekst onder het tijdsrooster voor aanvullende info (b.v. lunchtijd):"
 
@@ -532,64 +529,192 @@ msgstr "Persoonsprofiel"
 
 #: widgets/widget-person-profile.php:23
 msgid "Widget displaying person's profile with a photo."
-msgstr "Widget die persoonsprofiel met een foto weergeeft."
+msgstr "Widget die een persoonsprofiel met een foto weergeeft."
 
-#: widgets/widget-person-profile.php:144
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
 msgid "Picture of"
 msgstr "Foto van"
 
-#: widgets/widget-person-profile.php:145
+#: widgets/widget-person-profile.php:173
 msgid "Meet me on:"
-msgstr "Ontmoet me op:"
+msgstr "Vind me op:"
 
-#: widgets/widget-person-profile.php:390
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Link (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Label:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Locatie:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Specifieke locatie:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Knop/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Laat het veld voor de knoptekst leeg om de CTA-knop uit te schakelen."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Knoptekst:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "Knop-URL:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Knoplink openen in nieuw tabblad!"
+
+#: widgets/widget-person-profile.php:442
 msgid "Introduction:"
 msgstr "Introductie:"
 
-#: widgets/widget-person-profile.php:562
-#: widgets/widget-social-icons.php:160
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Tags:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Scheid de tags met een komma. Voorbeeld: eerste tag, tweede tag, derde tag"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Links openen in nieuw tabblad"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Items pictogramlijst:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Dit item uitlichten!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Het item wordt groter en toont ook een beschrijving."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Item verwijderen"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Nieuw item toevoegen"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Carrouselitems:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Let op: gebruik afbeeldingen van gelijke grootte voor een vloeiende overgang tussen je afbeeldingen. Staat er ook een video in de carrousel, gebruik dan afbeeldingen met een verhouding van 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Mediatype:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Afbeelding"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Video"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Optioneel. Werkt alleen met het mediatype Afbeelding. Als dit is ingesteld, linkt de afbeelding naar de opgegeven URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Carrouselitem verwijderen"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Nieuw carrouselitem toevoegen"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Vaardigheden:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Beoordeling:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Niet tonen"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Vaardigheid verwijderen"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Nieuwe vaardigheid toevoegen"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Sociale pictogrammen:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
 msgid "Select social icon:"
 msgstr "Sociaal pictogram selecteren:"
 
-#: widgets/widget-person-profile.php:572
-#: widgets/widget-social-icons.php:170
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
 msgid "Remove Social Icon"
 msgstr "Sociaal pictogram verwijderen"
 
-#: widgets/widget-person-profile.php:578
-#: widgets/widget-social-icons.php:176
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
 msgid "Add New Social Icon"
 msgstr "Nieuw sociaal pictogram toevoegen"
 
 #: widgets/widget-pricing-list.php:18
 msgid "Pricing List"
-msgstr ""
+msgstr "Prijslijst"
 
 #: widgets/widget-pricing-list.php:19
 msgid "Displays a simple pricing list"
-msgstr ""
+msgstr "Toont een eenvoudige prijslijst"
 
-#: widgets/widget-pricing-list.php:106
-#: widgets/widget-steps.php:178
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
 msgid "Widget title:"
 msgstr "Titel widget:"
 
-#: widgets/widget-pricing-list.php:112
+#: widgets/widget-pricing-list.php:127
 msgid "Items:"
-msgstr ""
+msgstr "Items:"
 
-#: widgets/widget-pricing-list.php:124
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Prijslijst"
+
+#: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr ""
+msgstr "Badge:"
 
-#: widgets/widget-pricing-list.php:132
+#: widgets/widget-pricing-list.php:147
 msgid "Price:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:450
-#: widgets/widget-pricing-list.php:143
-msgid "Remove item"
-msgstr "Item verwijderen"
+msgstr "Prijs:"
 
 #: widgets/widget-skype.php:19
 msgid "Skype"
@@ -599,11 +724,12 @@ msgstr "Skype"
 msgid "Linkable block with Skype or telephone icon."
 msgstr "Te linken blok met Skype- of telefoonpictogram."
 
-#: widgets/widget-skype.php:82
+#: widgets/widget-skype.php:95
 msgid "Skype username:"
 msgstr "Gebruikersnaam Skype:"
 
-#: widgets/widget-skype.php:84
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
 #, php-format
 msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
 msgstr "Voorbeelden van gebruik: %1$sskype:your_skype_username%2$s of %1$stel:your_phone_number%2$s."
@@ -612,7 +738,7 @@ msgstr "Voorbeelden van gebruik: %1$sskype:your_skype_username%2$s of %1$stel:yo
 msgid "Social Icons"
 msgstr "Sociale pictogrammen"
 
-#: widgets/widget-social-icons.php:151
+#: widgets/widget-social-icons.php:158
 msgid "Social icons"
 msgstr "Sociale pictogrammen"
 
@@ -624,228 +750,51 @@ msgstr "Stappen"
 msgid "Displays multiple steps for your process."
 msgstr "Meerdere stappen voor je proces weergeven."
 
-#: widgets/widget-steps.php:193
+#: widgets/widget-steps.php:201
 msgid "Steps:"
 msgstr "Stappen:"
 
-#: widgets/widget-steps.php:217
+#: widgets/widget-steps.php:225
 msgid "Step:"
 msgstr "Stap:"
 
-#: widgets/widget-steps.php:231
+#: widgets/widget-steps.php:239
 msgid "Remove Step"
 msgstr "Stap verwijderen"
 
-#: widgets/widget-steps.php:237
+#: widgets/widget-steps.php:246
 msgid "Add New Step"
 msgstr "Nieuwe stap toevoegen"
 
-#: widgets/widget-testimonials.php:42
-#: widgets/widget-testimonials.php:290
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
 msgid "Testimonials"
-msgstr "Getuigschriften"
+msgstr "Aanbevelingen"
 
-#: widgets/widget-testimonials.php:306
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Aanbeveling"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
 msgid "Quote:"
 msgstr "Citaat:"
 
-#: widgets/widget-testimonials.php:311
+#: widgets/widget-testimonials.php:342
 msgid "Author:"
 msgstr "Auteur:"
 
-#: widgets/widget-testimonials.php:317
+#: widgets/widget-testimonials.php:348
 msgid "Author description:"
 msgstr "Beschrijving auteur:"
 
-#: widgets/widget-testimonials.php:324
+#: widgets/widget-testimonials.php:355
 msgid "Author avatar:"
 msgstr "Avatar van auteur:"
 
-#: widgets/widget-person-profile.php:522
-#: widgets/widget-testimonials.php:332
-msgid "Rating:"
-msgstr "Beoordeling:"
-
-#: widgets/widget-testimonials.php:347
+#: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"
-msgstr "Getuigschrift verwijderen"
+msgstr "Aanbeveling verwijderen"
 
-#: widgets/widget-testimonials.php:358
+#: widgets/widget-testimonials.php:390
 msgid "Add New Testimonial"
-msgstr "Nieuw getuigschrift toevoegen"
-
-#: widgets/widget-featured-page.php:180
-msgid "Edit selected featured page text and image:"
-msgstr ""
-
-#: widgets/widget-featured-page.php:195
-msgid "Show read more link?"
-msgstr ""
-
-#: widgets/widget-featured-page.php:214
-#, php-format
-msgid "If you want to edit the image and text of this widget, please %sread this article%s."
-msgstr ""
-
-#: widgets/widget-latest-news.php:199
-msgid "Featured (one post)"
-msgstr ""
-
-#: widgets/widget-latest-news.php:226
-msgid "Posts from (author):"
-msgstr ""
-
-#: widgets/widget-latest-news.php:228
-msgid "All users"
-msgstr ""
-
-#: widgets/widget-latest-news.php:238
-msgid "Posts from (category):"
-msgstr ""
-
-#: widgets/widget-latest-news.php:240
-msgid "All categories"
-msgstr ""
-
-#: widgets/widget-number-counter.php:174
-msgid "Progress bar value:"
-msgstr ""
-
-#: widgets/widget-number-counter.php:176
-msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
-msgstr ""
-
-#: widgets/widget-person-profile.php:327
-msgid "Link (URL):"
-msgstr ""
-
-#: widgets/widget-person-profile.php:334
-msgid "Label:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:354
-msgid "Location:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:361
-msgid "Specific location:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:368
-msgid "Button/CTA"
-msgstr ""
-
-#: widgets/widget-person-profile.php:369
-msgid "To disable the CTA button, just leave the button text field empty."
-msgstr ""
-
-#: widgets/widget-person-profile.php:372
-msgid "Button text:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:377
-msgid "Button URL:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:383
-msgid "Open button link in new tab!"
-msgstr ""
-
-#: widgets/widget-person-profile.php:397
-msgid "Tags:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:400
-msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
-msgstr ""
-
-#: widgets/widget-person-profile.php:407
-#: widgets/widget-steps.php:187
-msgid "Open links in new tab"
-msgstr ""
-
-#: widgets/widget-person-profile.php:414
-msgid "Icon list items:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:432
-#: widgets/widget-person-profile.php:482
-#: widgets/widget-steps.php:224
-msgid "URL:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:438
-msgid "Set this item as featured!"
-msgstr ""
-
-#: widgets/widget-person-profile.php:440
-msgid "It will make this item bigger and display a description as well."
-msgstr ""
-
-#: widgets/widget-person-profile.php:457
-msgid "Add new item"
-msgstr ""
-
-#: widgets/widget-person-profile.php:466
-msgid "Carousel items:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:469
-msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
-msgstr ""
-
-#: widgets/widget-person-profile.php:474
-msgid "Media type:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:476
-msgid "Image"
-msgstr ""
-
-#: widgets/widget-person-profile.php:477
-msgid "Video"
-msgstr ""
-
-#: widgets/widget-person-profile.php:490
-msgid "https://www.proteusthemes.com"
-msgstr ""
-
-#: widgets/widget-person-profile.php:491
-msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
-msgstr ""
-
-#: widgets/widget-person-profile.php:497
-msgid "Remove Carousel Item"
-msgstr ""
-
-#: widgets/widget-person-profile.php:503
-msgid "Add New Carousel Item"
-msgstr ""
-
-#: widgets/widget-person-profile.php:513
-msgid "Skills:"
-msgstr ""
-
-#: widgets/widget-person-profile.php:524
-msgid "Don't show"
-msgstr ""
-
-#: widgets/widget-person-profile.php:536
-msgid "Remove Skill"
-msgstr ""
-
-#: widgets/widget-person-profile.php:542
-msgid "Add New Skill"
-msgstr ""
-
-#: widgets/widget-person-profile.php:553
-msgid "Social icons:"
-msgstr ""
-
-#: widgets/widget-pricing-list.php:118
-msgid "Pricing list"
-msgstr ""
-
-#: widgets/widget-testimonials.php:299
-msgid "Testimonial"
-msgstr ""
+msgstr "Nieuwe aanbeveling toevoegen"

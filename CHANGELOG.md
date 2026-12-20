@@ -14,7 +14,7 @@ This file documents the v3.x → 5.0 line. The parallel 4.x line (used by Woonde
 
 ### Changed
 
-- The Spanish translation covers every string, and 40 wrong or unnatural strings in it are corrected.
+- The Czech, Danish, Dutch, French, German, Italian, Polish, Portuguese, Russian, Slovenian, Spanish, Swedish and Turkish translations cover every string, and the wrong or unnatural strings in them are corrected. The added and corrected strings are machine-translated and not yet reviewed by a native speaker.
 - Short strings with more than one possible meaning and strings with placeholders carry translator comments. No string changes.
 
 ## [5.1.3] – 2026-12-18
