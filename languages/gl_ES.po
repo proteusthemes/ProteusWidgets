@@ -1,0 +1,800 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"Language-Team: Galician\n"
+"Language: gl_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Páxina de Facebook"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Avatar do autor do testemuño"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Sobre nós"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Amosa perfís de persoas nun carrusel."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Imaxe da sección «Sobre nós»"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Ler máis"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Anterior"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Seguinte"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Persoas"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Distintivo:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "URL da imaxe:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Nome:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Descrición:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Ligazón:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Eliminar persoa"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Engadir persoa"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Pasar o carrusel automaticamente:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Si"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Non"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Intervalo (en milisegundos):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Acordeón"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Título:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL de «Ler máis»:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Se deixas este campo baleiro, a ligazón «Ler máis» non se amosará no widget."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Elementos do acordeón"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Contido:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Eliminar elemento"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Engadir elemento"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Autor"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Amosa os datos do autor cunha foto de Gravatar."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Autor que amosar:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Para engadir as iconas sociais a este widget, instala o plugin %sExtra User Details%s e enche os datos na sección &quot;Usuarios&quot;."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Banner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Bloque con ligazón, título e contido."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Abrir ligazón nunha lapela nova"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Caixa de folleto"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Widget para amosar arquivos descargables."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "URL do arquivo:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Subir arquivo"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Texto do folleto:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Icona do folleto:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Fai clic nunha das iconas de abaixo ou escolle unha manualmente no sitio web de %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Caixa «Gústame» de Facebook con algunhas opcións de personalización."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Páxina de FB para o «Gústame» (URL completo):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Ancho (en píxeles, mín.: 180, máx.: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Altura (en píxeles, mín.: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Ocultar foto de portada"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Ocultar caras de amigos"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Amosar publicacións da páxina"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Usar cabeceira pequena"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Páxina destacada"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Amosa a imaxe destacada, o título e un breve extracto da páxina escollida."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Páxina:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Edita o texto e a imaxe da páxina destacada escollida:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Deseño:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Con imaxe grande"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Con imaxe pequena, en liña"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Amosar a ligazón «Ler máis»?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Texto de «Ler máis»:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Se queres editar a imaxe e o texto deste widget, %sle este artigo%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Mapa de Google"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Xera un mapa de Google coas coordenadas indicadas (escolle o estilo do mapa e outros axustes)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Latitude e lonxitude do centro do mapa:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Obtén isto en %s (fai clic co botón dereito no mapa e escolle «Que hai aquí?») ou en %s. Latitude e lonxitude separadas por unha coma."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Zoom (canto máis, máis preto):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Tipo:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Estilo:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Altura do mapa (en píxeles):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Lugares"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Título do lugar:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Amósase ao pasar o rato por riba do marcador."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Latitude e lonxitude deste lugar:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "O mesmo formato que o do centro do mapa, arriba."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL da icona propia do marcador:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Eliminar lugar"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Engadir lugar"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Caixa con icona"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Bloque con ligazón, título, texto e icona de Font Awesome."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Texto:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL de calquera páxina, opcional."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Icona:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Destacar este widget."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Últimas novas"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Amosa unha ou máis entradas recentes."
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Por"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Presentación:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Caixa (unha entrada)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Destacada (unha entrada)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "En liña (varias entradas)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Número de orde da entrada desde:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Ata:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Ligazón a máis novas:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Entradas de (autor):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Todos os usuarios"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Entradas de (categoría):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Todas as categorías"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Número de orde da entrada:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Contador de números"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Widget con varios contadores animados."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Velocidade da conta (en milisegundos):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Contadores"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Número:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Valor da barra de progreso:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Introduce un número de 0 a 100, que corresponde á porcentaxe da barra de progreso."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Eliminar contador"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Engadir contador"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Horario de apertura"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "O widget amosa o horario de apertura de cada día cun texto opcional."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Domingo"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Luns"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Martes"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Mércores"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Xoves"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Venres"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Sábado"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "PECHADO"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "aberto"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "a"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Separador entre horas:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Texto para os días pechados:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Texto baixo o horario con información adicional (por exemplo, a hora de xantar):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Perfil de persoa"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Widget que amosa o perfil dunha persoa cunha foto."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Foto de"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Atópame en:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Ligazón (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Etiqueta:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Lugar:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Lugar concreto:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Botón/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Para desactivar o botón da CTA, deixa baleiro o campo do texto do botón."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Texto do botón:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "URL do botón:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Abrir a ligazón do botón nunha lapela nova!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Introdución:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Etiquetas:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Separa as etiquetas cunha coma. Exemplo: primeira etiqueta, segunda etiqueta, terceira etiqueta"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Abrir ligazóns nunha lapela nova"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Elementos da lista de iconas:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Destacar este elemento!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Fará este elemento máis grande e tamén amosará unha descrición."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Eliminar elemento"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Engadir elemento"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Elementos do carrusel:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Nota: para que a transición entre as imaxes sexa suave, usa imaxes do mesmo tamaño. Se tamén tes un vídeo no carrusel, usa imaxes con proporción 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Tipo de medio:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Imaxe"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Vídeo"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Opcional. Só funciona co tipo de medio Imaxe. Se o defines, a imaxe ligará ao URL indicado."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Eliminar elemento do carrusel"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Engadir elemento ao carrusel"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Habilidades:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Valoración:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Non amosar"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Eliminar habilidade"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Engadir habilidade"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Iconas sociais:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Escolle a icona social:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Eliminar icona social"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Engadir icona social"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Lista de prezos"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Amosa unha lista de prezos sinxela"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Título do widget:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Elementos:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Lista de prezos"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Distintivo:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Prezo:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Bloque con ligazón e icona de Skype ou de teléfono."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Nome de usuario de Skype:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Exemplos de uso: %1$sskype:your_skype_username%2$s ou %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Iconas sociais"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Iconas sociais"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Pasos"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Amosa varios pasos do teu proceso."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Pasos:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Paso:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Eliminar paso"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Engadir paso"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Testemuños"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Testemuño"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Cita:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Autor:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Descrición do autor:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Avatar do autor:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Eliminar testemuño"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Engadir testemuño"

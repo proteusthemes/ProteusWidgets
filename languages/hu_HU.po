@@ -1,0 +1,800 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook oldal"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Vélemény szerzőjének avatarja"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Rólunk"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Személyprofilok megjelenítése karusszelben."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Kép rólunk"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Bővebben"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Előző"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Következő"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Személyek"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Jelvény:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "Kép URL:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Név:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Leírás:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Hivatkozás:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Személy eltávolítása"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Új személy hozzáadása"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Karusszel automatikus léptetése:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Igen"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Nem"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Időköz (ezredmásodpercben):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Harmonika"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Cím:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "Bővebben hivatkozás:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Ha ezt a mezőt üresen hagyjuk, a Bővebben hivatkozás nem jelenik meg a widgetben."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Harmonika elemei"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Tartalom:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Elem eltávolítása"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Új elem hozzáadása"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Szerző"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "A szerző adatainak megjelenítése Gravatar fotóval."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Szerző:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Ha közösségi ikonokat szeretnénk ehhez a widgethez, telepítsük az %sExtra User Details%s bővítményt, és töltsük ki az adatokat a &quot;Felhasználók&quot; részben."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Banner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Hivatkozással ellátható blokk címmel és tartalommal."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Megnyitás új lapon"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Brosúradoboz"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Widget letölthető fájlok megjelenítéséhez."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "Fájl URL:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Fájl feltöltése"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Brosúra szövege:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Brosúra ikonja:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Kattintsunk az alábbi ikonok egyikére, vagy válasszunk egyet kézzel a %s webhelyen."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Facebook „Tetszik” doboz néhány testreszabási beállítással."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Kedvelendő FB oldal (teljes URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Szélesség (pixelben, min: 180, max: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Magasság (pixelben, min: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Borítókép elrejtése"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Ismerősök arcának elrejtése"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Az oldal bejegyzéseinek mutatása"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Kis fejléc használata"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Kiemelt oldal"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "A kiválasztott oldal kiemelt képének, címének és rövid kivonatának megjelenítése."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Oldal:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "A kiválasztott kiemelt oldal szövegének és képének szerkesztése:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Elrendezés:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Nagy képpel"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Kis képpel, egy sorban"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Bővebben hivatkozás megjelenítése?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Bővebben szövege:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Ha a widget képét és szövegét szerkeszteni szeretnénk, %solvassuk el ezt a cikket%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Google térkép"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Google térkép a megadott koordinátákkal (térképstílus és egyéb beállítások)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "A térkép közepének földrajzi szélessége és hosszúsága:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Ezt a %s oldalon kaphatjuk meg (kattintsunk jobb gombbal a térképre, és válasszuk a „Mi van itt?” lehetőséget), vagy itt: %s. A földrajzi szélességet és hosszúságot vesszővel válasszuk el."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Nagyítás (nagyobb = közelebb):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Típus:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Stílus:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Térkép magassága (pixelben):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Helyszínek"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Helyszín neve:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Ez akkor jelenik meg, ha az egérmutatót a jelölő fölé visszük."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "A helyszín földrajzi szélessége és hosszúsága:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Ugyanaz a formátum, mint fent a térkép közepénél."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "Egyéni jelölőikon URL:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Helyszín eltávolítása"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Új helyszín hozzáadása"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Ikondoboz"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Hivatkozással ellátható blokk címmel, szöveggel és Font Awesome ikonnal."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Szöveg:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "Bármely oldal URL-je, nem kötelező."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Ikon:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "A widget kiemelése."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Friss hírek"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Egy vagy több legfrissebb bejegyzés megjelenítése."
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Írta"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Megjelenés:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Doboz (egy bejegyzés)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Kiemelt (egy bejegyzés)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Egy sorban (több bejegyzés)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Bejegyzés sorszáma ettől:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Eddig:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "További hírek hivatkozása:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Bejegyzések (szerző):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Összes felhasználó"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Bejegyzések (kategória):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Összes kategória"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Bejegyzés sorszáma:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Számláló"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Widget több animált számlálóval."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Számlálási sebesség (ezredmásodpercben):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Számlálók"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Szám:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Folyamatjelző értéke:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Adjunk meg egy számot 0 és 100 között, amely a folyamatjelző százalékos értékének felel meg."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Számláló eltávolítása"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Új számláló hozzáadása"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Nyitvatartás"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "A widget naponként mutatja a nyitvatartást, opcionális szöveggel."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "vasárnap"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "hétfő"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "kedd"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "szerda"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "csütörtök"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "péntek"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "szombat"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ZÁRVA"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "nyitva"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "–"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Elválasztó az órák között:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Szöveg a szünnapokhoz:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Szöveg a nyitvatartási táblázat alatt további információkhoz (például ebédidő):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Személyprofil"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Widget egy személy profiljával és fényképével."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "A képen:"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Elérhetőségeim:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Hivatkozás (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Címke:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Helyszín:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Pontos helyszín:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Gomb/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "A CTA gomb kikapcsolásához hagyjuk üresen a gomb szövegének mezőjét."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Gomb szövege:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "Gomb URL:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Gombhivatkozás megnyitása új lapon!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Bemutatkozás:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Címkék:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "A címkéket vesszővel válasszuk el. Példa: első címke, második címke, harmadik címke"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Megnyitás új lapon"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Ikonlista elemei:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Elem beállítása kiemeltként!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Ettől az elem nagyobb lesz, és a leírás is megjelenik."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Elem eltávolítása"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Új elem hozzáadása"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Karusszel elemei:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Megjegyzés: a képek közötti egyenletes átmenethez használjunk azonos méretű képeket. Ha a karusszelben videó is van, használjunk 16:9 arányú képeket."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Médiatípus:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Kép"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Videó"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Nem kötelező. Csak Kép médiatípussal működik. Ha meg van adva, a kép a megadott URL-re mutat."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Karusszelelem eltávolítása"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Új karusszelelem hozzáadása"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Készségek:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Értékelés:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Ne jelenjen meg"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Készség eltávolítása"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Új készség hozzáadása"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Közösségi ikonok:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Közösségi ikon kiválasztása:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Közösségi ikon eltávolítása"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Új közösségi ikon hozzáadása"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Árlista"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Egyszerű árlista megjelenítése"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Widget címe:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Elemek:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Árlista"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Jelvény:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Ár:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Hivatkozással ellátható blokk Skype- vagy telefonikonnal."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Skype-felhasználónév:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Példák: %1$sskype:your_skype_username%2$s vagy %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Közösségi ikonok"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Közösségi ikonok"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Lépések"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Egy folyamat több lépésének megjelenítése."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Lépések:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Lépés:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Lépés eltávolítása"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Új lépés hozzáadása"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Vélemények"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Vélemény"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Idézet:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Szerző:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Szerző leírása:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Szerző avatarja:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Vélemény eltávolítása"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Új vélemény hozzáadása"

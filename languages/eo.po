@@ -1,0 +1,800 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"Language-Team: Esperanto\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook-paĝo"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Avataro de atestanto"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Pri ni"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Montras personajn profilojn en karuselo."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Bildo pri ni"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Legi plu"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Antaŭa"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Sekva"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Homoj"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Insigno:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "Bilda URL:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Nomo:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Priskribo:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Ligilo:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Forigi personon"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Aldoni personon"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Aŭtomate turni la karuselon:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Jes"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Ne"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Intervalo (en milisekundoj):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Akordiono"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Titolo:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL por legi plu:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Se vi lasas ĉi tiun kampon malplena, la ligilo \"Legi plu\" ne aperos en la kromprogrameto."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Eroj de akordiono"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Enhavo:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Forigi eron"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Aldoni eron"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Aŭtoro"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Montras detalojn pri la aŭtoro kun Gravatar-foto."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Montri aŭtoron:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Por aldoni la sociajn piktogramojn al ĉi tiu kromprogrameto, bonvolu instali la kromprogramon %sExtra User Details%s kaj plenigi la detalojn en la sekcio &quot;Uzantoj&quot;."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Standardo"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Ligebla bloko kun titolo kaj enhavo."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Malfermi ligilon en nova langeto"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Broŝura skatolo"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Kromprogrameto por montri elŝuteblajn dosierojn."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "Dosiera URL:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Alŝuti dosieron"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Broŝura teksto:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Broŝura piktogramo:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Alklaku unu el la piktogramoj sube aŭ elektu unu permane el la retejo %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Facebook-skatolo por ŝatoj, kun kelkaj agordoj."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Ŝatota FB-paĝo (la tuta URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Larĝo (en pikseloj, min.: 180, maks.: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Alto (en pikseloj, min.: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Kaŝi kovrilan foton"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Kaŝi vizaĝojn de amikoj"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Montri paĝajn afiŝojn"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Uzi malgrandan kapon"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Elstarigita paĝo"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Montras la elstarigitan bildon, titolon kaj mallongan eltiraĵon de la elektita paĝo."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Paĝo:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Redakti tekston kaj bildon de la elektita elstarigita paĝo:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Aranĝo:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Kun granda bildo"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Kun malgranda bildo, enlinie"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Ĉu montri ligilon \"Legi plu\"?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Teksto de \"Legi plu\":"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Se vi volas redakti la bildon kaj tekston de ĉi tiu kromprogrameto, bonvolu %slegi ĉi tiun artikolon%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Google-mapo"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Generas Google-mapon kun donitaj koordinatoj (elektu mapan stilon kaj aliajn agordojn)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Latitudo kaj longitudo de la mapcentro:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Akiru ĉi tion el %s (dekstre alklaku la mapon kaj elektu \"Kio estas ĉi tie?\") aŭ el %s. Latitudo kaj longitudo apartigitaj per komo."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Zomo (pli granda = pli proksime):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Tipo:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Stilo:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Alto de la mapo (en pikseloj):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Lokoj"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Titolo de la loko:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Tio aperas, kiam la muso ŝvebas super la pinglo."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Latitudo kaj longitudo de ĉi tiu loko:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "La sama formato kiel supre por la mapcentro."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL de propra pinglo-piktogramo:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Forigi lokon"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Aldoni lokon"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Piktograma skatolo"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Ligebla bloko kun titolo, teksto kaj Font Awesome-piktogramo."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Teksto:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL al iu ajn paĝo, nedeviga."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Piktogramo:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Elstarigi la kromprogrameton."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Lastaj novaĵoj"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Montras unu aŭ plurajn lastajn afiŝojn."
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "De"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Montra tipo:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Skatolo (unu afiŝo)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Elstarigita (unu afiŝo)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Enlinia (pluraj afiŝoj)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Ordnumero de afiŝo, de:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Ĝis:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Ligilo al pliaj novaĵoj:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Afiŝoj de (aŭtoro):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Ĉiuj uzantoj"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Afiŝoj el (kategorio):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Ĉiuj kategorioj"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Ordnumero de afiŝo:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Nombrilo"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Kromprogrameto kun pluraj animaciaj nombriloj."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Rapido de nombrado (en milisekundoj):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Nombriloj"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Nombro:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Valoro de progresbreto:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Enigu nombron de 0 ĝis 100, kiu respondas al la procento de la progresbreto."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Forigi nombrilon"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Aldoni nombrilon"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Malfermaj horoj"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Montras la malfermajn horojn por ĉiu tago, kun nedeviga teksto."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "dimanĉo"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "lundo"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "mardo"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "merkredo"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "ĵaŭdo"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "vendredo"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "sabato"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "FERMITE"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "malfermite"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "ĝis"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Apartigilo inter horoj:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Teksto por fermitaj tagoj:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Teksto sub la horaro por aldonaj informoj (ekzemple tagmanĝa paŭzo):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Persona profilo"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Kromprogrameto, kiu montras la profilon de persono kun foto."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Foto de"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Renkontu min ĉe:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Ligilo (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Etikedo:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Loko:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Preciza loko:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Butono/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Por malebligi la CTA-butonon, simple lasu la kampon de butona teksto malplena."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Butona teksto:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "Butona URL:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Malfermi butonan ligilon en nova langeto!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Enkonduko:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Etikedoj:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Apartigu la etikedojn per komo. Ekzemplo: unua etikedo, dua etikedo, tria etikedo"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Malfermi ligilojn en nova langeto"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Eroj de piktogramlisto:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Elstarigi ĉi tiun eron!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Tio igos ĉi tiun eron pli granda kaj montros ankaŭ priskribon."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Forigi eron"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Aldoni eron"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Eroj de karuselo:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Noto: por glata transiro inter viaj bildoj, bonvolu uzi samgrandajn bildojn. Se vi havas ankaŭ filmeton en la karuselo, uzu bildojn kun proporcio 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Tipo de aŭdvidaĵo:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Bildo"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Filmeto"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Nedeviga. Funkcias nur kun la tipo Bildo. Se agordita, la bildo ligos al la indikita URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Forigi karuselan eron"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Aldoni karuselan eron"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Kapabloj:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Pritakso:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Ne montri"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Forigi kapablon"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Aldoni kapablon"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Sociaj piktogramoj:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Elektu socian piktogramon:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Forigi socian piktogramon"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Aldoni socian piktogramon"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Prezlisto"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Montras simplan prezliston"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Kromprogrameta titolo:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Eroj:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Prezlisto"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Insigno:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Prezo:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Ligebla bloko kun piktogramo de Skype aŭ telefono."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Skype-uzantnomo:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Ekzemploj de uzo: %1$sskype:your_skype_username%2$s aŭ %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Sociaj piktogramoj"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Sociaj piktogramoj"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Paŝoj"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Montras plurajn paŝojn de via procezo."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Paŝoj:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Paŝo:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Forigi paŝon"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Aldoni paŝon"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Atestoj"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Atesto"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Citaĵo:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Aŭtoro:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Priskribo de aŭtoro:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Avataro de aŭtoro:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Forigi ateston"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Aldoni ateston"

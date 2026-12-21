@@ -1,0 +1,800 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"Language-Team: Frisian\n"
+"Language: fy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook-side"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Avatar fan de skriuwer fan de tsjûgenis"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Oer ús"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Lit persoansprofilen sjen yn in karrousel."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Ôfbylding ‘Oer ús’"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Lês mear"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Foarige"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Folgjende"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Persoanen"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Badge:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "Ôfbyldings-URL:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Namme:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Beskriuwing:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Keppeling:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Persoan fuortsmite"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Nije persoan tafoegje"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Karrousel automatysk draaie:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Ja"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Nee"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Ynterval (yn millisekonden):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Akkordeon"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Titel:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "Lês-mear-URL:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "As do dit fjild leech litst, wurdt de keppeling ‘Lês mear’ net yn de widget toand."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Akkordeonitems"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Ynhâld:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Item fuortsmite"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Nij item tafoegje"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Skriuwer"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Lit gegevens fan de skriuwer sjen mei in Gravatar-foto."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Skriuwer sjen litte:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Om sosjale ikoanen oan dizze widget ta te foegjen, ynstallearje de plugin %sExtra User Details%s en folje de gegevens yn by de seksje &quot;Brûkers&quot;."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Banner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Blok mei keppeling, titel en ynhâld."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Keppeling yn nij ljepblêd iepenje"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Brosjuerefak"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Widget foar bestannen om te downloaden."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "Bestâns-URL:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Bestân oplade"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Brosjueretekst:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Brosjuere-ikoan:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Klik op it ikoan hjirûnder of selektearje it sels fan de webside %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Facebook-fak om de side te liken, mei in pear oanpassingsopsjes."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "FB-side om te liken (de hiele URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Breedte (yn piksels, min. 180, maks. 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Hichte (yn piksels, min. 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Omslachfoto ferbergje"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Gesichten fan freonen ferbergje"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Sideberjochten sjen litte"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Lytse koptekst brûke"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Útstalde side"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Lit de útstalde ôfbylding, de titel en in koart úttreksel fan de selektearre side sjen."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Side:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Tekst en ôfbylding fan de selektearre útstalde side bewurkje:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Yndieling:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Mei grutte ôfbylding"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Mei lytse ôfbylding, op ien rigel"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Keppeling ‘Lês mear’ sjen litte?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "‘Lês mear’-tekst:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "As do de ôfbylding en de tekst fan dizze widget bewurkje wolst, %slês dan dit artikel%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Google-kaart"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Makket in Google-kaart mei de opjûne koördinaten (kies in kaartstyl en oare ynstellings)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Breedte- en lingtegraad fan it kaartsintrum:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Fyn dit op %s (klik mei de rjochter mûsknop op de kaart en kies “What's here?”) of %s. Breedte- en lingtegraad skieden troch in komma."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Zoomnivo (heger is tichterby):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Kaarttype:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Styl:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Hichte fan de kaart (yn piksels):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Lokaasjes"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Titel fan de lokaasje:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Dit wurdt toand as de mûs oer de markearring giet."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Breedte- en lingtegraad fan dizze lokaasje:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Itselde formaat as hjirboppe foar it kaartsintrum."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL fan eigen markearringsikoan:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Lokaasje fuortsmite"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Nije lokaasje tafoegje"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Ikoanfak"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Blok mei keppeling, titel, tekst en Font Awesome-ikoan."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Tekst:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL fan in side, opsjoneel."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Ikoan:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Dizze widget markearje."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Lêste nijs"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Lit ien of mear fan de lêste berjochten sjen."
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Troch"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Werjeftetype:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Fak (ien berjocht)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Útstald (ien berjocht)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Op ien rigel (mear berjochten)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Berjochten fan folchnûmer:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Oant:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Keppeling ‘Mear nijs’:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Berjochten fan (skriuwer):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Alle brûkers"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Berjochten út (kategory):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Alle kategoryen"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Folchnûmer fan it berjocht:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Getalteller"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Widget mei meardere animearre tellers."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Teltempo (yn millisekonden):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Tellers"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Getal:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Wearde fan de fuortgongsbalke:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Fier in getal fan 0 oant 100 yn; dat is it persintaazje fan de fuortgongsbalke."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Teller fuortsmite"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Nije teller tafoegje"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Iepeningstiden"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Widget mei iepeningstiden per dei en opsjonele tekst."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Snein"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Moandei"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Tiisdei"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Woansdei"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Tongersdei"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Freed"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Sneon"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "SLETTEN"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "iepen"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "oant"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Skiedingsteken tusken tiden:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Tekst foar sletten dagen:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Tekst ûnder de tabel foar ekstra ynformaasje (bygelyks middeisskoft):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Persoansprofyl"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Widget dy’t in persoansprofyl mei in foto sjen lit."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Foto fan"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Fyn my op:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Keppeling (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Etiket:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Lokaasje:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Spesifike lokaasje:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Knop/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Om de CTA-knop út te skeakeljen, lit it fjild foar de knoptekst gewoan leech."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Knoptekst:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "Knop-URL:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Knopkeppeling yn nij ljepblêd iepenje!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Ynlieding:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Tags:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Skied de tags mei in komma. Foarbyld: earste tag, twadde tag, tredde tag"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Keppelings yn nij ljepblêd iepenje"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Ikoanlistitems:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Dit item útstalle!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Dit makket it item grutter en lit ek in beskriuwing sjen."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Item fuortsmite"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Nij item tafoegje"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Karrouselitems:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Opmerking: brûk ôfbyldings fan gelikense grutte foar in floeiende oergong tusken dyn ôfbyldings. As der ek in fideo yn de karrousel stiet, brûk dan ôfbyldings mei in ferhâlding fan 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Mediatype:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Ôfbylding"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Fideo"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Opsjoneel. Wurket allinnich mei it mediatype Ôfbylding. As dit ynsteld is, keppelet de ôfbylding nei de opjûne URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Karrouselitem fuortsmite"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Nij karrouselitem tafoegje"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Feardichheden:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Wurdearring:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Net sjen litte"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Feardichheid fuortsmite"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Nije feardichheid tafoegje"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Sosjale ikoanen:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Sosjaal ikoan selektearje:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Sosjaal ikoan fuortsmite"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Nij sosjaal ikoan tafoegje"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Priislist"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Lit in ienfâldige priislist sjen"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Widgettitel:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Items:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Priislist"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Badge:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Priis:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Blok mei keppeling en in Skype- of telefoanikoan."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Skype-brûkersnamme:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Foarbylden: %1$sskype:your_skype_username%2$s of %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Sosjale ikoanen"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Sosjale ikoanen"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Stappen"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Lit meardere stappen fan dyn proses sjen."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Stappen:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Stap:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Stap fuortsmite"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Nije stap tafoegje"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Tsjûgenissen"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Tsjûgenis"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Sitaat:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Skriuwer:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Beskriuwing fan de skriuwer:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Avatar fan de skriuwer:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Tsjûgenis fuortsmite"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Nije tsjûgenis tafoegje"
