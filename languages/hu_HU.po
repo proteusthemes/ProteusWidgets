@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Hungarian\n"
 "Language: hu_HU\n"
 "MIME-Version: 1.0\n"
@@ -16,11 +16,11 @@ msgstr ""
 
 #: widgets/views/widget-facebook.php:10
 msgid "Facebook page"
-msgstr "Facebook oldal"
+msgstr "Facebook-oldal"
 
 #: widgets/views/widget-testimonials.php:48
 msgid "Testimonial author avatar"
-msgstr "Vélemény szerzőjének avatarja"
+msgstr "Visszajelzés szerzőjének avatarja"
 
 #: widgets/widget-about-us.php:22
 msgid "About Us"
@@ -107,11 +107,11 @@ msgstr "Cím:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "Bővebben hivatkozás:"
+msgstr "„Bővebben” hivatkozás URL:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Ha ezt a mezőt üresen hagyjuk, a Bővebben hivatkozás nem jelenik meg a widgetben."
+msgstr "Ha ezt a mezőt üresen hagyjuk, a „Bővebben” hivatkozás nem jelenik meg a widgetben."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -157,7 +157,7 @@ msgstr "Hivatkozással ellátható blokk címmel és tartalommal."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
-msgstr "Megnyitás új lapon"
+msgstr "Hivatkozás megnyitása új lapon"
 
 #: widgets/widget-brochure-box.php:20
 msgid "Brochure Box"
@@ -199,7 +199,7 @@ msgstr "Facebook „Tetszik” doboz néhány testreszabási beállítással."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
-msgstr "Kedvelendő FB oldal (teljes URL):"
+msgstr "Kedvelendő FB-oldal (teljes URL):"
 
 #: widgets/widget-facebook.php:132
 msgid "Width (in pixels, Min: 180, Max: 500):"
@@ -251,15 +251,15 @@ msgstr "Nagy képpel"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Kis képpel, egy sorban"
+msgstr "Kis képpel a szöveg mellett"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "Bővebben hivatkozás megjelenítése?"
+msgstr "„Bővebben” hivatkozás megjelenítése?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Bővebben szövege:"
+msgstr "„Bővebben” hivatkozás szövege:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -366,10 +366,14 @@ msgstr "Friss hírek"
 msgid "Displays one or more latest posts."
 msgstr "Egy vagy több legfrissebb bejegyzés megjelenítése."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "További hírek"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
-msgstr "Írta"
+msgstr "Írta:"
 
 #: widgets/widget-latest-news.php:204
 msgid "Display type:"
@@ -385,7 +389,7 @@ msgstr "Kiemelt (egy bejegyzés)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Egy sorban (több bejegyzés)"
+msgstr "Tömör lista (több bejegyzés)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -546,7 +550,7 @@ msgstr "Hivatkozás (URL):"
 
 #: widgets/widget-person-profile.php:386
 msgid "Label:"
-msgstr "Címke:"
+msgstr "Felirat:"
 
 #: widgets/widget-person-profile.php:406
 msgid "Location:"
@@ -590,7 +594,7 @@ msgstr "A címkéket vesszővel válasszuk el. Példa: első címke, második c�
 
 #: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
 msgid "Open links in new tab"
-msgstr "Megnyitás új lapon"
+msgstr "Hivatkozások megnyitása új lapon"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
@@ -766,13 +770,13 @@ msgstr "Lépés eltávolítása"
 msgid "Add New Step"
 msgstr "Új lépés hozzáadása"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
-msgstr "Vélemények"
+msgstr "Visszajelzések"
 
 #: widgets/widget-testimonials.php:330
 msgid "Testimonial"
-msgstr "Vélemény"
+msgstr "Visszajelzés"
 
 #. translators: The testimonial's quoted text, not a price quote.
 #: widgets/widget-testimonials.php:337
@@ -793,8 +797,8 @@ msgstr "Szerző avatarja:"
 
 #: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"
-msgstr "Vélemény eltávolítása"
+msgstr "Visszajelzés eltávolítása"
 
 #: widgets/widget-testimonials.php:390
 msgid "Add New Testimonial"
-msgstr "Új vélemény hozzáadása"
+msgstr "Új visszajelzés hozzáadása"

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: German (Switzerland, Informal)\n"
 "Language: de_CH_informal\n"
 "MIME-Version: 1.0\n"
@@ -107,11 +107,11 @@ msgstr "Titel:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "URL für «Mehr lesen»:"
+msgstr "«Mehr lesen»-URL:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Wenn du dieses Feld leer lässt, wird der Link «Mehr lesen» nicht im Widget angezeigt."
+msgstr "Wenn du dieses Feld leer lässt, wird der «Mehr lesen»-Link nicht im Widget angezeigt."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -153,7 +153,7 @@ msgstr "Banner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Verknüpfbarer Block mit Titel und Inhalt."
+msgstr "Verlinkbarer Block mit Titel und Inhalt."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -251,15 +251,15 @@ msgstr "Mit grossem Bild"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Mit kleinem Bild, in der Zeile"
+msgstr "Mit kleinem Bild neben dem Text"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "Link «Mehr lesen» anzeigen?"
+msgstr "«Mehr lesen»-Link anzeigen?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Text für «Mehr lesen»:"
+msgstr "«Mehr lesen»-Text:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -277,13 +277,13 @@ msgstr "Erstellt eine Google-Karte mit gegebenen Koordinaten (Kartendesign und a
 
 #: widgets/widget-google-map.php:153
 msgid "Latitude and longitude of the map center:"
-msgstr "Breite und Länge der Kartenmitte:"
+msgstr "Breitengrad und Längengrad der Kartenmitte:"
 
 #. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
 #: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Diese Angaben erhältst du über %s (Rechtsklick auf die Karte und «Was ist hier?» wählen) oder %s. Breite und Länge, durch Komma getrennt."
+msgstr "Diese Angaben erhältst du über %s (Rechtsklick auf die Karte und «Was ist hier?» wählen) oder %s. Breitengrad und Längengrad, durch Komma getrennt."
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
@@ -316,7 +316,7 @@ msgstr "Wird angezeigt, wenn die Maus über den Pin fährt."
 
 #: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
-msgstr "Breite und Länge dieses Standorts:"
+msgstr "Breitengrad und Längengrad dieses Standorts:"
 
 #: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
@@ -340,7 +340,7 @@ msgstr "Symbolbox"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Verknüpfbarer Block mit Titel, Text und Font-Awesome-Symbol."
+msgstr "Verlinkbarer Block mit Titel, Text und Font-Awesome-Symbol."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -366,6 +366,10 @@ msgstr "Neueste Nachrichten"
 msgid "Displays one or more latest posts."
 msgstr "Zeigt einen oder mehrere der neuesten Beiträge an."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Weitere Nachrichten"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Hervorgehoben (ein Beitrag)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "In der Zeile (mehrere Beiträge)"
+msgstr "Liste (mehrere Beiträge)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Verknüpfbarer Block mit Skype- oder Telefonsymbol."
+msgstr "Verlinkbarer Block mit Skype- oder Telefonsymbol."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -766,7 +770,7 @@ msgstr "Schritt entfernen"
 msgid "Add New Step"
 msgstr "Neuen Schritt hinzufügen"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Referenzen"
 

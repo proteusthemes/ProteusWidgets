@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Welsh\n"
 "Language: cy\n"
 "MIME-Version: 1.0\n"
@@ -187,7 +187,7 @@ msgstr "Eicon y llyfryn:"
 #: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
 #, php-format
 msgid "Click on the icon below or manually select from the %s website."
-msgstr "Cliciwch ar eicon isod neu ddewiswch un â llaw ar wefan %s."
+msgstr "Cliciwch ar eicon isod neu dewiswch un â llaw ar wefan %s."
 
 #: widgets/widget-facebook.php:20
 msgid "Facebook"
@@ -251,7 +251,7 @@ msgstr "Gyda llun mawr"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Gyda llun bach, mewn llinell"
+msgstr "Gyda llun bach wrth ochr y testun"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Newyddion diweddaraf"
 msgid "Displays one or more latest posts."
 msgstr "Yn dangos un neu ragor o'r cofnodion diweddaraf."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Rhagor o newyddion"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Amlwg (un cofnod)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Mewn llinell (sawl cofnod)"
+msgstr "Rhestr gryno (sawl cofnod)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -566,7 +570,7 @@ msgstr "I analluogi'r botwm CTA, gadewch faes testun y botwm yn wag."
 
 #: widgets/widget-person-profile.php:424
 msgid "Button text:"
-msgstr "Testun botwm:"
+msgstr "Testun y botwm:"
 
 #: widgets/widget-person-profile.php:429
 msgid "Button URL:"
@@ -594,7 +598,7 @@ msgstr "Agor dolenni mewn tab newydd"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
-msgstr "Eitemau rhestr eiconau:"
+msgstr "Eitemau'r rhestr eiconau:"
 
 #: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
 msgid "URL:"
@@ -766,7 +770,7 @@ msgstr "Tynnu cam"
 msgid "Add New Step"
 msgstr "Ychwanegu cam"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Tystebau"
 

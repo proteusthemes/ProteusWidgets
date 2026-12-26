@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Catalan (Valencian)\n"
 "Language: ca_valencia\n"
 "MIME-Version: 1.0\n"
@@ -83,7 +83,7 @@ msgstr "Afegir una persona"
 
 #: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
 msgid "Automatically cycle the carousel:"
-msgstr "Passar el carrusel automàticament:"
+msgstr "Avançar el carrusel automàticament:"
 
 #: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
 msgid "Yes"
@@ -131,7 +131,7 @@ msgstr "Afegir un element"
 
 #: widgets/widget-author.php:20
 msgid "Author"
-msgstr "Autor/a"
+msgstr "Autor"
 
 #: widgets/widget-author.php:21
 msgid "Displays author details with a gravatar photo."
@@ -139,7 +139,7 @@ msgstr "Mostra les dades de l'autor amb una foto de Gravatar."
 
 #: widgets/widget-author.php:83
 msgid "Display author:"
-msgstr "Mostrar l'autor/a:"
+msgstr "Mostrar l'autor:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-author.php:93
@@ -153,11 +153,11 @@ msgstr "Bàner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Bloc enllaçable amb títol i contingut."
+msgstr "Bloc que fa d'enllaç, amb títol i contingut."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
-msgstr "Obri l'enllaç en una pestanya nova"
+msgstr "Obrir l'enllaç en una pestanya nova"
 
 #: widgets/widget-brochure-box.php:20
 msgid "Brochure Box"
@@ -165,7 +165,7 @@ msgstr "Caixa de fullet"
 
 #: widgets/widget-brochure-box.php:21
 msgid "Widget for displaying downloadable files."
-msgstr "Giny per a mostrar fitxers descarregables."
+msgstr "Giny per a mostrar fitxers baixables."
 
 #: widgets/widget-brochure-box.php:104
 msgid "File URL:"
@@ -211,19 +211,19 @@ msgstr "Alçada (en píxels, mín.: 70):"
 
 #: widgets/widget-facebook.php:143
 msgid "Hide cover photo"
-msgstr "Amaga la foto de portada"
+msgstr "Amagar la foto de portada"
 
 #: widgets/widget-facebook.php:146
 msgid "Hide friend's faces"
-msgstr "Amaga les cares dels amics"
+msgstr "Amagar les cares dels amics"
 
 #: widgets/widget-facebook.php:149
 msgid "Show page posts"
-msgstr "Mostra les publicacions de la pàgina"
+msgstr "Mostrar les publicacions de la pàgina"
 
 #: widgets/widget-facebook.php:152
 msgid "Use small header"
-msgstr "Utilitza la capçalera xicoteta"
+msgstr "Utilitzar la capçalera xicoteta"
 
 #: widgets/widget-featured-page.php:28
 msgid "Featured Page"
@@ -251,7 +251,7 @@ msgstr "Amb imatge gran"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Amb imatge xicoteta, en línia"
+msgstr "Amb imatge xicoteta, al costat del text"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -324,7 +324,7 @@ msgstr "El mateix format que el del centre del mapa, a dalt."
 
 #: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
-msgstr "URL d'icona pròpia del marcador:"
+msgstr "URL de la icona personalitzada del marcador:"
 
 #: widgets/widget-google-map.php:213
 msgid "Remove Location"
@@ -340,7 +340,7 @@ msgstr "Caixa d'icona"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Bloc enllaçable amb títol, text i una icona de Font Awesome."
+msgstr "Bloc que fa d'enllaç, amb títol, text i una icona de Font Awesome."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -356,7 +356,7 @@ msgstr "Icona:"
 
 #: widgets/widget-icon-box.php:189
 msgid "Highlight this widget."
-msgstr "Destaca este giny."
+msgstr "Destacar este giny."
 
 #: widgets/widget-latest-news.php:16
 msgid "Latest News"
@@ -365,6 +365,10 @@ msgstr "Últimes notícies"
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
 msgstr "Mostra una o més de les últimes entrades."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Més notícies"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -385,7 +389,7 @@ msgstr "Destacada (una entrada)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "En línia (diverses entrades)"
+msgstr "Llista (diverses entrades)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -438,7 +442,7 @@ msgstr "Comptadors"
 
 #: widgets/widget-number-counter.php:178
 msgid "Number:"
-msgstr "Número:"
+msgstr "Nombre:"
 
 #: widgets/widget-number-counter.php:184
 msgid "Progress bar value:"
@@ -446,7 +450,7 @@ msgstr "Valor de la barra de progrés:"
 
 #: widgets/widget-number-counter.php:186
 msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
-msgstr "Introduïu un número del 0 al 100, que correspon al percentatge de la barra de progrés."
+msgstr "Introduïu un nombre del 0 al 100, que correspon al percentatge de la barra de progrés."
 
 #: widgets/widget-number-counter.php:203
 msgid "Remove Counter"
@@ -574,7 +578,7 @@ msgstr "URL del botó:"
 
 #: widgets/widget-person-profile.php:435
 msgid "Open button link in new tab!"
-msgstr "Obri l'enllaç del botó en una pestanya nova!"
+msgstr "Obrir l'enllaç del botó en una pestanya nova!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
@@ -590,7 +594,7 @@ msgstr "Separeu les etiquetes amb una coma. Exemple: primera etiqueta, segona et
 
 #: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
 msgid "Open links in new tab"
-msgstr "Obri els enllaços en una pestanya nova"
+msgstr "Obrir els enllaços en una pestanya nova"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
@@ -602,7 +606,7 @@ msgstr "URL:"
 
 #: widgets/widget-person-profile.php:490
 msgid "Set this item as featured!"
-msgstr "Destaca este element!"
+msgstr "Destacar este element!"
 
 #: widgets/widget-person-profile.php:492
 msgid "It will make this item bigger and display a description as well."
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Bloc enllaçable amb una icona de Skype o de telèfon."
+msgstr "Bloc que fa d'enllaç, amb una icona de Skype o de telèfon."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -766,7 +770,7 @@ msgstr "Suprimir el pas"
 msgid "Add New Step"
 msgstr "Afegir un pas"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Recomanacions"
 
@@ -781,7 +785,7 @@ msgstr "Cita:"
 
 #: widgets/widget-testimonials.php:342
 msgid "Author:"
-msgstr "Autor/a:"
+msgstr "Autor:"
 
 #: widgets/widget-testimonials.php:348
 msgid "Author description:"

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: French (Canada)\n"
 "Language: fr_CA\n"
 "MIME-Version: 1.0\n"
@@ -107,11 +107,11 @@ msgstr "Titre :"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "URL du lien « Lire la suite » :"
+msgstr "URL « Lire la suite » :"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Si vous laissez ce champ libre, le lien « Lire la suite » ne sera pas affiché dans le widget."
+msgstr "Si vous laissez ce champ vide, le lien « Lire la suite » ne sera pas affiché dans le widget."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -145,7 +145,7 @@ msgstr "Auteur à afficher :"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Pour ajouter les icônes sociales à ce widget, installez l'extension %sExtra User Details%s et remplissez les détails dans la section « Utilisateurs »."
+msgstr "Pour ajouter les icônes sociales à ce widget, installez l'extension %sExtra User Details%s et remplissez les détails dans la section « Comptes »."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -195,15 +195,15 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Boîte « J'aime » Facebook avec des paramètres de personnalisation."
+msgstr "Boîte « J'aime » Facebook avec des réglages de personnalisation."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
-msgstr "Une page FB à aimer (l'URL complète) :"
+msgstr "Page FB à aimer (URL complète) :"
 
 #: widgets/widget-facebook.php:132
 msgid "Width (in pixels, Min: 180, Max: 500):"
-msgstr "Largeur (en pixels, Min : 180, Max : 500) :"
+msgstr "Largeur (en pixels, min : 180, max : 500) :"
 
 #: widgets/widget-facebook.php:137
 msgid "Height (in pixels, Min: 70):"
@@ -251,7 +251,7 @@ msgstr "Avec une grande image"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Avec une petite image, en ligne"
+msgstr "Avec une petite image, à côté du texte"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -259,7 +259,7 @@ msgstr "Afficher le lien « Lire la suite »?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Texte du lien « Lire la suite » :"
+msgstr "Texte « Lire la suite » :"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -273,7 +273,7 @@ msgstr "Google Map"
 
 #: widgets/widget-google-map.php:31
 msgid "Generates Google map with given coordinates (select map skin and other settings)."
-msgstr "Génère une carte Google avec des coordonnées données (choisissez l'habillage de la carte et autres paramètres)."
+msgstr "Génère une carte Google à partir des coordonnées indiquées (choix de l'habillage de la carte et d'autres réglages)."
 
 #: widgets/widget-google-map.php:153
 msgid "Latitude and longitude of the map center:"
@@ -366,6 +366,10 @@ msgstr "Infos récentes"
 msgid "Displays one or more latest posts."
 msgstr "Affiche une ou plusieurs publications récentes."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Autres infos"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Mise en avant (une publication)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "En ligne (plusieurs publications)"
+msgstr "Liste (plusieurs publications)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -406,7 +410,7 @@ msgstr "Publications de (auteur) :"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
-msgstr "Tous les utilisateurs"
+msgstr "Tous les comptes"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
@@ -534,7 +538,7 @@ msgstr "Widget affichant le profil de la personne avec une photo."
 #. translators: Followed by the person's name.
 #: widgets/widget-person-profile.php:172
 msgid "Picture of"
-msgstr "Image de"
+msgstr "Sur la photo :"
 
 #: widgets/widget-person-profile.php:173
 msgid "Meet me on:"
@@ -766,7 +770,7 @@ msgstr "Supprimer l'étape"
 msgid "Add New Step"
 msgstr "Ajouter une nouvelle étape"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Témoignages"
 

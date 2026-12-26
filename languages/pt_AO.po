@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Portuguese (Angola)\n"
 "Language: pt_AO\n"
 "MIME-Version: 1.0\n"
@@ -46,7 +46,7 @@ msgstr "Anterior"
 #. translators: Next slide.
 #: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
 msgid "Next"
-msgstr "Próximo"
+msgstr "Seguinte"
 
 #: widgets/widget-about-us.php:179
 msgid "People"
@@ -251,7 +251,7 @@ msgstr "Com foto grande"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Com foto pequena, em linha"
+msgstr "Com foto pequena ao lado do texto"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -287,7 +287,7 @@ msgstr "Obtenha-as no %s (clique com o botão direito no mapa e escolha «O que 
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
-msgstr "Zoom (quanto maior, mais perto a vista):"
+msgstr "Zoom (quanto maior o valor, mais próxima a vista):"
 
 #. translators: The map type.
 #: widgets/widget-google-map.php:168
@@ -364,12 +364,16 @@ msgstr "Últimas notícias"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Mostra uma ou mais publicações recentes."
+msgstr "Mostra um ou mais artigos recentes."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Mais notícias"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
-msgstr "De"
+msgstr "Por"
 
 #: widgets/widget-latest-news.php:204
 msgid "Display type:"
@@ -377,19 +381,19 @@ msgstr "Tipo de exibição:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Caixa (uma publicação)"
+msgstr "Caixa (um artigo)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Em destaque (uma publicação)"
+msgstr "Em destaque (um artigo)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Em linha (várias publicações)"
+msgstr "Lista compacta (vários artigos)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "N.º de ordem da publicação, de:"
+msgstr "N.º de ordem do artigo, de:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Link para mais notícias:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Publicações de (autor):"
+msgstr "Artigos de (autor):"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Todos os utilizadores"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Publicações de (categoria):"
+msgstr "Artigos de (categoria):"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,11 +422,11 @@ msgstr "Todas as categorias"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "N.º de ordem da publicação:"
+msgstr "N.º de ordem do artigo:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
-msgstr "Contador de Números"
+msgstr "Contador de números"
 
 #: widgets/widget-number-counter.php:19
 msgid "Widget with multiple animated counters."
@@ -525,7 +529,7 @@ msgstr "Texto abaixo do horário para informação adicional (por exemplo, hora 
 
 #: widgets/widget-person-profile.php:22
 msgid "Person Profile"
-msgstr "Perfil Pessoal"
+msgstr "Perfil pessoal"
 
 #: widgets/widget-person-profile.php:23
 msgid "Widget displaying person's profile with a photo."
@@ -736,7 +740,7 @@ msgstr "Exemplos de uso: %1$sskype:your_skype_username%2$s ou %1$stel:your_phone
 
 #: widgets/widget-social-icons.php:23
 msgid "Social Icons"
-msgstr "Ícones Sociais"
+msgstr "Ícones sociais"
 
 #: widgets/widget-social-icons.php:158
 msgid "Social icons"
@@ -766,7 +770,7 @@ msgstr "Remover passo"
 msgid "Add New Step"
 msgstr "Adicionar novo passo"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Testemunhos"
 

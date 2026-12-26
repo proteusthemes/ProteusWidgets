@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: English (UK)\n"
 "Language: en_GB\n"
 "MIME-Version: 1.0\n"
@@ -365,6 +365,10 @@ msgstr "Latest News"
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
 msgstr "Displays one or more latest posts."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "More news"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -766,7 +770,7 @@ msgstr "Remove Step"
 msgid "Add New Step"
 msgstr "Add New Step"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Testimonials"
 

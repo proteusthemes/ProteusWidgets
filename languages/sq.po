@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Albanian\n"
 "Language: sq\n"
 "MIME-Version: 1.0\n"
@@ -251,7 +251,7 @@ msgstr "Me figurë të madhe"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Me figurë të vogël, në rresht"
+msgstr "Me figurë të vogël në krah të tekstit"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Lajmet e fundit"
 msgid "Displays one or more latest posts."
 msgstr "Shfaq një ose më shumë nga postimet më të reja."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Më tepër lajme"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "I theksuar (një postim)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Në rresht (shumë postime)"
+msgstr "Listë kompakte (disa postime)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -442,11 +446,11 @@ msgstr "Numër:"
 
 #: widgets/widget-number-counter.php:184
 msgid "Progress bar value:"
-msgstr "Vlerë e shtyllës së ecurisë:"
+msgstr "Vlerë e shiritit të ecurisë:"
 
 #: widgets/widget-number-counter.php:186
 msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
-msgstr "Jepni një numër nga 0 deri në 100, që i përgjigjet përqindjes së shtyllës së ecurisë."
+msgstr "Jepni një numër nga 0 deri në 100, që i përgjigjet përqindjes së shiritit të ecurisë."
 
 #: widgets/widget-number-counter.php:203
 msgid "Remove Counter"
@@ -578,7 +582,7 @@ msgstr "Hape lidhjen e butonit në skedë të re!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
-msgstr "Hyrje:"
+msgstr "Prezantim:"
 
 #: widgets/widget-person-profile.php:449
 msgid "Tags:"
@@ -766,7 +770,7 @@ msgstr "Hiqe hapin"
 msgid "Add New Step"
 msgstr "Shtoni hap të ri"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Dëshmi"
 

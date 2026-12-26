@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Norwegian (Bokmål)\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr "Personer"
 #. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
 #: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
 msgid "Tag:"
-msgstr "Merke:"
+msgstr "Merkelapp:"
 
 #: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
 msgid "Picture URL:"
@@ -145,7 +145,7 @@ msgstr "Vis forfatter:"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "For å legge til sosiale ikoner i denne widgeten må du installere utvidelsen %sExtra User Details%s og fylle ut informasjonen under &quot;Brukere&quot;."
+msgstr "For å legge til sosiale ikoner i denne widgeten må du installere utvidelsen %sExtra User Details%s og fylle ut informasjonen under «Brukere»."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -251,7 +251,7 @@ msgstr "Med stort bilde"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Med lite bilde, på linje"
+msgstr "Med lite bilde ved siden av teksten"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Siste nytt"
 msgid "Displays one or more latest posts."
 msgstr "Viser ett eller flere av de siste innleggene."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Flere nyheter"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Fremhevet (ett innlegg)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "På linje (flere innlegg)"
+msgstr "Liste (flere innlegg)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -504,7 +508,7 @@ msgstr "STENGT"
 #. translators: Checkbox label: the business is open on this day.
 #: widgets/widget-opening-time.php:226
 msgid "opened"
-msgstr "åpen"
+msgstr "åpent"
 
 #. translators: Shown between the opening time and the closing time.
 #: widgets/widget-opening-time.php:228
@@ -710,7 +714,7 @@ msgstr "Prisliste"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Merke:"
+msgstr "Merkelapp:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -766,7 +770,7 @@ msgstr "Fjern trinn"
 msgid "Add New Step"
 msgstr "Legg til trinn"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Omtaler"
 

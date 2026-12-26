@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
 "MIME-Version: 1.0\n"
@@ -103,7 +103,7 @@ msgstr "Akordeon"
 
 #: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
 msgid "Title:"
-msgstr "Titulek:"
+msgstr "Název:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
@@ -231,7 +231,7 @@ msgstr "Zvýrazněná stránka"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Zobrazí náhledový obrázek, titulek a krátký úryvek vybrané stránky."
+msgstr "Zobrazí náhledový obrázek, nadpis a krátký úryvek vybrané stránky."
 
 #: widgets/widget-featured-page.php:181
 msgid "Page:"
@@ -251,7 +251,7 @@ msgstr "S velkým obrázkem"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "S malým obrázkem v řádku"
+msgstr "S malým obrázkem vedle textu"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -340,7 +340,7 @@ msgstr "Box s ikonou"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Blok s odkazem, titulkem, textem a ikonou Font Awesome."
+msgstr "Blok s odkazem, nadpisem, textem a ikonou Font Awesome."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -366,6 +366,10 @@ msgstr "Nejnovější zprávy"
 msgid "Displays one or more latest posts."
 msgstr "Zobrazí jeden nebo více nejnovějších příspěvků."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Více novinek"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Zvýrazněný (jeden příspěvek)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "V řádku (více příspěvků)"
+msgstr "Kompaktní seznam (více příspěvků)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -410,11 +414,11 @@ msgstr "Všichni uživatelé"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Příspěvky z kategorie:"
+msgstr "Příspěvky z rubriky:"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
-msgstr "Všechny kategorie"
+msgstr "Všechny rubriky"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
@@ -550,11 +554,11 @@ msgstr "Popisek:"
 
 #: widgets/widget-person-profile.php:406
 msgid "Location:"
-msgstr "Místo:"
+msgstr "Lokalita:"
 
 #: widgets/widget-person-profile.php:413
 msgid "Specific location:"
-msgstr "Konkrétní místo:"
+msgstr "Konkrétní lokalita:"
 
 #: widgets/widget-person-profile.php:420
 msgid "Button/CTA"
@@ -710,7 +714,7 @@ msgstr "Ceník"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Odznak:"
+msgstr "Štítek:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -732,7 +736,7 @@ msgstr "Uživatelské jméno Skype:"
 #: widgets/widget-skype.php:97
 #, php-format
 msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
-msgstr "Příklady použití: %1$sskype:your_skype_username%2$s nebo %1$stel:your_phone_number%2$s."
+msgstr "Například: %1$sskype:your_skype_username%2$s nebo %1$stel:your_phone_number%2$s."
 
 #: widgets/widget-social-icons.php:23
 msgid "Social Icons"
@@ -766,7 +770,7 @@ msgstr "Odebrat krok"
 msgid "Add New Step"
 msgstr "Přidat nový krok"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Napsali o nás"
 

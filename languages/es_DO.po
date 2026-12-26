@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Spanish (Dominican Republic)\n"
 "Language: es_DO\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr "Quiénes somos"
 
 #: widgets/widget-about-us.php:23
 msgid "Displaying person profiles in a carousel."
-msgstr "Mostrando perfiles de personas en carrusel."
+msgstr "Muestra perfiles de personas en un carrusel."
 
 #: widgets/widget-about-us.php:93
 msgid "About us image"
@@ -187,7 +187,7 @@ msgstr "Icono del folleto:"
 #: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
 #, php-format
 msgid "Click on the icon below or manually select from the %s website."
-msgstr "Haga clic en un icono de abajo o elija uno manualmente en el sitio web de %s."
+msgstr "Haga clic en uno de los iconos de abajo o elíjalo manualmente en el sitio web de %s."
 
 #: widgets/widget-facebook.php:20
 msgid "Facebook"
@@ -251,11 +251,11 @@ msgstr "Con imagen grande"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Con imagen pequeña, en línea"
+msgstr "Con imagen pequeña, junto al texto"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "¿Mostrar «Leer más»?"
+msgstr "¿Mostrar el enlace «Leer más»?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
@@ -312,7 +312,7 @@ msgstr "Título de la ubicación:"
 
 #: widgets/widget-google-map.php:196
 msgid "This is shown on pin mouse hover."
-msgstr "Se muestra al pasar el cursor sobre el marcador."
+msgstr "Se muestra al pasar el cursor sobre el pin."
 
 #: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
@@ -324,7 +324,7 @@ msgstr "El mismo formato de arriba para el centro del mapa."
 
 #: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
-msgstr "URL del icono personalizado del marcador:"
+msgstr "URL del icono personalizado del pin:"
 
 #: widgets/widget-google-map.php:213
 msgid "Remove Location"
@@ -336,7 +336,7 @@ msgstr "Añadir nueva ubicación"
 
 #: widgets/widget-icon-box.php:22
 msgid "Icon Box"
-msgstr "Recuadro con icono"
+msgstr "Recuadro de iconos"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
@@ -364,7 +364,11 @@ msgstr "Novedades"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Muestra una o más de las últimas publicaciones."
+msgstr "Muestra una o más de las últimas entradas."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Más noticias"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -377,19 +381,19 @@ msgstr "Tipo de visualización:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Recuadro (una publicación)"
+msgstr "Recuadro (una entrada)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Destacada (una publicación)"
+msgstr "Destacada (una entrada)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "En línea (varias publicaciones)"
+msgstr "Lista compacta (varias entradas)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Número de orden de la publicación desde:"
+msgstr "Número de orden de la entrada desde:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Enlace a más noticias:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Publicaciones de (autor):"
+msgstr "Entradas de (autor):"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Todos los usuarios"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Publicaciones de (categoría):"
+msgstr "Entradas de (categoría):"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,7 +422,7 @@ msgstr "Todas las categorías"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Número de orden de la publicación:"
+msgstr "Número de orden de la entrada:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
@@ -521,7 +525,7 @@ msgstr "Texto para días cerrados:"
 
 #: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
-msgstr "Texto bajo el horario para información adicional (por ejemplo hora de almuerzo):"
+msgstr "Texto bajo el horario para información adicional (por ejemplo, la hora del almuerzo):"
 
 #: widgets/widget-person-profile.php:22
 msgid "Person Profile"
@@ -574,7 +578,7 @@ msgstr "URL del botón:"
 
 #: widgets/widget-person-profile.php:435
 msgid "Open button link in new tab!"
-msgstr "¡Abrir el enlace del botón en pestaña nueva!"
+msgstr "¡Abrir el enlace del botón en una pestaña nueva!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
@@ -590,11 +594,11 @@ msgstr "Separe las etiquetas con comas. Ejemplo: primera etiqueta, segunda etiqu
 
 #: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
 msgid "Open links in new tab"
-msgstr "Abrir enlaces en pestaña nueva"
+msgstr "Abrir enlaces en una pestaña nueva"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
-msgstr "Lista de iconos:"
+msgstr "Elementos de la lista:"
 
 #: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
 msgid "URL:"
@@ -606,7 +610,7 @@ msgstr "¡Destacar este elemento!"
 
 #: widgets/widget-person-profile.php:492
 msgid "It will make this item bigger and display a description as well."
-msgstr "El elemento se mostrará más grande y con una descripción."
+msgstr "Hará este elemento más grande y también mostrará una descripción."
 
 #: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
 msgid "Remove item"
@@ -614,7 +618,7 @@ msgstr "Eliminar elemento"
 
 #: widgets/widget-person-profile.php:510
 msgid "Add new item"
-msgstr "Añadir elemento nuevo"
+msgstr "Añadir elemento"
 
 #: widgets/widget-person-profile.php:519
 msgid "Carousel items:"
@@ -650,7 +654,7 @@ msgstr "Eliminar elemento del carrusel"
 
 #: widgets/widget-person-profile.php:557
 msgid "Add New Carousel Item"
-msgstr "Añadir elemento al carrusel"
+msgstr "Añadir elemento nuevo al carrusel"
 
 #: widgets/widget-person-profile.php:567
 msgid "Skills:"
@@ -732,7 +736,7 @@ msgstr "Nombre de usuario de Skype:"
 #: widgets/widget-skype.php:97
 #, php-format
 msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
-msgstr "Ejemplos de uso: %1$sskype:your_skype_username%2$s o %1$stel:your_phone_number%2$s."
+msgstr "Ejemplos: %1$sskype:your_skype_username%2$s o %1$stel:your_phone_number%2$s."
 
 #: widgets/widget-social-icons.php:23
 msgid "Social Icons"
@@ -766,7 +770,7 @@ msgstr "Eliminar paso"
 msgid "Add New Step"
 msgstr "Añadir paso nuevo"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Testimonios"
 

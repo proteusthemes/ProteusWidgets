@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Afrikaans\n"
 "Language: af\n"
 "MIME-Version: 1.0\n"
@@ -251,7 +251,7 @@ msgstr "Met groot prent"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Met klein prent, inlyn"
+msgstr "Met klein prent langs die teks"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Nuutste nuus"
 msgid "Displays one or more latest posts."
 msgstr "Wys een of meer van die nuutste bydraes."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Meer nuus"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Uitgelig (een bydrae)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Inlyn (verskeie bydraes)"
+msgstr "Kompakte lys (verskeie bydraes)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -766,7 +770,7 @@ msgstr "Verwyder stap"
 msgid "Add New Step"
 msgstr "Voeg stap by"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Getuigskrifte"
 

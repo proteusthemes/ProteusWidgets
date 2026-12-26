@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Icelandic\n"
 "Language: is_IS\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr "Fólk"
 #. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
 #: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
 msgid "Tag:"
-msgstr "Merki:"
+msgstr "Merkimiði:"
 
 #: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
 msgid "Picture URL:"
@@ -95,11 +95,11 @@ msgstr "Nei"
 
 #: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
 msgid "Interval (in milliseconds):"
-msgstr "Tímabil (í millisekúndum):"
+msgstr "Millibil (í millisekúndum):"
 
 #: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
 msgid "Accordion"
-msgstr "Harmónikka"
+msgstr "Harmonikka"
 
 #: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
 msgid "Title:"
@@ -115,7 +115,7 @@ msgstr "Ef þú skilur þennan reit eftir tóman birtist tengillinn Lesa meira e
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
-msgstr "Atriði harmónikku"
+msgstr "Atriði harmonikku"
 
 #: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
 msgid "Content:"
@@ -153,7 +153,7 @@ msgstr "Borði"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Reitur sem hægt er að tengja, með titli og efni."
+msgstr "Smellanlegur reitur með titli og efni."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -251,7 +251,7 @@ msgstr "Með stórri mynd"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Með lítilli mynd, í línu"
+msgstr "Með lítilli mynd við hlið textans"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -287,7 +287,7 @@ msgstr "Fáðu þetta frá %s (hægrismelltu á kortið og veldu „Hvað er hé
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
-msgstr "Aðdráttur (hærra gildi er nær):"
+msgstr "Aðdráttur (hærra gildi þýðir meiri aðdrátt):"
 
 #. translators: The map type.
 #: widgets/widget-google-map.php:168
@@ -340,7 +340,7 @@ msgstr "Táknkassi"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Reitur sem hægt er að tengja, með titli, texta og Font Awesome-tákni."
+msgstr "Smellanlegur reitur með titli, texta og Font Awesome-tákni."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -364,7 +364,11 @@ msgstr "Nýjustu fréttir"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Birtir eina eða fleiri nýjustu færslur."
+msgstr "Birtir eina eða fleiri af nýjustu færslunum."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Fleiri fréttir"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -385,11 +389,11 @@ msgstr "Áberandi (ein færsla)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Í línu (margar færslur)"
+msgstr "Þéttur listi (margar færslur)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Frá sæti færslu:"
+msgstr "Númer færslu í röðinni, frá:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -418,7 +422,7 @@ msgstr "Allir flokkar"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Sæti færslu:"
+msgstr "Númer færslu í röðinni:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
@@ -546,7 +550,7 @@ msgstr "Tengill (slóð):"
 
 #: widgets/widget-person-profile.php:386
 msgid "Label:"
-msgstr "Merki:"
+msgstr "Merkimiði:"
 
 #: widgets/widget-person-profile.php:406
 msgid "Location:"
@@ -578,7 +582,7 @@ msgstr "Opna tengil hnappsins í nýjum flipa!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
-msgstr "Inngangur:"
+msgstr "Kynning:"
 
 #: widgets/widget-person-profile.php:449
 msgid "Tags:"
@@ -710,7 +714,7 @@ msgstr "Verðlisti"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Merki:"
+msgstr "Merkimiði:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Reitur sem hægt er að tengja, með Skype- eða símatákni."
+msgstr "Smellanlegur reitur með Skype- eða símatákni."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -766,7 +770,7 @@ msgstr "Fjarlægja skref"
 msgid "Add New Step"
 msgstr "Bæta við skrefi"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Umsagnir"
 

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Basque\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -251,7 +251,7 @@ msgstr "Irudi handiarekin"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Irudi txikiarekin, lerroan"
+msgstr "Irudi txikiarekin, testuaren ondoan"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -320,7 +320,7 @@ msgstr "Kokaleku honen latitudea eta longitudea:"
 
 #: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
-msgstr "Maparen erdirako goiko formatu bera."
+msgstr "Goian maparen erdirako erabilitako formatu bera."
 
 #: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
@@ -348,7 +348,7 @@ msgstr "Testua:"
 
 #: widgets/widget-icon-box.php:127
 msgid "URL to any page, optional."
-msgstr "Edozein orrialderako URLa, aukerakoa."
+msgstr "Edozein orrialdetarako URLa, aukerakoa."
 
 #: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
 msgid "Icon:"
@@ -365,6 +365,10 @@ msgstr "Azken albisteak"
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
 msgstr "Azken bidalketa bat edo gehiago bistaratzen ditu."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Albiste gehiago"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -385,7 +389,7 @@ msgstr "Nabarmendua (bidalketa bat)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Lerroan (hainbat bidalketa)"
+msgstr "Zerrenda trinkoa (hainbat bidalketa)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -642,7 +646,7 @@ msgstr "https://www.proteusthemes.com"
 
 #: widgets/widget-person-profile.php:544
 msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
-msgstr "Aukerakoa. Irudi multimedia motarekin soilik dabil. Ezarrita badago, irudiak zehaztutako URLra eramango du."
+msgstr "Aukerakoa. “Irudia” multimedia motarekin soilik dabil. Ezarrita badago, irudiak zehaztutako URLra eramango du."
 
 #: widgets/widget-person-profile.php:550
 msgid "Remove Carousel Item"
@@ -766,7 +770,7 @@ msgstr "Kendu urratsa"
 msgid "Add New Step"
 msgstr "Gehitu urratsa"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Testigantzak"
 
@@ -785,7 +789,7 @@ msgstr "Egilea:"
 
 #: widgets/widget-testimonials.php:348
 msgid "Author description:"
-msgstr "Egilearen azalpena:"
+msgstr "Egileari buruzko azalpena:"
 
 #: widgets/widget-testimonials.php:355
 msgid "Author avatar:"

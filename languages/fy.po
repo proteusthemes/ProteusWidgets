@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Frisian\n"
 "Language: fy\n"
 "MIME-Version: 1.0\n"
@@ -111,7 +111,7 @@ msgstr "Lês-mear-URL:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "As do dit fjild leech litst, wurdt de keppeling ‘Lês mear’ net yn de widget toand."
+msgstr "Ast dit fjild leech litst, wurdt de keppeling ‘Lês mear’ net yn de widget toand."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -251,7 +251,7 @@ msgstr "Mei grutte ôfbylding"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Mei lytse ôfbylding, op ien rigel"
+msgstr "Mei lytse ôfbylding neist de tekst"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -265,7 +265,7 @@ msgstr "‘Lês mear’-tekst:"
 #: widgets/widget-featured-page.php:224
 #, php-format
 msgid "If you want to edit the image and text of this widget, please %sread this article%s."
-msgstr "As do de ôfbylding en de tekst fan dizze widget bewurkje wolst, %slês dan dit artikel%s."
+msgstr "Ast de ôfbylding en de tekst fan dizze widget bewurkje wolst, %slês dan dit artikel%s."
 
 #: widgets/widget-google-map.php:30
 msgid "Google Map"
@@ -366,6 +366,10 @@ msgstr "Lêste nijs"
 msgid "Displays one or more latest posts."
 msgstr "Lit ien of mear fan de lêste berjochten sjen."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Mear nijs"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Útstald (ien berjocht)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Op ien rigel (mear berjochten)"
+msgstr "Kompakte list (meardere berjochten)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -766,7 +770,7 @@ msgstr "Stap fuortsmite"
 msgid "Add New Step"
 msgstr "Nije stap tafoegje"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Tsjûgenissen"
 

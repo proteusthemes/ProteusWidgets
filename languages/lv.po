@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Latvian\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +63,7 @@ msgstr "Attēla URL:"
 
 #: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
 msgid "Name:"
-msgstr "Vārds:"
+msgstr "Vārds vai nosaukums:"
 
 #: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
 msgid "Description:"
@@ -251,7 +251,7 @@ msgstr "Ar lielu attēlu"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Ar mazu attēlu, rindā"
+msgstr "Ar mazu attēlu blakus tekstam"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Jaunumi"
 msgid "Displays one or more latest posts."
 msgstr "Parāda vienu vai vairākas jaunākās ziņas."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Vairāk jaunumu"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Izcelts (viena ziņa)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Rindā (vairākas ziņas)"
+msgstr "Kompakts saraksts (vairākas ziņas)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -766,7 +770,7 @@ msgstr "Noņemt soli"
 msgid "Add New Step"
 msgstr "Pievienot soli"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Atsauksmes"
 

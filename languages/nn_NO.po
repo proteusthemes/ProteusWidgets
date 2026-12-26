@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Norwegian (Nynorsk)\n"
 "Language: nn_NO\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr "Personar"
 #. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
 #: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
 msgid "Tag:"
-msgstr "Merke:"
+msgstr "Etikett:"
 
 #: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
 msgid "Picture URL:"
@@ -251,7 +251,7 @@ msgstr "Med stort bilete"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Med lite bilete, på linje"
+msgstr "Med lite bilete ved sida av teksten"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Siste nytt"
 msgid "Displays one or more latest posts."
 msgstr "Viser eitt eller fleire av dei siste innlegga."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Meir nytt"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Framheva (eitt innlegg)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "På linje (fleire innlegg)"
+msgstr "Kompakt liste (fleire innlegg)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -504,7 +508,7 @@ msgstr "STENGT"
 #. translators: Checkbox label: the business is open on this day.
 #: widgets/widget-opening-time.php:226
 msgid "opened"
-msgstr "open"
+msgstr "ope"
 
 #. translators: Shown between the opening time and the closing time.
 #: widgets/widget-opening-time.php:228
@@ -578,7 +582,7 @@ msgstr "Opne knappelenkja i ny fane!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
-msgstr "Innleiing:"
+msgstr "Presentasjon:"
 
 #: widgets/widget-person-profile.php:449
 msgid "Tags:"
@@ -642,7 +646,7 @@ msgstr "https://www.proteusthemes.com"
 
 #: widgets/widget-person-profile.php:544
 msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
-msgstr "Valfritt. Fungerer berre med mediatypen Bilete. Viss du fyller ut feltet, lenkjer biletet til den gjevne URL-en."
+msgstr "Valfritt. Fungerer berre med mediatypen Bilete. Viss du fyller ut feltet, lenkjar biletet til den gjevne URL-en."
 
 #: widgets/widget-person-profile.php:550
 msgid "Remove Carousel Item"
@@ -710,7 +714,7 @@ msgstr "Prisliste"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Merke:"
+msgstr "Etikett:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -766,7 +770,7 @@ msgstr "Fjern steget"
 msgid "Add New Step"
 msgstr "Legg til nytt steg"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Omtalar"
 

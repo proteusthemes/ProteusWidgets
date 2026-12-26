@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Kurdish (Kurmanji)\n"
 "Language: kmr\n"
 "MIME-Version: 1.0\n"
@@ -75,11 +75,11 @@ msgstr "Girêdan:"
 
 #: widgets/widget-about-us.php:211
 msgid "Remove Person"
-msgstr "Kes rake"
+msgstr "Kesî rake"
 
 #: widgets/widget-about-us.php:218
 msgid "Add New Person"
-msgstr "Kes zêde bike"
+msgstr "Kesî zêde bike"
 
 #: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
 msgid "Automatically cycle the carousel:"
@@ -123,11 +123,11 @@ msgstr "Naverok:"
 
 #: widgets/widget-accordion.php:163
 msgid "Remove Item"
-msgstr "Hêman rake"
+msgstr "Hêmanê rake"
 
 #: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
 msgid "Add New Item"
-msgstr "Hêman zêde bike"
+msgstr "Hêmanê zêde bike"
 
 #: widgets/widget-author.php:20
 msgid "Author"
@@ -153,11 +153,11 @@ msgstr "Baner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Bloka girêdanbar bi sernav û naverokê."
+msgstr "Blokek bi sernav û naverokê, ku wekî girêdan kar dike."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
-msgstr "Di hilpekîneke nû de veke"
+msgstr "Girêdanê di hilpekîneke nû de veke"
 
 #: widgets/widget-brochure-box.php:20
 msgid "Brochure Box"
@@ -173,7 +173,7 @@ msgstr "URL'ya pelê:"
 
 #: widgets/widget-brochure-box.php:106
 msgid "Upload file"
-msgstr "Pel hilxîne"
+msgstr "Pelî hilxîne"
 
 #: widgets/widget-brochure-box.php:115
 msgid "Brochure text:"
@@ -251,7 +251,7 @@ msgstr "Bi wêneyê mezin"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Bi wêneyê biçûk, di rêzê de"
+msgstr "Bi wêneyê biçûk li kêleka nivîsê"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -277,13 +277,13 @@ msgstr "Nexşeya Google bi koordînatên diyarkirî çêdike (şêwaza nexşeyê
 
 #: widgets/widget-google-map.php:153
 msgid "Latitude and longitude of the map center:"
-msgstr "Hêlîpan û hêlîdirêja navenda nexşeyê:"
+msgstr "Hêlîpan û hêlîlara navenda nexşeyê:"
 
 #. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
 #: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Vê ji %s (li ser nexşeyê klîka rastê bikin û “What's here?” hilbijêrin) an jî ji %s bistînin. Hêlîpan û hêlîdirêj bi bêhnokê ji hev têne veqetandin."
+msgstr "Vê ji %s (li ser nexşeyê bi bişkoka rastê ya mişkê bitikînin û “What's here?” hilbijêrin) an jî ji %s bistînin. Hêlîpan û hêlîlar bi bêhnokê ji hev têne veqetandin."
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
@@ -316,7 +316,7 @@ msgstr "Dema mişk li ser nîşankerê be, ev tê nîşandan."
 
 #: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
-msgstr "Hêlîpan û hêlîdirêja vî cihî:"
+msgstr "Hêlîpan û hêlîlara vî cihî:"
 
 #: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
@@ -328,11 +328,11 @@ msgstr "URL'ya wêneyê nîşankera taybet:"
 
 #: widgets/widget-google-map.php:213
 msgid "Remove Location"
-msgstr "Cih rake"
+msgstr "Cihî rake"
 
 #: widgets/widget-google-map.php:220
 msgid "Add New Location"
-msgstr "Cih zêde bike"
+msgstr "Cihî zêde bike"
 
 #: widgets/widget-icon-box.php:22
 msgid "Icon Box"
@@ -340,7 +340,7 @@ msgstr "Qutiya nîşanekê"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Bloka girêdanbar bi sernav, nivîs û nîşaneka Font Awesome."
+msgstr "Blokek bi sernav, nivîs û nîşaneka Font Awesome, ku wekî girêdan kar dike."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -366,6 +366,10 @@ msgstr "Nûçeyên dawî"
 msgid "Displays one or more latest posts."
 msgstr "Yek an çend şandiyên dawî nîşan dide."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Bêtir nûçe"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Bijartî (yek şandî)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Di rêzê de (çend şandî)"
+msgstr "Lîsteya kurt (çend şandî)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -450,11 +454,11 @@ msgstr "Hejmarekê ji 0 heta 100 binivîsin, ku rêjeya sedî ya darika pêşve�
 
 #: widgets/widget-number-counter.php:203
 msgid "Remove Counter"
-msgstr "Hejmarker rake"
+msgstr "Hejmarkerê rake"
 
 #: widgets/widget-number-counter.php:210
 msgid "Add New Counter"
-msgstr "Hejmarker zêde bike"
+msgstr "Hejmarkerê zêde bike"
 
 #: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
 msgid "Opening Time"
@@ -534,7 +538,7 @@ msgstr "Alavok profîla kesekî bi wêneyekî nîşan dide."
 #. translators: Followed by the person's name.
 #: widgets/widget-person-profile.php:172
 msgid "Picture of"
-msgstr "Wêneyê"
+msgstr "Wêne:"
 
 #: widgets/widget-person-profile.php:173
 msgid "Meet me on:"
@@ -590,7 +594,7 @@ msgstr "Nîşaneyan bi bêhnokê ji hev veqetînin. Mînak: nîşaneya yekem, n�
 
 #: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
 msgid "Open links in new tab"
-msgstr "Di hilpekîneke nû de veke"
+msgstr "Girêdanan di hilpekîneke nû de veke"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
@@ -610,11 +614,11 @@ msgstr "Ev dê vê hêmanê mezintir bike û danasînekê jî nîşan bide."
 
 #: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
 msgid "Remove item"
-msgstr "Hêman rake"
+msgstr "Hêmanê rake"
 
 #: widgets/widget-person-profile.php:510
 msgid "Add new item"
-msgstr "Hêman zêde bike"
+msgstr "Hêmanê zêde bike"
 
 #: widgets/widget-person-profile.php:519
 msgid "Carousel items:"
@@ -666,11 +670,11 @@ msgstr "Nîşan nede"
 
 #: widgets/widget-person-profile.php:590
 msgid "Remove Skill"
-msgstr "Jêhatîbûn rake"
+msgstr "Jêhatîbûnê rake"
 
 #: widgets/widget-person-profile.php:597
 msgid "Add New Skill"
-msgstr "Jêhatîbûn zêde bike"
+msgstr "Jêhatîbûnê zêde bike"
 
 #: widgets/widget-person-profile.php:608
 msgid "Social icons:"
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Bloka girêdanbar bi nîşaneka Skype an telefonê."
+msgstr "Blokek bi nîşaneka Skype an telefonê, ku wekî girêdan kar dike."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -760,13 +764,13 @@ msgstr "Gav:"
 
 #: widgets/widget-steps.php:239
 msgid "Remove Step"
-msgstr "Gav rake"
+msgstr "Gavê rake"
 
 #: widgets/widget-steps.php:246
 msgid "Add New Step"
-msgstr "Gav zêde bike"
+msgstr "Gavê zêde bike"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Nirxandin"
 
@@ -793,8 +797,8 @@ msgstr "Keswêneya nivîskar:"
 
 #: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"
-msgstr "Nirxandin rake"
+msgstr "Nirxandinê rake"
 
 #: widgets/widget-testimonials.php:390
 msgid "Add New Testimonial"
-msgstr "Nirxandin zêde bike"
+msgstr "Nirxandinê zêde bike"

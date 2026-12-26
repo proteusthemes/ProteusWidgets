@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Dutch (Belgium)\n"
 "Language: nl_BE\n"
 "MIME-Version: 1.0\n"
@@ -107,7 +107,7 @@ msgstr "Titel:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "URL voor 'Lees meer':"
+msgstr "Lees meer-URL:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
@@ -195,7 +195,7 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Facebook like-vak met een paar aanpassingsmogelijkheden."
+msgstr "Facebook-likevak met een paar aanpassingsmogelijkheden."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
@@ -259,7 +259,7 @@ msgstr "Link 'Lees meer' tonen?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Tekst voor 'Lees meer':"
+msgstr "Lees meer-tekst:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -365,6 +365,10 @@ msgstr "Laatste nieuws"
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
 msgstr "Toont een of meer van de laatste berichten."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Meer nieuws"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -521,7 +525,7 @@ msgstr "Tekst gebruikt voor gesloten dagen:"
 
 #: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
-msgstr "Tekst onder het uurrooster voor bijkomende info (b.v. middagpauze):"
+msgstr "Tekst onder het uurrooster voor bijkomende info (bijv. middagpauze):"
 
 #: widgets/widget-person-profile.php:22
 msgid "Person Profile"
@@ -766,7 +770,7 @@ msgstr "Stap verwijderen"
 msgid "Add New Step"
 msgstr "Nieuwe stap toevoegen"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Getuigenissen"
 

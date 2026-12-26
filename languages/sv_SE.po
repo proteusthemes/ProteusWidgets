@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Swedish\n"
 "Language: sv_SE\n"
 "MIME-Version: 1.0\n"
@@ -231,7 +231,7 @@ msgstr "Utvald sida"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Visar utvald bild, titel och ett kort utdrag från den valda sidan."
+msgstr "Visar utvald bild, titel och kort utdrag från den valda sidan."
 
 #: widgets/widget-featured-page.php:181
 msgid "Page:"
@@ -283,7 +283,7 @@ msgstr "Kartcentrets latitud och longitud:"
 #: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Skaffa denna från %s (högerklicka på kartan och tryck på Vad finns här?) eller %s. Latitud och longitud separerade med ett komma."
+msgstr "Hämta värdena från %s (högerklicka på kartan och välj ”Vad finns här?”) eller %s. Ange latitud och longitud separerade med ett komma."
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
@@ -366,6 +366,10 @@ msgstr "Senaste nyheterna"
 msgid "Displays one or more latest posts."
 msgstr "Visar ett eller flera av de senaste inläggen."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Fler nyheter"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -381,7 +385,7 @@ msgstr "Ruta (ett inlägg)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Utvald (ett inlägg)"
+msgstr "Utvalt (ett inlägg)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
@@ -710,7 +714,7 @@ msgstr "Prislista"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Märke:"
+msgstr "Etikett:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -766,7 +770,7 @@ msgstr "Ta bort steg"
 msgid "Add New Step"
 msgstr "Lägg till nytt steg"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Omdömen"
 

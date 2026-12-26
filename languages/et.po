@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Estonian\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
@@ -195,7 +195,7 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Facebooki meeldimiskast kohandatavate sätetega."
+msgstr "Facebooki kast nupuga „Meeldib“ ja kohandatavate sätetega."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
@@ -251,7 +251,7 @@ msgstr "Suure pildiga"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Väikese pildiga, reas"
+msgstr "Väikese pildiga (teksti kõrval)"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -366,6 +366,10 @@ msgstr "Viimased uudised"
 msgid "Displays one or more latest posts."
 msgstr "Kuvab ühe või mitu viimast postitust."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Veel uudiseid"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Esiletõstetud (üks postitus)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Reas (mitu postitust)"
+msgstr "Kompaktne loend (mitu postitust)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -578,7 +582,7 @@ msgstr "Ava nupu viide uues sakis!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
-msgstr "Sissejuhatus:"
+msgstr "Tutvustus:"
 
 #: widgets/widget-person-profile.php:449
 msgid "Tags:"
@@ -766,7 +770,7 @@ msgstr "Eemalda samm"
 msgid "Add New Step"
 msgstr "Lisa uus samm"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Kasutajahinnangud"
 

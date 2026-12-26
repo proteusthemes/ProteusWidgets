@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Croatian\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
@@ -32,7 +32,7 @@ msgstr "Prikazuje profile osoba u vrtuljku."
 
 #: widgets/widget-about-us.php:93
 msgid "About us image"
-msgstr "Slika „O nama“"
+msgstr "Slika „O nama”"
 
 #: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
 msgid "Read more"
@@ -63,7 +63,7 @@ msgstr "URL slike:"
 
 #: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
 msgid "Name:"
-msgstr "Ime:"
+msgstr "Ime ili naziv:"
 
 #: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
 msgid "Description:"
@@ -107,11 +107,11 @@ msgstr "Naslov:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "URL za „Pročitajte više“:"
+msgstr "URL za „Pročitajte više”:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Ako ovo polje ostavite praznim, poveznica „Pročitajte više“ neće se prikazati u widgetu."
+msgstr "Ako ovo polje ostavite praznim, poveznica „Pročitajte više” neće se prikazati u widgetu."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -145,7 +145,7 @@ msgstr "Prikaži autora:"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Da biste ovom widgetu dodali ikone društvenih mreža, instalirajte dodatak %sExtra User Details%s i ispunite podatke u odjeljku &quot;Korisnici&quot;."
+msgstr "Da biste ovom widgetu dodali ikone društvenih mreža, instalirajte dodatak %sExtra User Details%s i ispunite podatke u odjeljku „Korisnici”."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -195,11 +195,11 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Facebook okvir „Sviđa mi se“ s nekoliko postavki prilagodbe."
+msgstr "Facebook okvir „Sviđa mi se” s nekoliko postavki prilagodbe."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
-msgstr "FB stranica za „Sviđa mi se“ (cijeli URL):"
+msgstr "FB stranica za „Sviđa mi se” (cijeli URL):"
 
 #: widgets/widget-facebook.php:132
 msgid "Width (in pixels, Min: 180, Max: 500):"
@@ -251,15 +251,15 @@ msgstr "S velikom slikom"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "S malom slikom, u retku"
+msgstr "S malom slikom pokraj teksta"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "Prikazati poveznicu „Pročitajte više“?"
+msgstr "Prikazati poveznicu „Pročitajte više”?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Tekst za „Pročitajte više“:"
+msgstr "Tekst za „Pročitajte više”:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -283,7 +283,7 @@ msgstr "Geografska širina i dužina središta karte:"
 #: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Pronađite ih na %s (desni klik na kartu pa odaberite „Što je ovdje?“) ili na %s. Geografska širina i dužina odvojene su zarezom."
+msgstr "Pronađite ih na %s (desni klik na kartu pa odaberite „Što je ovdje?”) ili na %s. Geografska širina i dužina odvojene su zarezom."
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
@@ -366,10 +366,14 @@ msgstr "Najnovije vijesti"
 msgid "Displays one or more latest posts."
 msgstr "Prikazuje jednu ili više najnovijih objava."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Više vijesti"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
-msgstr "Autor"
+msgstr "Autor:"
 
 #: widgets/widget-latest-news.php:204
 msgid "Display type:"
@@ -385,7 +389,7 @@ msgstr "Istaknuto (jedna objava)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "U retku (više objava)"
+msgstr "Kompaktan popis (više objava)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -766,7 +770,7 @@ msgstr "Ukloni korak"
 msgid "Add New Step"
 msgstr "Dodaj novi korak"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Svjedočanstva"
 

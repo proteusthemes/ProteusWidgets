@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-21 10:48+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Tagalog\n"
 "Language: tl\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr "Mga tao"
 #. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
 #: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
 msgid "Tag:"
-msgstr "Tatak:"
+msgstr "Etiketa:"
 
 #: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
 msgid "Picture URL:"
@@ -153,7 +153,7 @@ msgstr "Banner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Block na maaaring i-link, may pamagat at nilalaman."
+msgstr "Block na nagsisilbing link, may pamagat at nilalaman."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -340,7 +340,7 @@ msgstr "Kahon ng icon"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Block na maaaring i-link, may pamagat, text at icon ng Font Awesome."
+msgstr "Block na nagsisilbing link, may pamagat, text at icon ng Font Awesome."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -366,6 +366,10 @@ msgstr "Pinakabagong balita"
 msgid "Displays one or more latest posts."
 msgstr "Ipinapakita ang isa o higit pang pinakabagong post."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Iba pang balita"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Itinatampok (isang post)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Magkakatabi (maraming post)"
+msgstr "Listahan (maraming post)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -458,11 +462,11 @@ msgstr "Magdagdag ng pambilang"
 
 #: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
 msgid "Opening Time"
-msgstr "Oras ng pagbubukas"
+msgstr "Mga oras na bukas"
 
 #: widgets/widget-opening-time.php:26
 msgid "Widget shows opening times per day with optional text."
-msgstr "Ipinapakita ng widget ang oras ng pagbubukas bawat araw, may opsyonal na text."
+msgstr "Ipinapakita ng widget ang mga oras na bukas bawat araw, may opsyonal na text."
 
 #: widgets/widget-opening-time.php:34
 msgid "Sunday"
@@ -578,7 +582,7 @@ msgstr "Buksan ang link ng button sa bagong tab!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
-msgstr "Pambungad:"
+msgstr "Pagpapakilala:"
 
 #: widgets/widget-person-profile.php:449
 msgid "Tags:"
@@ -710,7 +714,7 @@ msgstr "Listahan ng presyo"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Tatak:"
+msgstr "Etiketa:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Block na maaaring i-link, may icon ng Skype o telepono."
+msgstr "Block na nagsisilbing link, may icon ng Skype o telepono."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -766,7 +770,7 @@ msgstr "Alisin ang hakbang"
 msgid "Add New Step"
 msgstr "Magdagdag ng hakbang"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Mga testimonial"
 

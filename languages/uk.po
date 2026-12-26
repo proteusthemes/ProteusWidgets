@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-19 00:11+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
@@ -145,7 +145,7 @@ msgstr "Показати автора:"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Щоб додати до цього віджета іконки соціальних мереж, встановіть плагін %sExtra User Details%s і заповніть відомості в розділі «Користувачі»."
+msgstr "Щоб додати до цього віджета іконки соцмереж, встановіть плагін %sExtra User Details%s і заповніть відомості в розділі «Користувачі»."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -223,7 +223,7 @@ msgstr "Показати дописи"
 
 #: widgets/widget-facebook.php:152
 msgid "Use small header"
-msgstr "Компактна шапка"
+msgstr "Використовувати малий хедер"
 
 #: widgets/widget-featured-page.php:28
 msgid "Featured Page"
@@ -251,7 +251,7 @@ msgstr "З великим зображенням"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "З малим зображенням, в рядок"
+msgstr "З малим зображенням збоку"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -324,7 +324,7 @@ msgstr "У тому ж форматі, що й центр карти вище."
 
 #: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
-msgstr "URL іконки маркера:"
+msgstr "URL власної іконки маркера:"
 
 #: widgets/widget-google-map.php:213
 msgid "Remove Location"
@@ -336,7 +336,7 @@ msgstr "Додати місце"
 
 #: widgets/widget-icon-box.php:22
 msgid "Icon Box"
-msgstr "Блок з іконкою"
+msgstr "Іконка з текстом"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
@@ -366,6 +366,10 @@ msgstr "Останні новини"
 msgid "Displays one or more latest posts."
 msgstr "Показує один або кілька останніх записів."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Більше новин"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Виділений (один запис)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "У рядок (кілька записів)"
+msgstr "Список (кілька записів)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -674,7 +678,7 @@ msgstr "Додати навичку"
 
 #: widgets/widget-person-profile.php:608
 msgid "Social icons:"
-msgstr "Іконки соціальних мереж:"
+msgstr "Іконки соцмереж:"
 
 #: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
 msgid "Select social icon:"
@@ -736,11 +740,11 @@ msgstr "Приклади: %1$sskype:your_skype_username%2$s або %1$stel:your_
 
 #: widgets/widget-social-icons.php:23
 msgid "Social Icons"
-msgstr "Іконки соціальних мереж"
+msgstr "Іконки соцмереж"
 
 #: widgets/widget-social-icons.php:158
 msgid "Social icons"
-msgstr "Іконки соціальних мереж"
+msgstr "Іконки соцмереж"
 
 #: widgets/widget-steps.php:18
 msgid "Steps"
@@ -766,7 +770,7 @@ msgstr "Видалити крок"
 msgid "Add New Step"
 msgstr "Додати крок"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Відгуки"
 

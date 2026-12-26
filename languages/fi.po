@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-19 00:11+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Finnish\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
@@ -223,7 +223,7 @@ msgstr "Näytä julkaisut"
 
 #: widgets/widget-facebook.php:152
 msgid "Use small header"
-msgstr "Pieni ylätunniste"
+msgstr "Käytä pientä ylätunnistetta"
 
 #: widgets/widget-featured-page.php:28
 msgid "Featured Page"
@@ -366,6 +366,10 @@ msgstr "Uusimmat uutiset"
 msgid "Displays one or more latest posts."
 msgstr "Näyttää yhden tai useamman uusimman artikkelin."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Lisää uutisia"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Korostettu (yksi artikkeli)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Rivissä (useita artikkeleita)"
+msgstr "Lista (useita artikkeleita)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -462,7 +466,7 @@ msgstr "Aukioloajat"
 
 #: widgets/widget-opening-time.php:26
 msgid "Widget shows opening times per day with optional text."
-msgstr "Näyttää aukioloajat päivittäin ja valinnaisen tekstin."
+msgstr "Näyttää päiväkohtaiset aukioloajat ja valinnaisen tekstin."
 
 #: widgets/widget-opening-time.php:34
 msgid "Sunday"
@@ -546,7 +550,7 @@ msgstr "Linkki (URL):"
 
 #: widgets/widget-person-profile.php:386
 msgid "Label:"
-msgstr "Nimike:"
+msgstr "Merkintä:"
 
 #: widgets/widget-person-profile.php:406
 msgid "Location:"
@@ -658,7 +662,7 @@ msgstr "Taidot:"
 
 #: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
 msgid "Rating:"
-msgstr "Arvio:"
+msgstr "Arvosana:"
 
 #: widgets/widget-person-profile.php:578
 msgid "Don't show"
@@ -710,7 +714,7 @@ msgstr "Hinnasto"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Merkki:"
+msgstr "Merkintä:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -766,7 +770,7 @@ msgstr "Poista vaihe"
 msgid "Add New Step"
 msgstr "Lisää uusi vaihe"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Suositukset"
 
@@ -781,15 +785,15 @@ msgstr "Lainaus:"
 
 #: widgets/widget-testimonials.php:342
 msgid "Author:"
-msgstr "Kirjoittaja:"
+msgstr "Suosittelija:"
 
 #: widgets/widget-testimonials.php:348
 msgid "Author description:"
-msgstr "Kirjoittajan kuvaus:"
+msgstr "Suosittelijan kuvaus:"
 
 #: widgets/widget-testimonials.php:355
 msgid "Author avatar:"
-msgstr "Kirjoittajan kuva:"
+msgstr "Suosittelijan kuva:"
 
 #: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"
