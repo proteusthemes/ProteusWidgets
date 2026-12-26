@@ -1,0 +1,804 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
+"Language-Team: Kyrgyz\n"
+"Language: kir\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook барагы"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Сын-пикир авторунун аватары"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Биз тууралуу"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Адамдардын профилдерин каруселде көрсөтөт."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "«Биз тууралуу» сүрөтү"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Толугу менен"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Мурунку"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Кийинки"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Адамдар"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Энбелги:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "Сүрөттүн URL'и:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Аты:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Сүрөттөмө:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Шилтеме:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Адамды өчүрүү"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Жаңы адам кошуу"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Каруселди автоматтык түрдө айлантуу:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Ооба"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Жок"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Убакыт аралыгы (миллисекунд менен):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Аккордеон"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Аталышы:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "«Толугу менен» URL'и:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Бул талааны бош калтырсаңыз, виджетте «Толугу менен» шилтемеси көрсөтүлбөйт."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Аккордеондун элементтери"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Мазмуну:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Элементти өчүрүү"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Жаңы элемент кошуу"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Автор"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Автордун маалыматын Gravatar сүрөтү менен көрсөтөт."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Көрсөтүлүүчү автор:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Бул виджетке коомдук тармак сүрөтчөлөрүн кошуу үчүн %sExtra User Details%s плагинин орнотуп, «Колдонуучулар» бөлүмүндөгү маалыматты толтуруңуз."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Баннер"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Аталышы жана мазмуну бар, шилтеме катары иштеген блок."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Шилтемени жаңы өтмөктө ачуу"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Брошюралуу блок"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Жүктөп алса боло турган файлдарды көрсөтүүчү виджет."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "Файлдын URL'и:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Файлды жүктөө"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Брошюранын тексти:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Брошюранын сүрөтчөсү:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Төмөндөгү сүрөтчөнү басыңыз же %s сайтынан кол менен тандаңыз."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Айрым жөндөөлөрү бар Facebook «Жагат» кутучасы."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Жактырыла турган FB барагы (толук URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Туурасы (пиксел менен, мин.: 180, макс.: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Бийиктиги (пиксел менен, мин.: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Мукаба сүрөтүн жашыруу"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Достордун жүздөрүн жашыруу"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Барактын жазууларын көрсөтүү"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Кичине башбөлүмдү колдонуу"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Бөлүп көрсөтүлгөн барак"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Тандалган барактын сүрөтүн, аталышын жана кыска үзүндүсүн көрсөтөт."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Барак:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Тандалган барактын текстин жана сүрөтүн оңдоо:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Макет:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Чоң сүрөт менен"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Тексттин жанындагы кичине сүрөт менен"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "«Толугу менен» шилтемеси көрсөтүлсүнбү?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "«Толугу менен» тексти:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Бул виджеттин сүрөтүн жана текстин оңдогуңуз келсе, %sбул макаланы окуңуз%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Google картасы"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Берилген координаттар боюнча Google картасын түзөт (картанын көрүнүшүн жана башка жөндөөлөрдү тандаңыз)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Картанын борборунун кеңдиги жана узундугу:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Муну %s сайтынан (картаны чычкандын оң баскычы менен басып, «Бул жерде эмне бар?» дегенди тандаңыз) же %s сайтынан алыңыз. Кеңдик менен узундукту үтүр менен ажыратыңыз."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Масштаб (чоңураак сан — жакыныраак көрүнүш):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Түрү:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Стили:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Картанын бийиктиги (пиксел менен):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Жерлер"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Жердин аталышы:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Курсор белгинин үстүнө келгенде көрсөтүлөт."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Бул жердин кеңдиги жана узундугу:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Формат жогорудагы картанын борборунукундай эле."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "Өз белгиңиздин сүрөтчөсүнүн URL'и:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Жерди өчүрүү"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Жаңы жер кошуу"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Сүрөтчөлүү блок"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Аталышы, тексти жана Font Awesome сүрөтчөсү бар, шилтеме катары иштеген блок."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Текст:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "Каалаган барактын URL'и, милдеттүү эмес."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Сүрөтчө:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Бул виджетти бөлүп көрсөтүү."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Соңку жаңылыктар"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Бир же бир нече соңку жазууну көрсөтөт."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Башка жаңылыктар"
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Автор:"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Көрсөтүү түрү:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Кутуча (бир жазуу)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Бөлүп көрсөтүлгөн (бир жазуу)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Жыйнактуу тизме (бир нече жазуу)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Жазуунун катар номери, башы:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Аягы:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Башка жаңылыктарга шилтеме:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Жазуулардын автору:"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Бардык колдонуучулар"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Жазуулардын категориясы:"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Бардык категориялар"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Жазуунун катар номери:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Сан эсептегич"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Бир нече анимациялуу эсептегичи бар виджет."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Саноо ылдамдыгы (миллисекунд менен):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Эсептегичтер"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Сан:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Прогресс тилкесинин мааниси:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Прогресс тилкесинин пайызына туура келген 0дөн 100гө чейинки санды киргизиңиз."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Эсептегичти өчүрүү"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Жаңы эсептегич кошуу"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Иш убактысы"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Виджет ар бир күндүн иш убактысын көрсөтөт, кошумча текст кошсо да болот."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Жекшемби"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Дүйшөмбү"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Шейшемби"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Шаршемби"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Бейшемби"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Жума"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Ишемби"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ЖАБЫК"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "ачык"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "–"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Сааттардын ортосундагы бөлгүч:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Жабык күндөр үчүн текст:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Ырааттаманын астындагы кошумча маалымат тексти (мисалы, түшкү тыныгуу убактысы):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Адамдын профили"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Адамдын профилин сүрөтү менен көрсөтүүчү виджет."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Сүрөттө:"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Мен бул жерде:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Шилтеме (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Энбелги:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Жайгашкан жери:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Так жайгашкан жери:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Баскыч/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "CTA баскычын өчүрүү үчүн баскычтын текст талаасын бош калтырыңыз."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Баскычтын тексти:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "Баскычтын URL'и:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Баскычтын шилтемесин жаңы өтмөктө ачуу!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Тааныштыруу:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Тегдер:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Тегдерди үтүр менен ажыратыңыз. Мисалы: биринчи тег, экинчи тег, үчүнчү тег"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Шилтемелерди жаңы өтмөктө ачуу"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Сүрөтчөлөр тизмесинин элементтери:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Бул элементти бөлүп көрсөтүү!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Бул элемент чоңураак болуп, сүрөттөмөсү да көрсөтүлөт."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Элементти өчүрүү"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Жаңы элемент кошуу"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Каруселдин элементтери:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Эскертүү: сүрөттөр жылмакай алмашышы үчүн өлчөмү бирдей сүрөттөрдү колдонуңуз. Каруселде видео да болсо, 16:9 катышындагы сүрөттөрдү колдонуңуз."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Медиа түрү:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Сүрөт"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Видео"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Милдеттүү эмес. «Сүрөт» медиа түрү менен гана иштейт. Толтурулса, сүрөт көрсөтүлгөн URL'ге алып барат."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Карусель элементин өчүрүү"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Жаңы карусель элементин кошуу"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Көндүмдөр:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Рейтинг:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Көрсөтпөө"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Көндүмдү өчүрүү"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Жаңы көндүм кошуу"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Коомдук тармак сүрөтчөлөрү:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Коомдук тармак сүрөтчөсүн тандаңыз:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Коомдук тармак сүрөтчөсүн өчүрүү"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Жаңы коомдук тармак сүрөтчөсүн кошуу"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Баалар тизмеси"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Жөнөкөй баалар тизмесин көрсөтөт"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Виджеттин аталышы:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Элементтер:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Баалар тизмеси"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Белги:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Баасы:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Skype же телефон сүрөтчөсү бар, шилтеме катары иштеген блок."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Skype колдонуучу аты:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Колдонуу мисалдары: %1$sskype:your_skype_username%2$s же %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Коомдук тармак сүрөтчөлөрү"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Коомдук тармак сүрөтчөлөрү"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Кадамдар"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Процессиңиздин бир нече кадамын көрсөтөт."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Кадамдар:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Кадам:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Кадамды өчүрүү"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Жаңы кадам кошуу"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Сын-пикирлер"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Сын-пикир"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Цитата:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Автор:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Автордун сүрөттөмөсү:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Автордун аватары:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Сын-пикирди өчүрүү"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Жаңы сын-пикир кошуу"

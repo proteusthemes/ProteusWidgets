@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:56+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "Facebook sayfası"
 
 #: widgets/views/widget-testimonials.php:48
 msgid "Testimonial author avatar"
-msgstr "Görüş sahibinin avatarı"
+msgstr "Yazar avatarı"
 
 #: widgets/widget-about-us.php:22
 msgid "About Us"
@@ -111,7 +111,7 @@ msgstr "Daha fazla oku URL'si:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Bu alanı boş bırakırsanız, görsel öğede daha fazla oku bağlantısı görüntülenmeyecek."
+msgstr "Bu alanı boş bırakırsanız, bileşende daha fazla oku bağlantısı görüntülenmeyecek."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -145,7 +145,7 @@ msgstr "Yazarı görüntüle:"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Bu görsel öğeye sosyal simgeler eklemek için lütfen %sExtra User Details%s eklentisini yükleyin ve &quot;Kullanıcılar&quot; bölümüne bilgileri girin."
+msgstr "Bu bileşene sosyal simgeler eklemek için lütfen %sExtra User Details%s eklentisini kurun ve &quot;Kullanıcılar&quot; bölümüne bilgileri girin."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -165,7 +165,7 @@ msgstr "Broşür Kutusu"
 
 #: widgets/widget-brochure-box.php:21
 msgid "Widget for displaying downloadable files."
-msgstr "İndirilebilir dosyaların görüntülenmesi için görsel öğe."
+msgstr "İndirilebilir dosyaların görüntülenmesi için bileşen."
 
 #: widgets/widget-brochure-box.php:104
 msgid "File URL:"
@@ -195,7 +195,7 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Bazı özelleştirme ayarları ile Facebook beğeni kutusu."
+msgstr "Bazı özelleştirme ayarları içeren Facebook beğeni kutusu."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
@@ -231,7 +231,7 @@ msgstr "Öne Çıkan Sayfa"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Seçilen sayfanın öne çıkan görselini, başlığını ve kısa özetini görüntüler."
+msgstr "Seçilen sayfanın öne çıkarılmış görselini, başlığını ve kısa özetini görüntüler."
 
 #: widgets/widget-featured-page.php:181
 msgid "Page:"
@@ -251,7 +251,7 @@ msgstr "Büyük resimli"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Küçük resimli, satır içi"
+msgstr "Küçük resimli (metnin yanında)"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -265,7 +265,7 @@ msgstr "Daha fazla oku metni:"
 #: widgets/widget-featured-page.php:224
 #, php-format
 msgid "If you want to edit the image and text of this widget, please %sread this article%s."
-msgstr "Bu görsel öğenin resmini ve metnini düzenlemek istiyorsanız lütfen %sbu makaleyi okuyun%s."
+msgstr "Bu bileşenin resmini ve metnini düzenlemek istiyorsanız lütfen %sbu makaleyi okuyun%s."
 
 #: widgets/widget-google-map.php:30
 msgid "Google Map"
@@ -316,7 +316,7 @@ msgstr "Fare iğnenin üzerine getirildiğinde görüntülenir."
 
 #: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
-msgstr "Bu konumun enlemi ve boylamı."
+msgstr "Bu konumun enlemi ve boylamı:"
 
 #: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
@@ -356,7 +356,7 @@ msgstr "Simge:"
 
 #: widgets/widget-icon-box.php:189
 msgid "Highlight this widget."
-msgstr "Bu görsel öğeyi vurgula."
+msgstr "Bu bileşeni vurgula."
 
 #: widgets/widget-latest-news.php:16
 msgid "Latest News"
@@ -364,7 +364,11 @@ msgstr "En Son Haberler"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "En son gönderilerin bir veya birkaçını görüntüler."
+msgstr "En son yazıların bir veya birkaçını görüntüler."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Daha fazla haber"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -377,19 +381,19 @@ msgstr "Görüntüleme tipi:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Kutu (bir gönderi)"
+msgstr "Kutu (bir yazı)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Öne çıkan (bir gönderi)"
+msgstr "Öne çıkan (bir yazı)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Satır içi (çoklu gönderi)"
+msgstr "Kompakt liste (birden fazla yazı)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Gönderi sıra numarası, başlangıç:"
+msgstr "Yazı sıra numarası, başlangıç:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Daha fazla haber bağlantısı:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Gönderiler (yazar):"
+msgstr "Yazılar (yazar):"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Tüm kullanıcılar"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Gönderiler (kategori):"
+msgstr "Yazılar (kategori):"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,7 +422,7 @@ msgstr "Tüm kategoriler"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Gönderi sıra numarası:"
+msgstr "Yazı sıra numarası:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
@@ -426,7 +430,7 @@ msgstr "Sayı Sayacı"
 
 #: widgets/widget-number-counter.php:19
 msgid "Widget with multiple animated counters."
-msgstr "Birden fazla animasyonlu sayaç içeren görsel öğe."
+msgstr "Birden fazla animasyonlu sayaç içeren bileşen."
 
 #: widgets/widget-number-counter.php:163
 msgid "Counting Speed (in milliseconds):"
@@ -458,11 +462,11 @@ msgstr "Yeni Sayaç Ekle"
 
 #: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
 msgid "Opening Time"
-msgstr "Açılış Saati"
+msgstr "Çalışma Saatleri"
 
 #: widgets/widget-opening-time.php:26
 msgid "Widget shows opening times per day with optional text."
-msgstr "Görsel öğe, opsiyonel bir metinle günlük açılış saatlerini gösterir."
+msgstr "Bileşen, opsiyonel bir metinle günlük çalışma saatlerini gösterir."
 
 #: widgets/widget-opening-time.php:34
 msgid "Sunday"
@@ -529,7 +533,7 @@ msgstr "Kişi Profili"
 
 #: widgets/widget-person-profile.php:23
 msgid "Widget displaying person's profile with a photo."
-msgstr "Bir fotoğraf ile birlikte kişi profilini görüntüleyen görsel öğe."
+msgstr "Bir fotoğraf ile birlikte kişi profilini görüntüleyen bileşen."
 
 #. translators: Followed by the person's name.
 #: widgets/widget-person-profile.php:172
@@ -554,7 +558,7 @@ msgstr "Konum:"
 
 #: widgets/widget-person-profile.php:413
 msgid "Specific location:"
-msgstr "Belirli konum:"
+msgstr "Ayrıntılı konum:"
 
 #: widgets/widget-person-profile.php:420
 msgid "Button/CTA"
@@ -698,7 +702,7 @@ msgstr "Basit bir fiyat listesi görüntüler"
 
 #: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
 msgid "Widget title:"
-msgstr "Görsel öğe başlığı:"
+msgstr "Bileşen başlığı:"
 
 #: widgets/widget-pricing-list.php:127
 msgid "Items:"
@@ -766,7 +770,7 @@ msgstr "Adım Kaldır"
 msgid "Add New Step"
 msgstr "Yeni Adım Ekle"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Görüşler"
 

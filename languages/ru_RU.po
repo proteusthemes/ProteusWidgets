@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
 "MIME-Version: 1.0\n"
@@ -111,7 +111,7 @@ msgstr "URL «Читать далее»:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Если вы оставите это поле пустым, ссылка Читать далее не будет показана в этом виджете."
+msgstr "Если вы оставите это поле пустым, ссылка «Читать далее» не будет показана в этом виджете."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -135,7 +135,7 @@ msgstr "Автор"
 
 #: widgets/widget-author.php:21
 msgid "Displays author details with a gravatar photo."
-msgstr "Отображает сведения об авторе с фото из Gravatar."
+msgstr "Отображает данные автора с фото из Gravatar."
 
 #: widgets/widget-author.php:83
 msgid "Display author:"
@@ -153,7 +153,7 @@ msgstr "Баннер"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Блок-ссылка с заголовком и содержимым."
+msgstr "Блок-ссылка с заголовком и содержанием."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -187,7 +187,7 @@ msgstr "Значок брошюры:"
 #: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
 #, php-format
 msgid "Click on the icon below or manually select from the %s website."
-msgstr "Щелкните на значок ниже или выберите вручную с сайта %s."
+msgstr "Нажмите на значок ниже или выберите его вручную на сайте %s."
 
 #: widgets/widget-facebook.php:20
 msgid "Facebook"
@@ -219,11 +219,11 @@ msgstr "Скрыть лица друзей"
 
 #: widgets/widget-facebook.php:149
 msgid "Show page posts"
-msgstr "Показывать публикации"
+msgstr "Показать публикации страницы"
 
 #: widgets/widget-facebook.php:152
 msgid "Use small header"
-msgstr "Компактный заголовок"
+msgstr "Использовать маленькую шапку"
 
 #: widgets/widget-featured-page.php:28
 msgid "Featured Page"
@@ -231,7 +231,7 @@ msgstr "Избранная страница"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Отображает изображение записи, заголовок и краткий отрывок выбранной страницы."
+msgstr "Отображает выбранную страницу: изображение страницы, заголовок и краткий отрывок."
 
 #: widgets/widget-featured-page.php:181
 msgid "Page:"
@@ -251,7 +251,7 @@ msgstr "С большим фото"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "С маленьким фото, в строку"
+msgstr "С маленьким фото сбоку"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -312,7 +312,7 @@ msgstr "Название места:"
 
 #: widgets/widget-google-map.php:196
 msgid "This is shown on pin mouse hover."
-msgstr "Показывается при наведении мыши на метку."
+msgstr "Отображается при наведении мыши на метку."
 
 #: widgets/widget-google-map.php:201
 msgid "Latitude and longitude of this location:"
@@ -348,7 +348,7 @@ msgstr "Текст:"
 
 #: widgets/widget-icon-box.php:127
 msgid "URL to any page, optional."
-msgstr "URL на любую страницу, по желанию."
+msgstr "URL любой страницы, по желанию."
 
 #: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
 msgid "Icon:"
@@ -364,7 +364,11 @@ msgstr "Последние новости"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Отображает одну или несколько последних публикаций."
+msgstr "Отображает одну или несколько последних записей."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Другие новости"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -377,19 +381,19 @@ msgstr "Вид отображения:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Блок (одна публикация)"
+msgstr "Блок (одна запись)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Выделенный (одна публикация)"
+msgstr "Выделенный (одна запись)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Списком (несколько публикаций)"
+msgstr "Списком (несколько записей)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Публикации с номера:"
+msgstr "Записи с номера:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Ссылка на другие новости:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Публикации автора:"
+msgstr "Записи автора:"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Все пользователи"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Публикации из рубрики:"
+msgstr "Записи из рубрики:"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,11 +422,11 @@ msgstr "Все рубрики"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Порядковый номер публикации:"
+msgstr "Порядковый номер записи:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
-msgstr "Счётчик чисел"
+msgstr "Счетчик чисел"
 
 #: widgets/widget-number-counter.php:19
 msgid "Widget with multiple animated counters."
@@ -430,7 +434,7 @@ msgstr "Виджет с множеством анимированных счет
 
 #: widgets/widget-number-counter.php:163
 msgid "Counting Speed (in milliseconds):"
-msgstr "Скорость счёта (в миллисекундах):"
+msgstr "Скорость подсчета (в миллисекундах):"
 
 #: widgets/widget-number-counter.php:169
 msgid "Counters"
@@ -732,7 +736,7 @@ msgstr "Имя пользователя Skype:"
 #: widgets/widget-skype.php:97
 #, php-format
 msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
-msgstr "Примеры: %1$sskype:your_skype_username%2$s или %1$stel:your_phone_number%2$s."
+msgstr "Примеры использования: %1$sskype:your_skype_username%2$s или %1$stel:your_phone_number%2$s."
 
 #: widgets/widget-social-icons.php:23
 msgid "Social Icons"
@@ -766,7 +770,7 @@ msgstr "Удалить шаг"
 msgid "Add New Step"
 msgstr "Добавить новый шаг"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Отзывы"
 

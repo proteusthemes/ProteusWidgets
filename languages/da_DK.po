@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Danish\n"
 "Language: da_DK\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "Facebook-side"
 
 #: widgets/views/widget-testimonials.php:48
 msgid "Testimonial author avatar"
-msgstr "Avatar for udtalelsens forfatter"
+msgstr "Avatar for anbefalingens forfatter"
 
 #: widgets/widget-about-us.php:22
 msgid "About Us"
@@ -107,11 +107,11 @@ msgstr "Titel:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "Læs mere-URL:"
+msgstr "»Læs mere«-URL:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Hvis du lader dette felt stå tomt, vises læs mere-linket ikke i widget'en."
+msgstr "Hvis du lader dette felt stå tomt, vises »Læs mere«-linket ikke i widgetten."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -157,7 +157,7 @@ msgstr "Blok med link, titel og indhold."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
-msgstr "Åbn link i en ny fane."
+msgstr "Åbn link i ny fane"
 
 #: widgets/widget-brochure-box.php:20
 msgid "Brochure Box"
@@ -211,7 +211,7 @@ msgstr "Højde (i pixels, Min: 70):"
 
 #: widgets/widget-facebook.php:143
 msgid "Hide cover photo"
-msgstr "Skjul omslagsbillede"
+msgstr "Skjul coverbillede"
 
 #: widgets/widget-facebook.php:146
 msgid "Hide friend's faces"
@@ -251,15 +251,15 @@ msgstr "Med stort billede"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Med lille billede, inline"
+msgstr "Med lille billede ved siden af teksten"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "Vis læs mere-link?"
+msgstr "Vis »Læs mere«-link?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Læs mere-tekst:"
+msgstr "»Læs mere«-tekst:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -366,6 +366,10 @@ msgstr "Seneste nyheder"
 msgid "Displays one or more latest posts."
 msgstr "Viser et eller flere af de seneste indlæg."
 
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Flere nyheder"
+
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
 msgid "By"
@@ -385,7 +389,7 @@ msgstr "Fremhævet (ét indlæg)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "Inline (flere indlæg)"
+msgstr "Kompakt liste (flere indlæg)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
@@ -513,7 +517,7 @@ msgstr "til"
 
 #: widgets/widget-opening-time.php:234
 msgid "Separator between hours:"
-msgstr "Skilletegn mellem klokkeslæt:"
+msgstr "Separator mellem åbnings- og lukketid:"
 
 #: widgets/widget-opening-time.php:239
 msgid "Text used for closed days:"
@@ -521,7 +525,7 @@ msgstr "Tekst anvendt til lukkede dage:"
 
 #: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
-msgstr "Tekst neden for timeplanen for yderligere info (for eksempel frokosttid):"
+msgstr "Tekst under åbningstiderne med yderligere oplysninger (for eksempel frokosttid):"
 
 #: widgets/widget-person-profile.php:22
 msgid "Person Profile"
@@ -698,7 +702,7 @@ msgstr "Viser en enkel prisliste"
 
 #: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
 msgid "Widget title:"
-msgstr "Widgettitel:"
+msgstr "Widget-titel:"
 
 #: widgets/widget-pricing-list.php:127
 msgid "Items:"
@@ -710,7 +714,7 @@ msgstr "Prisliste"
 
 #: widgets/widget-pricing-list.php:139
 msgid "Badge:"
-msgstr "Mærke:"
+msgstr "Mærkat:"
 
 #: widgets/widget-pricing-list.php:147
 msgid "Price:"
@@ -766,13 +770,13 @@ msgstr "Fjern trin"
 msgid "Add New Step"
 msgstr "Tilføj nyt trin"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
-msgstr "Udtalelser"
+msgstr "Anbefalinger"
 
 #: widgets/widget-testimonials.php:330
 msgid "Testimonial"
-msgstr "Udtalelse"
+msgstr "Anbefaling"
 
 #. translators: The testimonial's quoted text, not a price quote.
 #: widgets/widget-testimonials.php:337
@@ -793,8 +797,8 @@ msgstr "Forfatter-avatar:"
 
 #: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"
-msgstr "Fjern udtalelse"
+msgstr "Fjern anbefaling"
 
 #: widgets/widget-testimonials.php:390
 msgid "Add New Testimonial"
-msgstr "Tilføj ny udtalelse"
+msgstr "Tilføj ny anbefaling"

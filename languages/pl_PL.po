@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:56+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +63,7 @@ msgstr "URL obrazka:"
 
 #: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
 msgid "Name:"
-msgstr "Nazwa:"
+msgstr "Imię lub nazwa:"
 
 #: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
 msgid "Description:"
@@ -107,7 +107,7 @@ msgstr "Tytuł:"
 
 #: widgets/widget-accordion.php:134
 msgid "Read more URL:"
-msgstr "URL odnośnika Więcej:"
+msgstr "URL „Więcej”:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
@@ -145,7 +145,7 @@ msgstr "Wyświetlaj autora:"
 #: widgets/widget-author.php:93
 #, php-format
 msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
-msgstr "Aby dodać ikony społecznościowe do tego widżeta, zainstaluj wtyczkę %sExtra User Details%s i wypełnij dane w sekcji „Użytkownicy”."
+msgstr "Aby dodać ikony społecznościowe do tego widżetu, zainstaluj wtyczkę %sExtra User Details%s i wypełnij dane w sekcji „Użytkownicy”."
 
 #: widgets/widget-banner.php:20
 msgid "Banner"
@@ -195,7 +195,7 @@ msgstr "Facebook"
 
 #: widgets/widget-facebook.php:21
 msgid "Facebook like box with some customization settings."
-msgstr "Ramka Lubię to z Facebooka z indywidualnymi ustawieniami."
+msgstr "Ramka „Lubię to!” z Facebooka z możliwością dostosowania ustawień."
 
 #: widgets/widget-facebook.php:127
 msgid "FB page to like (the whole URL):"
@@ -231,7 +231,7 @@ msgstr "Wyróżniona strona"
 
 #: widgets/widget-featured-page.php:29
 msgid "Displays featured image, title and short excerpt of the selected page."
-msgstr "Wyświetla wyróżniony obrazek, tytuł i krótki fragment wybranej strony."
+msgstr "Wyświetla obrazek wyróżniający, tytuł i krótki fragment wybranej strony."
 
 #: widgets/widget-featured-page.php:181
 msgid "Page:"
@@ -255,17 +255,17 @@ msgstr "Z małym obrazkiem, w jednej linii"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
-msgstr "Pokazać odnośnik Więcej?"
+msgstr "Pokazać odnośnik „Więcej”?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Tekst odnośnika Więcej:"
+msgstr "Tekst „Więcej”:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
 #, php-format
 msgid "If you want to edit the image and text of this widget, please %sread this article%s."
-msgstr "Jeśli chcesz edytować obrazek i tekst tego widżeta, %sprzeczytaj ten artykuł%s."
+msgstr "Jeśli chcesz edytować obrazek i tekst tego widżetu, %sprzeczytaj ten artykuł%s."
 
 #: widgets/widget-google-map.php:30
 msgid "Google Map"
@@ -283,7 +283,7 @@ msgstr "Szerokość i długość geograficzna w centrum mapy:"
 #: widgets/widget-google-map.php:154
 #, php-format
 msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
-msgstr "Pobierz to z %s (kliknij na mapę prawym przyciskiem myszy i wybierz Co tu jest?) lub %s. Szerokość i długość rozdzielone przecinkiem."
+msgstr "Pobierz je z %s (kliknij mapę prawym przyciskiem myszy i wybierz „Co tu jest?”) lub %s. Szerokość i długość geograficzną rozdziel przecinkiem."
 
 #: widgets/widget-google-map.php:159
 msgid "Zoom (more is closer view):"
@@ -320,11 +320,11 @@ msgstr "Szerokość i długość geograficzna tej lokalizacji:"
 
 #: widgets/widget-google-map.php:202
 msgid "The same format as above for the map center."
-msgstr "Ten sam format, co powyżej, dla centrum mapy."
+msgstr "Ten sam format co powyżej dla centrum mapy."
 
 #: widgets/widget-google-map.php:207
 msgid "Custom pin icon URL:"
-msgstr "Własny URL ikony pinezki:"
+msgstr "URL własnej ikony pinezki:"
 
 #: widgets/widget-google-map.php:213
 msgid "Remove Location"
@@ -336,7 +336,7 @@ msgstr "Dodaj nową lokalizację"
 
 #: widgets/widget-icon-box.php:22
 msgid "Icon Box"
-msgstr "Ramka ikony"
+msgstr "Ramka z ikoną"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
@@ -364,7 +364,11 @@ msgstr "Najnowsze wiadomości"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Wyświetla jeden lub więcej najnowszych postów."
+msgstr "Wyświetla jeden lub więcej najnowszych wpisów."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Więcej wiadomości"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -377,19 +381,19 @@ msgstr "Sposób wyświetlania:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Ramka (jeden post)"
+msgstr "Ramka (jeden wpis)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "Wyróżniony (jeden post)"
+msgstr "Wyróżniony (jeden wpis)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "W jednej linii (wiele postów)"
+msgstr "Zwarta lista (wiele wpisów)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Numer porządkowy posta od:"
+msgstr "Numer porządkowy wpisu od:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Odnośnik do dalszych wiadomości:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Posty autora:"
+msgstr "Wpisy autora:"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Wszyscy użytkownicy"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Posty z kategorii:"
+msgstr "Wpisy z kategorii:"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,7 +422,7 @@ msgstr "Wszystkie kategorie"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Numer porządkowy posta:"
+msgstr "Numer porządkowy wpisu:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
@@ -574,7 +578,7 @@ msgstr "URL przycisku:"
 
 #: widgets/widget-person-profile.php:435
 msgid "Open button link in new tab!"
-msgstr "Przycisk otwiera nową zakładkę!"
+msgstr "Otwórz odnośnik przycisku w nowej zakładce!"
 
 #: widgets/widget-person-profile.php:442
 msgid "Introduction:"
@@ -642,7 +646,7 @@ msgstr "https://www.proteusthemes.com"
 
 #: widgets/widget-person-profile.php:544
 msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
-msgstr "Opcjonalne. Działa tylko z rodzajem mediów Obrazek. Jeśli to pole jest wypełnione, obrazek będzie prowadził do podanego adresu URL."
+msgstr "Opcjonalne. Działa tylko z rodzajem mediów „Obrazek”. Jeśli to pole jest wypełnione, obrazek będzie prowadził do podanego adresu URL."
 
 #: widgets/widget-person-profile.php:550
 msgid "Remove Carousel Item"
@@ -698,7 +702,7 @@ msgstr "Wyświetla prosty cennik"
 
 #: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
 msgid "Widget title:"
-msgstr "Tytuł widżeta:"
+msgstr "Tytuł widżetu:"
 
 #: widgets/widget-pricing-list.php:127
 msgid "Items:"
@@ -766,7 +770,7 @@ msgstr "Usuń krok"
 msgid "Add New Step"
 msgstr "Dodaj nowy krok"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Referencje"
 

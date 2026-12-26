@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Slovenian\n"
 "Language: sl_SI\n"
 "MIME-Version: 1.0\n"
@@ -153,7 +153,7 @@ msgstr "Banner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Element z naslovom in vsebino, ki lahko vodi do spletne povezave"
+msgstr "Element z naslovom in vsebino, ki lahko vodi do spletne povezave."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -251,7 +251,7 @@ msgstr "Z veliko sliko"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Z manjšo sliko, vrstično"
+msgstr "Z majhno sliko ob besedilu"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -308,7 +308,7 @@ msgstr "Lokacije"
 
 #: widgets/widget-google-map.php:195
 msgid "Title of location:"
-msgstr "Naslov lokacije:"
+msgstr "Ime lokacije:"
 
 #: widgets/widget-google-map.php:196
 msgid "This is shown on pin mouse hover."
@@ -365,6 +365,10 @@ msgstr "Zadnje novice"
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
 msgstr "Prikaže enega ali več zadnjih prispevkov."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Več novic"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -513,11 +517,11 @@ msgstr "do"
 
 #: widgets/widget-opening-time.php:234
 msgid "Separator between hours:"
-msgstr "Ločilo med urami:"
+msgstr "Separator med urami:"
 
 #: widgets/widget-opening-time.php:239
 msgid "Text used for closed days:"
-msgstr "Besedilo za zaprte dni:"
+msgstr "Besedilo za dni, ko je zaprto:"
 
 #: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
@@ -534,11 +538,11 @@ msgstr "Gradnik, ki prikazuje profil osebe s fotografijo."
 #. translators: Followed by the person's name.
 #: widgets/widget-person-profile.php:172
 msgid "Picture of"
-msgstr "Slika osebe"
+msgstr "Slika osebe:"
 
 #: widgets/widget-person-profile.php:173
 msgid "Meet me on:"
-msgstr "Dobiva se na:"
+msgstr "Najdeš me na:"
 
 #: widgets/widget-person-profile.php:379
 msgid "Link (URL):"
@@ -642,7 +646,7 @@ msgstr "https://www.proteusthemes.com"
 
 #: widgets/widget-person-profile.php:544
 msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
-msgstr "Izbirno. Deluje samo z vrsto predstavnosti Slika. Če je URL nastavljen, bo slika vodila nanj."
+msgstr "Opcijsko. Deluje samo z vrsto predstavnosti Slika. Če je URL nastavljen, bo slika vodila nanj."
 
 #: widgets/widget-person-profile.php:550
 msgid "Remove Carousel Item"
@@ -766,7 +770,7 @@ msgstr "Odstrani korak"
 msgid "Add New Step"
 msgstr "Dodaj nov korak"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Mnenja strank"
 
@@ -789,7 +793,7 @@ msgstr "Opis avtorja:"
 
 #: widgets/widget-testimonials.php:355
 msgid "Author avatar:"
-msgstr "Avtorjev avatar"
+msgstr "Avtorjev avatar:"
 
 #: widgets/widget-testimonials.php:378
 msgid "Remove Testimonial"

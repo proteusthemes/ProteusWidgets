@@ -1,17 +1,17 @@
 # © ProteusThemes. This file is distributed under the GPL 2.0.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-23T16:16:23+00:00\n"
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #: widgets/views/widget-facebook.php:10
 msgid "Facebook page"
@@ -413,6 +413,10 @@ msgstr ""
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
+msgstr ""
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
 msgstr ""
 
 #. translators: Followed by the post author's name.
@@ -832,6 +836,9 @@ msgid "Add New Step"
 msgstr ""
 
 #: widgets/widget-testimonials.php:42
+#: widgets/widget-testimonials.php:82
+#: widgets/widget-testimonials.php:203
+#: widgets/widget-testimonials.php:255
 #: widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr ""
