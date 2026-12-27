@@ -237,6 +237,39 @@ class WidgetUpdatesTest extends WP_UnitTestCase {
 		$this->assertSame( '', PW_Functions::get_attachment_image_srcs( 0, array( 'pw-page-box', 'full' ) ) );
 	}
 
+	function test_get_cached_data_keeps_month_names_with_a_space() {
+		global $wp_locale;
+		$month_abbrev            = $wp_locale->month_abbrev;
+		$wp_locale->month_abbrev = array_merge( $month_abbrev, array( 'December' => '12 月' ) );
+		$post_id                 = wp_insert_post( array( 'post_status' => 'publish', 'post_title' => 'December news', 'post_date' => '2026-12-05 10:00:00' ) );
+
+		try {
+			$posts = PW_Functions::get_cached_data( 'pw_test_localized_posts', 10 );
+			$post  = $posts[ array_search( $post_id, array_column( $posts, 'id' ), true ) ];
+			$this->assertSame( '5', $post['day'] );
+			$this->assertSame( '12 月', $post['month'] );
+		} finally {
+			$wp_locale->month_abbrev = $month_abbrev;
+			wp_delete_post( $post_id, true );
+		}
+	}
+
+	function test_new_testimonials_widget_starts_with_a_translated_title() {
+		$translate = function ( $translation, $text, $domain ) {
+			return 'Testimonials' === $text && 'proteuswidgets' === $domain ? 'Testimonios' : $translation;
+		};
+		add_filter( 'gettext', $translate, 10, 3 );
+		try {
+			$widget = new PW_Testimonials();
+			ob_start();
+			$widget->form( array() );
+			$this->assertMatchesRegularExpression( '/\[title\]"[^>]* value="Testimonios"/', ob_get_clean() );
+		}
+		finally {
+			remove_filter( 'gettext', $translate, 10 );
+		}
+	}
+
 	function test_legacy_testimonial_is_preserved_when_resaved() {
 		$saved = $this->update_widget( 'PW_Testimonials', array( 'quote' => '<strong>Great service</strong>', 'author' => 'Customer' ) );
 		$this->assertSame( '<strong>Great service</strong>', $saved['testimonials'][0]['quote'] );
