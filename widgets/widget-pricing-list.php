@@ -190,7 +190,7 @@ if ( ! class_exists( 'PW_Pricing_List' ) ) {
 						placeholder: 'pt-sortable-setting__placeholder',
 						stop: function( event, ui ) {
 							$( this ).find( '.js-pt-pricing-list-id' ).each( function( index ) {
-								$( this ).val( index );
+								$( this ).val( index ).trigger( 'change' );
 							});
 						}
 					});
