@@ -107,7 +107,7 @@ if ( ! class_exists( 'PW_Google_Map' ) ) {
 				$instance['locations'][ $key ]['id']             = sanitize_key( $location['id'] );
 				$instance['locations'][ $key ]['title']          = sanitize_text_field( $location['title'] );
 				$instance['locations'][ $key ]['locationlatlng'] = sanitize_text_field( $location['locationlatlng'] );
-				$instance['locations'][ $key ]['custompinimage'] = sanitize_text_field( $location['custompinimage'] );
+				$instance['locations'][ $key ]['custompinimage'] = esc_url_raw( trim( $location['custompinimage'] ) );
 
 			}
 

@@ -195,7 +195,7 @@ if ( ! class_exists( 'PW_Accordion' ) ) {
 						placeholder: 'pt-sortable-setting__placeholder',
 						stop: function( event, ui ) {
 							$( this ).find( '.js-pt-accordion-id' ).each( function( index ) {
-								$( this ).val( index );
+								$( this ).val( index ).trigger( 'change' );
 							});
 						}
 					});

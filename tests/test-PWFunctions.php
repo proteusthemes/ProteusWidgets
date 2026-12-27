@@ -118,6 +118,23 @@ class PWFunctionsTest extends WP_UnitTestCase {
 		}
 	}
 
+	function test_get_cached_data_keeps_month_names_with_a_space() {
+		global $wp_locale;
+		$month_abbrev            = $wp_locale->month_abbrev;
+		$wp_locale->month_abbrev = array_merge( $month_abbrev, array( 'December' => '12 月' ) );
+		$post_id                 = wp_insert_post( array( 'post_status' => 'publish', 'post_title' => 'December news', 'post_date' => '2026-12-05 10:00:00' ) );
+
+		try {
+			$posts = PW_Functions::get_cached_data( 'pw_test_localized_posts', 10 );
+			$post  = $posts[ array_search( $post_id, array_column( $posts, 'id' ), true ) ];
+			$this->assertSame( '5', $post['day'] );
+			$this->assertSame( '12 月', $post['month'] );
+		} finally {
+			$wp_locale->month_abbrev = $month_abbrev;
+			wp_delete_post( $post_id, true );
+		}
+	}
+
 	function test_get_cached_data_hides_protected_post_content() {
 		$post_id = wp_insert_post( array( 'post_status' => 'publish', 'post_title' => 'Protected', 'post_password' => 'secret', 'post_content' => 'PROTECTED-BODY' ) );
 

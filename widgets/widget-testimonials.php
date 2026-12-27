@@ -79,7 +79,7 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 			}
 
 			$instance = wp_parse_args( (array) $instance, array(
-				'title'        => 'Testimonials',
+				'title'        => __( 'Testimonials', 'proteuswidgets' ),
 				'autocycle'    => 'no',
 				'interval'     => 5000,
 				'testimonials' => array(
@@ -200,7 +200,7 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 			}
 			$new_instance = $this->keep_unshown_rows( $new_instance, $old_instance, array( 'testimonials' ) );
 			$new_instance = wp_parse_args( (array) $new_instance, array(
-				'title'        => 'Testimonials',
+				'title'        => __( 'Testimonials', 'proteuswidgets' ),
 				'autocycle'    => 'no',
 				'interval'     => 5000,
 				'testimonials' => array(),
@@ -252,7 +252,7 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 		 */
 		public function form( $instance ) {
 			if ( $this->supports_multiple_testimonials ) {
-				$title     = isset( $instance['title'] ) ? $instance['title'] : 'Testimonials';
+				$title     = isset( $instance['title'] ) ? $instance['title'] : __( 'Testimonials', 'proteuswidgets' );
 				$autocycle = empty( $instance['autocycle'] ) ? 'no' : $instance['autocycle'];
 				$interval  = empty( $instance['interval'] ) ? 5000 : $instance['interval'];
 			}
@@ -414,7 +414,7 @@ if ( ! class_exists( 'PW_Testimonials' ) ) {
 						placeholder: 'pt-sortable-setting__placeholder',
 						stop: function( event, ui ) {
 							$( this ).find( '.js-pt-testimonial-id' ).each( function( index ) {
-								$( this ).val( index );
+								$( this ).val( index ).trigger( 'change' );
 							});
 						}
 					});

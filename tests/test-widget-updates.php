@@ -114,6 +114,31 @@ class WidgetUpdatesTest extends WP_UnitTestCase {
 		$saved = $this->update_widget( 'PW_About_Us', array( 'autocycle' => 'no', 'interval' => 5000, 'people' => array( array( 'id' => '1', 'tag' => '', 'image' => $image, 'name' => '', 'description' => '', 'link' => $link ) ) ) );
 		$this->assertSame( $image, $saved['people'][0]['image'] );
 		$this->assertSame( $link, $saved['people'][0]['link'] );
+		$saved = $this->update_widget( 'PW_Google_Map', array( 'locations' => array( array( 'id' => '1', 'custompinimage' => $image . ' ' ) ) ) );
+		$this->assertSame( $image, $saved['locations'][0]['custompinimage'] );
+	}
+
+	function test_number_counter_form_shows_a_saved_speed_of_zero() {
+		$widget = new PW_Number_Counter();
+		ob_start();
+		$widget->form( array( 'speed' => 0, 'counters' => array() ) );
+		$this->assertMatchesRegularExpression( '/\[speed\]"[^>]* value="0"/', ob_get_clean() );
+	}
+
+	function test_new_testimonials_widget_starts_with_a_translated_title() {
+		$translate = function ( $translation, $text, $domain ) {
+			return 'Testimonials' === $text && 'proteuswidgets' === $domain ? 'Testimonios' : $translation;
+		};
+		add_filter( 'gettext', $translate, 10, 3 );
+		try {
+			$widget = new PW_Testimonials();
+			ob_start();
+			$widget->form( array() );
+			$this->assertMatchesRegularExpression( '/\[title\]"[^>]* value="Testimonios"/', ob_get_clean() );
+		}
+		finally {
+			remove_filter( 'gettext', $translate, 10 );
+		}
 	}
 
 	function test_legacy_testimonial_is_preserved_when_resaved() {

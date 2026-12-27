@@ -133,7 +133,7 @@ if ( ! class_exists( 'PW_Number_Counter' ) ) {
 		 */
 		public function form( $instance ) {
 
-			$speed = empty( $instance['speed'] ) ? 1000 : $instance['speed'];
+			$speed = isset( $instance['speed'] ) ? $instance['speed'] : 1000;
 
 			if ( isset( $instance['counters'] ) ) {
 				$counters = $instance['counters'];
