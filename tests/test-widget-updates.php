@@ -114,7 +114,7 @@ class WidgetUpdatesTest extends WP_UnitTestCase {
 		$saved = $this->update_widget( 'PW_About_Us', array( 'autocycle' => 'no', 'interval' => 5000, 'people' => array( array( 'id' => '1', 'tag' => '', 'image' => $image, 'name' => '', 'description' => '', 'link' => $link ) ) ) );
 		$this->assertSame( $image, $saved['people'][0]['image'] );
 		$this->assertSame( $link, $saved['people'][0]['link'] );
-		$saved = $this->update_widget( 'PW_Google_Map', array( 'locations' => array( array( 'id' => '1', 'custompinimage' => $image ) ) ) );
+		$saved = $this->update_widget( 'PW_Google_Map', array( 'locations' => array( array( 'id' => '1', 'custompinimage' => $image . ' ' ) ) ) );
 		$this->assertSame( $image, $saved['locations'][0]['custompinimage'] );
 	}
 
