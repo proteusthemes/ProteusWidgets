@@ -74,7 +74,7 @@ jQuery.extend( ProteusWidgetsUploader.mediaUploader.prototype, {
 		}
 
 		// Add the URL value to the appropriate URL input field
-		this.$( '#' + this.urlInputId ).val( json.url );
+		this.$( '#' + this.urlInputId ).val( json.url ).trigger( 'change' );
 
 		this.urlInputId = undefined;
 

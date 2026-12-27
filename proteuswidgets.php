@@ -28,7 +28,7 @@ class ProteusWidgets {
 	public static function admin_enqueue_js_css() {
 		// Media uploader include files
 		wp_enqueue_media();
-		wp_enqueue_script( 'pw-media-uploader', PW_URL . '/assets/js/BrochureAdmin.js', array( 'jquery' ), '1.0', true );
+		wp_enqueue_script( 'pw-media-uploader', PW_URL . '/assets/js/BrochureAdmin.js', array( 'jquery' ), '1.1', true );
 
 		wp_enqueue_script( 'pw-admin-script', PW_URL . '/assets/js/admin.js' , array( 'jquery', 'underscore', 'backbone', 'jquery-ui-sortable' , apply_filters( 'pw/theme_prefix', '' ) . 'mustache.js' ) );
 
