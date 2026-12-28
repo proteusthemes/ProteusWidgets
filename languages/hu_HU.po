@@ -135,7 +135,7 @@ msgstr "Szerző"
 
 #: widgets/widget-author.php:21
 msgid "Displays author details with a gravatar photo."
-msgstr "A szerző adatainak megjelenítése Gravatar fotóval."
+msgstr "A szerző adatainak megjelenítése Gravatar-fotóval."
 
 #: widgets/widget-author.php:83
 msgid "Display author:"
@@ -340,7 +340,7 @@ msgstr "Ikondoboz"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Hivatkozással ellátható blokk címmel, szöveggel és Font Awesome ikonnal."
+msgstr "Hivatkozással ellátható blokk címmel, szöveggel és Font Awesome-ikonnal."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -566,7 +566,7 @@ msgstr "Gomb/CTA"
 
 #: widgets/widget-person-profile.php:421
 msgid "To disable the CTA button, just leave the button text field empty."
-msgstr "A CTA gomb kikapcsolásához hagyjuk üresen a gomb szövegének mezőjét."
+msgstr "A CTA-gomb kikapcsolásához hagyjuk üresen a gomb szövegének mezőjét."
 
 #: widgets/widget-person-profile.php:424
 msgid "Button text:"

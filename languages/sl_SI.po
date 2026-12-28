@@ -83,7 +83,7 @@ msgstr "Dodaj novo osebo"
 
 #: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
 msgid "Automatically cycle the carousel:"
-msgstr "Avtomatsko kroženje slikovnega drsnika:"
+msgstr "Avtomatsko kroženje drsnika:"
 
 #: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
 msgid "Yes"
@@ -442,7 +442,7 @@ msgstr "Števci"
 
 #: widgets/widget-number-counter.php:178
 msgid "Number:"
-msgstr "Številka:"
+msgstr "Število:"
 
 #: widgets/widget-number-counter.php:184
 msgid "Progress bar value:"

@@ -115,7 +115,7 @@ msgstr "Якщо залишити це поле порожнім, посилан
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
-msgstr "Елементи акордеону"
+msgstr "Елементи акордеона"
 
 #: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
 msgid "Content:"

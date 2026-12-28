@@ -542,7 +542,7 @@ msgstr "Сүрөттө:"
 
 #: widgets/widget-person-profile.php:173
 msgid "Meet me on:"
-msgstr "Мен бул жерде:"
+msgstr "Мени бул жерден табыңыз:"
 
 #: widgets/widget-person-profile.php:379
 msgid "Link (URL):"

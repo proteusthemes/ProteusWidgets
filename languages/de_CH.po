@@ -525,7 +525,7 @@ msgstr "Für geschlossene Tage verwendeter Text:"
 
 #: widgets/widget-opening-time.php:244
 msgid "Text below the timetable for additional info (for example lunch time):"
-msgstr "Text unter dem Zeitplan für zusätzliche Informationen (z.B. Mittagspause):"
+msgstr "Text unter dem Zeitplan für zusätzliche Informationen (z. B. Mittagspause):"
 
 #: widgets/widget-person-profile.php:22
 msgid "Person Profile"

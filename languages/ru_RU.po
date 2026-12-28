@@ -752,7 +752,7 @@ msgstr "Шаги"
 
 #: widgets/widget-steps.php:19
 msgid "Displays multiple steps for your process."
-msgstr "Отображает множество шагов для вашего процесса."
+msgstr "Отображает несколько шагов вашего процесса."
 
 #: widgets/widget-steps.php:201
 msgid "Steps:"

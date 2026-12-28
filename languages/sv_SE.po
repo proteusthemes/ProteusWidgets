@@ -442,7 +442,7 @@ msgstr "Räknare"
 
 #: widgets/widget-number-counter.php:178
 msgid "Number:"
-msgstr "Nummer:"
+msgstr "Tal:"
 
 #: widgets/widget-number-counter.php:184
 msgid "Progress bar value:"

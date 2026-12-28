@@ -726,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Blok s ikonou Skype nebo telefonu."
+msgstr "Blok s odkazem a ikonou Skype nebo telefonu."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"

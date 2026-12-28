@@ -752,7 +752,7 @@ msgstr "Trin"
 
 #: widgets/widget-steps.php:19
 msgid "Displays multiple steps for your process."
-msgstr "Viser flere trin til din proces."
+msgstr "Viser flere trin i din proces."
 
 #: widgets/widget-steps.php:201
 msgid "Steps:"

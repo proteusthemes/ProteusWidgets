@@ -111,7 +111,7 @@ msgstr "URL de «Leer más»:"
 
 #: widgets/widget-accordion.php:137
 msgid "If you leave this field empty the read more link will not be displayed in the widget."
-msgstr "Si deja este campo vacío el enlace 'leer más' no se mostrará en el widget."
+msgstr "Si deja este campo vacío, el enlace «Leer más» no se mostrará en el widget."
 
 #: widgets/widget-accordion.php:142
 msgid "Accordion items"
@@ -598,7 +598,7 @@ msgstr "Abrir enlaces en una pestaña nueva"
 
 #: widgets/widget-person-profile.php:466
 msgid "Icon list items:"
-msgstr "Elementos de la lista:"
+msgstr "Elementos de la lista de iconos:"
 
 #: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
 msgid "URL:"
