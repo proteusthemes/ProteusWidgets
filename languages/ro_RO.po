@@ -1,0 +1,804 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2);\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Pagină Facebook"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Avatarul autorului testimonialului"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Despre noi"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Afișează profiluri de persoane într-un carusel."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Imagine „Despre noi”"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Citește mai mult"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Anterior"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Următor"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Persoane"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Etichetă:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "URL imagine:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Nume:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Descriere:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Legătură:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Înlătură persoana"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Adaugă persoană nouă"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Rulează automat caruselul:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Da"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Nu"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Interval (în milisecunde):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Acordeon"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Titlu:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL „Citește mai mult”:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Dacă lași acest câmp gol, legătura „Citește mai mult” nu va fi afișată în piesă."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Elemente acordeon"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Conținut:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Înlătură elementul"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Adaugă element nou"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Autor"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Afișează detalii despre autor, cu o fotografie Gravatar."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Afișează autorul:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Pentru a adăuga iconuri sociale în această piesă, te rog să instalezi modulul %sExtra User Details%s și să completezi detaliile în secțiunea „Utilizatori”."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Banner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Bloc care funcționează ca legătură, cu titlu și conținut."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Deschide legătura într-o filă nouă"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Casetă cu broșură"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Piesă pentru afișarea fișierelor care pot fi descărcate."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "URL fișier:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Încarcă un fișier"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Text broșură:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Icon broșură:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Dă clic pe un icon de mai jos sau selectează manual unul de pe site-ul web %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Casetă de apreciere Facebook, cu câteva setări de personalizare."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Pagina FB de apreciat (URL-ul complet):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Lățime (în pixeli, Min: 180, Max: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Înălțime (în pixeli, Min: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Ascunde fotografia de copertă"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Ascunde fețele prietenilor"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Arată postările paginii"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Folosește un antet mic"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Pagină evidențiată"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Afișează imaginea reprezentativă, titlul și un rezumat scurt pentru pagina selectată."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Pagină:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Editează textul și imaginea paginii evidențiate selectate:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Aranjament:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "Cu imagine mare"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "Cu imagine mică, lângă text"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Arăți legătura „Citește mai mult”?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Text „Citește mai mult”:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Dacă vrei să editezi imaginea și textul acestei piese, te rog să %scitești acest articol%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Hartă Google"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Generează o hartă Google cu coordonatele date (selectează aspectul hărții și alte setări)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Latitudinea și longitudinea centrului hărții:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Obține coordonatele de pe %s (dă clic dreapta pe hartă și selectează „Ce este aici?”) sau de pe %s. Separă latitudinea și longitudinea cu virgulă."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Zoom (o valoare mai mare apropie imaginea):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Tip:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Stil:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Înălțimea hărții (în pixeli):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Locații"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Titlul locației:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Este afișat la trecerea cu mausul peste marcaj."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Latitudinea și longitudinea acestei locații:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Același format ca mai sus, la centrul hărții."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL icon personalizat pentru marcaj:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Înlătură locația"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Adaugă locație nouă"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Casetă cu icon"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Bloc care funcționează ca legătură, cu titlu, text și icon Font Awesome."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Text:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL către orice pagină, opțional."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Icon:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Evidențiază această piesă."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Ultimele știri"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Afișează unul sau mai multe dintre ultimele articole."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Mai multe știri"
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "De"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Tip de afișare:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Casetă (un articol)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Evidențiat (un articol)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Listă compactă (mai multe articole)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Număr de ordine articol, de la:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Până la:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Legătură „Mai multe știri”:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Articole de la (autor):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Toți utilizatorii"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Articole din (categorie):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Toate categoriile"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Număr de ordine articol:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Contor numeric"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Piesă cu mai multe contoare animate."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Viteză de numărare (în milisecunde):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Contoare"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Număr:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Valoare bară de progres:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Introdu un număr de la 0 la 100, care corespunde procentului din bara de progres."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Înlătură contorul"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Adaugă contor nou"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Program de lucru"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Piesă care arată programul de lucru pe zile, cu text opțional."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "duminică"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "luni"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "marți"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "miercuri"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "joi"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "vineri"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "sâmbătă"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ÎNCHIS"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "deschis"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "până la"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Separator între ore:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Text folosit pentru zilele în care este închis:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Text sub program, pentru informații suplimentare (de exemplu, pauza de prânz):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Profil persoană"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Piesă care afișează profilul unei persoane, cu o fotografie."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Fotografie cu"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Mă găsești pe:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Legătură (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Etichetă:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Locație:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Locație exactă:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Buton/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Pentru a dezactiva butonul CTA, doar lasă gol câmpul cu textul butonului."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Text buton:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "URL buton:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Deschide legătura butonului într-o filă nouă!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Prezentare:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Etichete:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Separă etichetele cu virgulă. Exemplu: prima etichetă, a doua etichetă, a treia etichetă"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Deschide legăturile într-o filă nouă"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Elemente listă cu iconuri:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Evidențiază acest element!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Acest element va fi mai mare și va afișa și o descriere."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Înlătură elementul"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Adaugă element nou"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Elemente carusel:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Notă: pentru o tranziție lină între imagini, te rog să folosești imagini de dimensiuni egale. Dacă ai și un video în carusel, folosește imagini cu raportul 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Tip media:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Imagine"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Video"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Opțional. Funcționează numai cu tipul media Imagine. Dacă îl completezi, imaginea va duce la URL-ul specificat."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Înlătură elementul din carusel"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Adaugă element nou în carusel"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Competențe:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Evaluare:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Nu arăta"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Înlătură competența"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Adaugă competență nouă"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Iconuri sociale:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Selectează iconul social:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Înlătură iconul social"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Adaugă icon social nou"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Listă de prețuri"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Afișează o listă simplă de prețuri"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Titlu piesă:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Elemente:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Listă de prețuri"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Insignă:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Preț:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Bloc care funcționează ca legătură, cu icon Skype sau de telefon."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Nume utilizator Skype:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Exemple de utilizare: %1$sskype:your_skype_username%2$s sau %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Iconuri sociale"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Iconuri sociale"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Pași"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Afișează mai mulți pași ai procesului tău."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Pași:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Pas:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Înlătură pasul"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Adaugă pas nou"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Testimoniale"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Testimonial"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Citat:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Autor:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Descriere autor:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Avatar autor:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Înlătură testimonialul"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Adaugă testimonial nou"

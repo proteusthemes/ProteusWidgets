@@ -27,7 +27,7 @@ if ( ! class_exists( 'PW_Latest_News' ) ) {
 			) );
 
 			$this->texts = apply_filters( 'pw/latest_news_texts', array(
-				'read_more' => 'More news',
+				'read_more' => __( 'More news', 'proteuswidgets' ),
 			) );
 		}
 

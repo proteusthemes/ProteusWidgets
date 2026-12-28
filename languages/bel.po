@@ -1,0 +1,804 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
+"Language-Team: Belarusian\n"
+"Language: bel\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Старонка Facebook"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Аватара аўтара водгуку"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "Пра нас"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Паказвае профілі людзей у каруселі."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Выява «Пра нас»"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Чытаць далей"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Папярэдні"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Наступны"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Людзі"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Цэтлік:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "URL выявы:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Імя або назва:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Апісанне:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Спасылка:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Выдаліць чалавека"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Дадаць новага чалавека"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Аўтаматычна пракручваць карусель:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Так"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Не"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Інтэрвал (у мілісекундах):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Акардэон"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Назва:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL «Чытаць далей»:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Калі пакінуць гэта поле пустым, спасылка «Чытаць далей» не будзе паказвацца ў віджэце."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Элементы акардэона"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Змесціва:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Выдаліць элемент"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Дадаць новы элемент"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Аўтар"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Паказвае звесткі пра аўтара з фота з Gravatar."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Паказваць аўтара:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Каб дадаць у гэты віджэт значкі сацсетак, усталюйце плагін %sExtra User Details%s і запоўніце звесткі ў раздзеле «Карыстальнікі»."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Банер"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Блок-спасылка з назвай і змесцівам."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Адкрываць спасылку ў новай укладцы"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Блок брашуры"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Віджэт для паказу файлаў, якія можна спампаваць."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "URL файла:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Запампаваць файл"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Тэкст брашуры:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Значок брашуры:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Націсніце на значок ніжэй або выберыце ўручную на сайце %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Блок Facebook з кнопкай «Падабаецца» і некаторымі наладамі выгляду."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "Старонка FB для кнопкі «Падабаецца» (поўны URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Шырыня (у пікселях, мін.: 180, макс.: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Вышыня (у пікселях, мін.: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Хаваць фота вокладкі"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Хаваць твары сяброў"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Паказваць публікацыі старонкі"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Выкарыстоўваць маленькую шапку"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Вылучаная старонка"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Паказвае выяву выбранай старонкі («Вартая ўвагі выява»), яе назву і кароткі ўрывак."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Старонка:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Рэдагаваць тэкст і выяву выбранай вылучанай старонкі:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Макет:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "З вялікай выявай"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "З маленькай выявай збоку"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Паказваць спасылку «Чытаць далей»?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Тэкст «Чытаць далей»:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Калі вы хочаце змяніць выяву і тэкст гэтага віджэта, %sпрачытайце гэты артыкул%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Карта Google"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Стварае карту Google з зададзенымі каардынатамі (можна выбраць стыль карты і іншыя налады)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Шырата і даўгата цэнтра карты:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Іх можна ўзяць на %s (націсніце на карту правай кнопкай мышы і выберыце «Што тут?») або на %s. Шырата і даўгата падзяляюцца коскай."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Маштаб (чым большы, тым бліжэй):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Тып:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Стыль:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Вышыня карты (у пікселях):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Месцы"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Назва месца:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Паказваецца пры навядзенні курсора на маркер."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Шырата і даўгата гэтага месца:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "У тым жа фармаце, што і вышэй для цэнтра карты."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL адвольнага значка маркера:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Выдаліць месца"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Дадаць новае месца"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Блок са значком"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Блок-спасылка з назвай, тэкстам і значком Font Awesome."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Тэкст:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL любой старонкі, неабавязкова."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Значок:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Вылучыць гэты віджэт."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Апошнія навіны"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Паказвае адзін або некалькі апошніх запісаў."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Больш навін"
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Аўтар:"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Тып паказу:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Блок (адзін запіс)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Вылучаны (адзін запіс)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Кампактны спіс (некалькі запісаў)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Парадкавы нумар запісу ад:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Да:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Спасылка на іншыя навіны:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Запісы (аўтар):"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Усе карыстальнікі"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Запісы (катэгорыя):"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Усе катэгорыі"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Парадкавы нумар запісу:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Лічыльнік"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Віджэт з некалькімі аніміраванымі лічыльнікамі."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Хуткасць адліку (у мілісекундах):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Лічыльнікі"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Лік:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Значэнне індыкатара прагрэсу:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Увядзіце лік ад 0 да 100, які адпавядае працэнту запаўнення індыкатара прагрэсу."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Выдаліць лічыльнік"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Дадаць новы лічыльнік"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Гадзіны працы"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Віджэт паказвае гадзіны працы па днях з неабавязковым тэкстам."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Нядзеля"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Панядзелак"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Аўторак"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Серада"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Чацвер"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Пятніца"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Субота"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ЗАЧЫНЕНА"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "адчынена"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "да"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Раздзяляльнік паміж гадзінамі:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Тэкст для нерабочых дзён:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Тэкст пад раскладам для дадатковай інфармацыі (напрыклад, час абеду):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Профіль чалавека"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Віджэт, які паказвае профіль чалавека з фота."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "На фота:"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Я ў сацсетках:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Спасылка (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Подпіс:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Месцазнаходжанне:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Дакладнае месцазнаходжанне:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Кнопка/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Каб адключыць кнопку CTA, проста пакіньце поле тэксту кнопкі пустым."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Тэкст кнопкі:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "URL кнопкі:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Адкрываць спасылку кнопкі ў новай укладцы!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Уступны тэкст:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Тэгі:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Падзяляйце тэгі коскамі. Прыклад: першы тэг, другі тэг, трэці тэг"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Адкрываць спасылкі ў новай укладцы"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Элементы спіса са значкамі:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Вылучыць гэты элемент!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Элемент стане большым, і таксама будзе паказвацца яго апісанне."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Выдаліць элемент"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Дадаць новы элемент"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Элементы каруселі:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Заўвага: каб пераход паміж выявамі быў плаўным, выкарыстоўвайце выявы аднолькавага памеру. Калі ў каруселі ёсць таксама відэа, выкарыстоўвайце выявы з суадносінамі бакоў 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Тып медыя:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Выява"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Відэа"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Неабавязкова. Працуе толькі з тыпам медыя «Выява». Калі зададзена, выява будзе весці на гэты URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Выдаліць элемент каруселі"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Дадаць новы элемент каруселі"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Навыкі:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Ацэнка:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Не паказваць"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Выдаліць навык"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Дадаць новы навык"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Значкі сацсетак:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Выберыце значок сацсеткі:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Выдаліць значок сацсеткі"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Дадаць новы значок сацсеткі"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Прайс-ліст"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Паказвае просты прайс-ліст"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Назва віджэта:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Элементы:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Прайс-ліст"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Цэтлік:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Цана:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Блок-спасылка са значком Skype або тэлефона."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Імя карыстальніка Skype:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Прыклады выкарыстання: %1$sskype:your_skype_username%2$s або %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Значкі сацсетак"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Значкі сацсетак"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Крокі"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Паказвае некалькі крокаў вашага працэсу."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Крокі:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Крок:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Выдаліць крок"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Дадаць новы крок"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Водгукі"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Водгук"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Цытата:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Аўтар:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Апісанне аўтара:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Аватара аўтара:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Выдаліць водгук"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Дадаць новы водгук"

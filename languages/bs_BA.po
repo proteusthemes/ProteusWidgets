@@ -1,0 +1,804 @@
+# © ProteusThemes. This file is distributed under the GPL 2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
+"POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
+"Language-Team: Bosnian\n"
+"Language: bs_BA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Domain: proteuswidgets\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#: widgets/views/widget-facebook.php:10
+msgid "Facebook page"
+msgstr "Facebook stranica"
+
+#: widgets/views/widget-testimonials.php:48
+msgid "Testimonial author avatar"
+msgstr "Avatar autora preporuke"
+
+#: widgets/widget-about-us.php:22
+msgid "About Us"
+msgstr "O nama"
+
+#: widgets/widget-about-us.php:23
+msgid "Displaying person profiles in a carousel."
+msgstr "Prikazuje profile osoba u karuselu."
+
+#: widgets/widget-about-us.php:93
+msgid "About us image"
+msgstr "Slika „O nama“"
+
+#: widgets/widget-about-us.php:94 widgets/widget-accordion.php:56 widgets/widget-featured-page.php:78 widgets/widget-featured-page.php:174
+msgid "Read more"
+msgstr "Opširnije"
+
+#. translators: Previous slide.
+#: widgets/widget-about-us.php:96 widgets/widget-testimonials.php:176
+msgid "Previous"
+msgstr "Prethodni"
+
+#. translators: Next slide.
+#: widgets/widget-about-us.php:98 widgets/widget-testimonials.php:178
+msgid "Next"
+msgstr "Sljedeći"
+
+#: widgets/widget-about-us.php:179
+msgid "People"
+msgstr "Osobe"
+
+#. translators: Field for a short text of the site owner's choosing, shown as a badge above a person's photo or on a featured page's picture. Not a post tag.
+#: widgets/widget-about-us.php:183 widgets/widget-featured-page.php:218
+msgid "Tag:"
+msgstr "Značka:"
+
+#: widgets/widget-about-us.php:188 widgets/widget-person-profile.php:398
+msgid "Picture URL:"
+msgstr "URL slike:"
+
+#: widgets/widget-about-us.php:194 widgets/widget-person-profile.php:373 widgets/widget-person-profile.php:571
+msgid "Name:"
+msgstr "Ime ili naziv:"
+
+#: widgets/widget-about-us.php:199 widgets/widget-person-profile.php:496 widgets/widget-pricing-list.php:152
+msgid "Description:"
+msgstr "Opis:"
+
+#: widgets/widget-about-us.php:204 widgets/widget-banner.php:96 widgets/widget-icon-box.php:126 widgets/widget-person-profile.php:542 widgets/widget-person-profile.php:612 widgets/widget-social-icons.php:162
+msgid "Link:"
+msgstr "Link:"
+
+#: widgets/widget-about-us.php:211
+msgid "Remove Person"
+msgstr "Ukloni osobu"
+
+#: widgets/widget-about-us.php:218
+msgid "Add New Person"
+msgstr "Dodaj novu osobu"
+
+#: widgets/widget-about-us.php:241 widgets/widget-testimonials.php:307
+msgid "Automatically cycle the carousel:"
+msgstr "Automatsko listanje karusela:"
+
+#: widgets/widget-about-us.php:243 widgets/widget-testimonials.php:309
+msgid "Yes"
+msgstr "Da"
+
+#: widgets/widget-about-us.php:244 widgets/widget-testimonials.php:310
+msgid "No"
+msgstr "Ne"
+
+#: widgets/widget-about-us.php:249 widgets/widget-testimonials.php:315
+msgid "Interval (in milliseconds):"
+msgstr "Interval (u milisekundama):"
+
+#: widgets/widget-accordion.php:18 widgets/widget-accordion.php:148
+msgid "Accordion"
+msgstr "Harmonika"
+
+#: widgets/widget-accordion.php:129 widgets/widget-accordion.php:154 widgets/widget-banner.php:86 widgets/widget-brochure-box.php:99 widgets/widget-facebook.php:122 widgets/widget-icon-box.php:116 widgets/widget-number-counter.php:173 widgets/widget-opening-time.php:219 widgets/widget-person-profile.php:391 widgets/widget-pricing-list.php:143 widgets/widget-skype.php:90 widgets/widget-steps.php:205 widgets/widget-testimonials.php:302
+msgid "Title:"
+msgstr "Naslov:"
+
+#: widgets/widget-accordion.php:134
+msgid "Read more URL:"
+msgstr "URL za „Opširnije“:"
+
+#: widgets/widget-accordion.php:137
+msgid "If you leave this field empty the read more link will not be displayed in the widget."
+msgstr "Ako ovo polje ostavite prazno, link „Opširnije“ neće se prikazati u dodatku."
+
+#: widgets/widget-accordion.php:142
+msgid "Accordion items"
+msgstr "Stavke harmonike"
+
+#: widgets/widget-accordion.php:158 widgets/widget-banner.php:91 widgets/widget-steps.php:219
+msgid "Content:"
+msgstr "Sadržaj:"
+
+#: widgets/widget-accordion.php:163
+msgid "Remove Item"
+msgstr "Ukloni stavku"
+
+#: widgets/widget-accordion.php:172 widgets/widget-pricing-list.php:167
+msgid "Add New Item"
+msgstr "Dodaj novu stavku"
+
+#: widgets/widget-author.php:20
+msgid "Author"
+msgstr "Autor"
+
+#: widgets/widget-author.php:21
+msgid "Displays author details with a gravatar photo."
+msgstr "Prikazuje podatke o autoru s Gravatar fotografijom."
+
+#: widgets/widget-author.php:83
+msgid "Display author:"
+msgstr "Prikaži autora:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-author.php:93
+#, php-format
+msgid "To add the social icons to this widget, please install the %sExtra User Details%s plugin and fill in the details in the &quot;Users&quot; section."
+msgstr "Da biste ovom dodatku dodali ikone društvenih mreža, instalirajte plugin %sExtra User Details%s i popunite podatke u sekciji &quot;Korisnici&quot;."
+
+#: widgets/widget-banner.php:20
+msgid "Banner"
+msgstr "Baner"
+
+#: widgets/widget-banner.php:21
+msgid "Linkable block with title and content."
+msgstr "Blok s linkom, naslovom i sadržajem."
+
+#: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
+msgid "Open link in new tab"
+msgstr "Otvori link u novom tabu"
+
+#: widgets/widget-brochure-box.php:20
+msgid "Brochure Box"
+msgstr "Okvir za brošuru"
+
+#: widgets/widget-brochure-box.php:21
+msgid "Widget for displaying downloadable files."
+msgstr "Dodatak za prikaz fajlova za preuzimanje."
+
+#: widgets/widget-brochure-box.php:104
+msgid "File URL:"
+msgstr "URL fajla:"
+
+#: widgets/widget-brochure-box.php:106
+msgid "Upload file"
+msgstr "Dodaj fajl"
+
+#: widgets/widget-brochure-box.php:115
+msgid "Brochure text:"
+msgstr "Tekst brošure:"
+
+#: widgets/widget-brochure-box.php:120
+msgid "Brochure icon:"
+msgstr "Ikona brošure:"
+
+#. translators: %s: link to the FontAwesome website.
+#: widgets/widget-brochure-box.php:121 widgets/widget-icon-box.php:138 widgets/widget-number-counter.php:193 widgets/widget-person-profile.php:476 widgets/widget-person-profile.php:618 widgets/widget-social-icons.php:168 widgets/widget-steps.php:211
+#, php-format
+msgid "Click on the icon below or manually select from the %s website."
+msgstr "Kliknite na ikonu ispod ili ikonu ručno odaberite na web stranici %s."
+
+#: widgets/widget-facebook.php:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: widgets/widget-facebook.php:21
+msgid "Facebook like box with some customization settings."
+msgstr "Facebook okvir „Sviđa mi se“ s nekoliko postavki prilagođavanja."
+
+#: widgets/widget-facebook.php:127
+msgid "FB page to like (the whole URL):"
+msgstr "FB stranica za „Sviđa mi se“ (cijeli URL):"
+
+#: widgets/widget-facebook.php:132
+msgid "Width (in pixels, Min: 180, Max: 500):"
+msgstr "Širina (u pikselima, min: 180, maks: 500):"
+
+#: widgets/widget-facebook.php:137
+msgid "Height (in pixels, Min: 70):"
+msgstr "Visina (u pikselima, min: 70):"
+
+#: widgets/widget-facebook.php:143
+msgid "Hide cover photo"
+msgstr "Sakrij naslovnu sliku"
+
+#: widgets/widget-facebook.php:146
+msgid "Hide friend's faces"
+msgstr "Sakrij lica prijatelja"
+
+#: widgets/widget-facebook.php:149
+msgid "Show page posts"
+msgstr "Prikaži objave stranice"
+
+#: widgets/widget-facebook.php:152
+msgid "Use small header"
+msgstr "Koristi malo zaglavlje"
+
+#: widgets/widget-featured-page.php:28
+msgid "Featured Page"
+msgstr "Istaknuta stranica"
+
+#: widgets/widget-featured-page.php:29
+msgid "Displays featured image, title and short excerpt of the selected page."
+msgstr "Prikazuje istaknutu sliku, naslov i kratak izvadak odabrane stranice."
+
+#: widgets/widget-featured-page.php:181
+msgid "Page:"
+msgstr "Stranica:"
+
+#: widgets/widget-featured-page.php:190
+msgid "Edit selected featured page text and image:"
+msgstr "Uredite tekst i sliku odabrane istaknute stranice:"
+
+#: widgets/widget-featured-page.php:194
+msgid "Layout:"
+msgstr "Raspored:"
+
+#: widgets/widget-featured-page.php:196
+msgid "With big picture"
+msgstr "S velikom slikom"
+
+#: widgets/widget-featured-page.php:197
+msgid "With small picture, inline"
+msgstr "S malom slikom pored teksta"
+
+#: widgets/widget-featured-page.php:205
+msgid "Show read more link?"
+msgstr "Prikazati link „Opširnije“?"
+
+#: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
+msgid "Read more text:"
+msgstr "Tekst „Opširnije“:"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: widgets/widget-featured-page.php:224
+#, php-format
+msgid "If you want to edit the image and text of this widget, please %sread this article%s."
+msgstr "Ako želite urediti sliku i tekst ovog dodatka, %spročitajte ovaj članak%s."
+
+#: widgets/widget-google-map.php:30
+msgid "Google Map"
+msgstr "Google mapa"
+
+#: widgets/widget-google-map.php:31
+msgid "Generates Google map with given coordinates (select map skin and other settings)."
+msgstr "Prikazuje Google mapu sa zadanim koordinatama (odaberite stil mape i ostale postavke)."
+
+#: widgets/widget-google-map.php:153
+msgid "Latitude and longitude of the map center:"
+msgstr "Geografska širina i dužina centra mape:"
+
+#. translators: 1: link to Google Maps, 2: link to a site that finds coordinates.
+#: widgets/widget-google-map.php:154
+#, php-format
+msgid "Get this from %s (right click on map and select What's here?) or %s. Latitude and longitude separated by comma."
+msgstr "Preuzmite ih s %s (desni klik na mapu, pa odaberite „Šta je ovdje?“) ili %s. Geografska širina i dužina odvojene zarezom."
+
+#: widgets/widget-google-map.php:159
+msgid "Zoom (more is closer view):"
+msgstr "Zumiranje (veća vrijednost – bliži prikaz):"
+
+#. translators: The map type.
+#: widgets/widget-google-map.php:168
+msgid "Type:"
+msgstr "Vrsta:"
+
+#: widgets/widget-google-map.php:177
+msgid "Style:"
+msgstr "Stil:"
+
+#: widgets/widget-google-map.php:186
+msgid "Height of map (in pixels):"
+msgstr "Visina mape (u pikselima):"
+
+#: widgets/widget-google-map.php:191
+msgid "Locations"
+msgstr "Lokacije"
+
+#: widgets/widget-google-map.php:195
+msgid "Title of location:"
+msgstr "Naziv lokacije:"
+
+#: widgets/widget-google-map.php:196
+msgid "This is shown on pin mouse hover."
+msgstr "Prikazuje se kada mišem pređete preko markera."
+
+#: widgets/widget-google-map.php:201
+msgid "Latitude and longitude of this location:"
+msgstr "Geografska širina i dužina ove lokacije:"
+
+#: widgets/widget-google-map.php:202
+msgid "The same format as above for the map center."
+msgstr "Isti format kao iznad za centar mape."
+
+#: widgets/widget-google-map.php:207
+msgid "Custom pin icon URL:"
+msgstr "URL prilagođene ikone markera:"
+
+#: widgets/widget-google-map.php:213
+msgid "Remove Location"
+msgstr "Ukloni lokaciju"
+
+#: widgets/widget-google-map.php:220
+msgid "Add New Location"
+msgstr "Dodaj novu lokaciju"
+
+#: widgets/widget-icon-box.php:22
+msgid "Icon Box"
+msgstr "Okvir s ikonom"
+
+#: widgets/widget-icon-box.php:23
+msgid "Linkable block with title, text and font awesome icon."
+msgstr "Blok s linkom, naslovom, tekstom i Font Awesome ikonom."
+
+#: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
+msgid "Text:"
+msgstr "Tekst:"
+
+#: widgets/widget-icon-box.php:127
+msgid "URL to any page, optional."
+msgstr "URL bilo koje stranice, neobavezno."
+
+#: widgets/widget-icon-box.php:137 widgets/widget-number-counter.php:192 widgets/widget-person-profile.php:475 widgets/widget-steps.php:210
+msgid "Icon:"
+msgstr "Ikona:"
+
+#: widgets/widget-icon-box.php:189
+msgid "Highlight this widget."
+msgstr "Istakni ovaj dodatak."
+
+#: widgets/widget-latest-news.php:16
+msgid "Latest News"
+msgstr "Najnovije vijesti"
+
+#: widgets/widget-latest-news.php:17
+msgid "Displays one or more latest posts."
+msgstr "Prikazuje jedan ili više najnovijih članaka."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Više vijesti"
+
+#. translators: Followed by the post author's name.
+#: widgets/widget-latest-news.php:105
+msgid "By"
+msgstr "Autor:"
+
+#: widgets/widget-latest-news.php:204
+msgid "Display type:"
+msgstr "Vrsta prikaza:"
+
+#: widgets/widget-latest-news.php:206
+msgid "Box (one post)"
+msgstr "Okvir (jedan članak)"
+
+#: widgets/widget-latest-news.php:208
+msgid "Featured (one post)"
+msgstr "Istaknuto (jedan članak)"
+
+#: widgets/widget-latest-news.php:210
+msgid "Inline (multiple posts)"
+msgstr "Kompaktna lista (više članaka)"
+
+#: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
+msgid "Post order number from:"
+msgstr "Redni broj članka od:"
+
+#. translators: End of a range of post numbers. Follows "Post order number from:".
+#: widgets/widget-latest-news.php:218
+msgid "To:"
+msgstr "Do:"
+
+#: widgets/widget-latest-news.php:224
+msgid "More news link:"
+msgstr "Link za više vijesti:"
+
+#: widgets/widget-latest-news.php:235
+msgid "Posts from (author):"
+msgstr "Članci autora:"
+
+#: widgets/widget-latest-news.php:237
+msgid "All users"
+msgstr "Svi korisnici"
+
+#: widgets/widget-latest-news.php:247
+msgid "Posts from (category):"
+msgstr "Članci iz kategorije:"
+
+#: widgets/widget-latest-news.php:249
+msgid "All categories"
+msgstr "Sve kategorije"
+
+#: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
+msgid "Post order number:"
+msgstr "Redni broj članka:"
+
+#: widgets/widget-number-counter.php:18
+msgid "Number Counter"
+msgstr "Brojač"
+
+#: widgets/widget-number-counter.php:19
+msgid "Widget with multiple animated counters."
+msgstr "Dodatak s više animiranih brojača."
+
+#: widgets/widget-number-counter.php:163
+msgid "Counting Speed (in milliseconds):"
+msgstr "Brzina brojanja (u milisekundama):"
+
+#: widgets/widget-number-counter.php:169
+msgid "Counters"
+msgstr "Brojači"
+
+#: widgets/widget-number-counter.php:178
+msgid "Number:"
+msgstr "Broj:"
+
+#: widgets/widget-number-counter.php:184
+msgid "Progress bar value:"
+msgstr "Vrijednost trake napretka:"
+
+#: widgets/widget-number-counter.php:186
+msgid "Input a number from 0 to 100, which corresponds to the percentage of the progress bar."
+msgstr "Unesite broj od 0 do 100, koji odgovara procentu trake napretka."
+
+#: widgets/widget-number-counter.php:203
+msgid "Remove Counter"
+msgstr "Ukloni brojač"
+
+#: widgets/widget-number-counter.php:210
+msgid "Add New Counter"
+msgstr "Dodaj novi brojač"
+
+#: widgets/widget-opening-time.php:25 widgets/widget-opening-time.php:167
+msgid "Opening Time"
+msgstr "Radno vrijeme"
+
+#: widgets/widget-opening-time.php:26
+msgid "Widget shows opening times per day with optional text."
+msgstr "Dodatak prikazuje radno vrijeme po danima, uz neobavezni tekst."
+
+#: widgets/widget-opening-time.php:34
+msgid "Sunday"
+msgstr "Nedjelja"
+
+#: widgets/widget-opening-time.php:35
+msgid "Monday"
+msgstr "Ponedjeljak"
+
+#: widgets/widget-opening-time.php:36
+msgid "Tuesday"
+msgstr "Utorak"
+
+#: widgets/widget-opening-time.php:37
+msgid "Wednesday"
+msgstr "Srijeda"
+
+#: widgets/widget-opening-time.php:38
+msgid "Thursday"
+msgstr "Četvrtak"
+
+#: widgets/widget-opening-time.php:39
+msgid "Friday"
+msgstr "Petak"
+
+#: widgets/widget-opening-time.php:40
+msgid "Saturday"
+msgstr "Subota"
+
+#: widgets/widget-opening-time.php:71 widgets/widget-opening-time.php:128 widgets/widget-opening-time.php:199
+msgid "-"
+msgstr "-"
+
+#. translators: Shown for a day the business is closed.
+#: widgets/widget-opening-time.php:73 widgets/widget-opening-time.php:130 widgets/widget-opening-time.php:207
+msgid "CLOSED"
+msgstr "ZATVORENO"
+
+#. translators: Checkbox label: the business is open on this day.
+#: widgets/widget-opening-time.php:226
+msgid "opened"
+msgstr "otvoreno"
+
+#. translators: Shown between the opening time and the closing time.
+#: widgets/widget-opening-time.php:228
+msgid "to"
+msgstr "do"
+
+#: widgets/widget-opening-time.php:234
+msgid "Separator between hours:"
+msgstr "Razdjelnik između sati:"
+
+#: widgets/widget-opening-time.php:239
+msgid "Text used for closed days:"
+msgstr "Tekst za neradne dane:"
+
+#: widgets/widget-opening-time.php:244
+msgid "Text below the timetable for additional info (for example lunch time):"
+msgstr "Tekst ispod tabele za dodatne informacije (npr. pauza za ručak):"
+
+#: widgets/widget-person-profile.php:22
+msgid "Person Profile"
+msgstr "Profil osobe"
+
+#: widgets/widget-person-profile.php:23
+msgid "Widget displaying person's profile with a photo."
+msgstr "Dodatak koji prikazuje profil osobe s fotografijom."
+
+#. translators: Followed by the person's name.
+#: widgets/widget-person-profile.php:172
+msgid "Picture of"
+msgstr "Slika:"
+
+#: widgets/widget-person-profile.php:173
+msgid "Meet me on:"
+msgstr "Pronađite me na:"
+
+#: widgets/widget-person-profile.php:379
+msgid "Link (URL):"
+msgstr "Link (URL):"
+
+#: widgets/widget-person-profile.php:386
+msgid "Label:"
+msgstr "Etiketa:"
+
+#: widgets/widget-person-profile.php:406
+msgid "Location:"
+msgstr "Lokacija:"
+
+#: widgets/widget-person-profile.php:413
+msgid "Specific location:"
+msgstr "Tačna lokacija:"
+
+#: widgets/widget-person-profile.php:420
+msgid "Button/CTA"
+msgstr "Dugme/CTA"
+
+#: widgets/widget-person-profile.php:421
+msgid "To disable the CTA button, just leave the button text field empty."
+msgstr "Da biste isključili CTA dugme, samo ostavite polje za tekst dugmeta prazno."
+
+#: widgets/widget-person-profile.php:424
+msgid "Button text:"
+msgstr "Tekst dugmeta:"
+
+#: widgets/widget-person-profile.php:429
+msgid "Button URL:"
+msgstr "URL dugmeta:"
+
+#: widgets/widget-person-profile.php:435
+msgid "Open button link in new tab!"
+msgstr "Otvori link dugmeta u novom tabu!"
+
+#: widgets/widget-person-profile.php:442
+msgid "Introduction:"
+msgstr "Uvod:"
+
+#: widgets/widget-person-profile.php:449
+msgid "Tags:"
+msgstr "Oznake:"
+
+#: widgets/widget-person-profile.php:452
+msgid "Separate the tags with a comma. Example: first tag, second tag, third tag"
+msgstr "Oznake odvojite zarezom. Primjer: prva oznaka, druga oznaka, treća oznaka"
+
+#: widgets/widget-person-profile.php:459 widgets/widget-steps.php:195
+msgid "Open links in new tab"
+msgstr "Otvori linkove u novom tabu"
+
+#: widgets/widget-person-profile.php:466
+msgid "Icon list items:"
+msgstr "Stavke liste s ikonama:"
+
+#: widgets/widget-person-profile.php:484 widgets/widget-person-profile.php:535 widgets/widget-steps.php:232
+msgid "URL:"
+msgstr "URL:"
+
+#: widgets/widget-person-profile.php:490
+msgid "Set this item as featured!"
+msgstr "Postavi ovu stavku kao istaknutu!"
+
+#: widgets/widget-person-profile.php:492
+msgid "It will make this item bigger and display a description as well."
+msgstr "Ova stavka će biti veća i prikazivat će i opis."
+
+#: widgets/widget-person-profile.php:502 widgets/widget-pricing-list.php:158
+msgid "Remove item"
+msgstr "Ukloni stavku"
+
+#: widgets/widget-person-profile.php:510
+msgid "Add new item"
+msgstr "Dodaj novu stavku"
+
+#: widgets/widget-person-profile.php:519
+msgid "Carousel items:"
+msgstr "Stavke karusela:"
+
+#: widgets/widget-person-profile.php:522
+msgid "Note: in order to have a smooth transition between your images, please use images with equal size. If you also have a video in the carousel, then use images with 16:9 ratio."
+msgstr "Napomena: da bi prelaz između slika bio gladak, koristite slike iste veličine. Ako u karuselu imate i video, koristite slike omjera 16:9."
+
+#: widgets/widget-person-profile.php:527
+msgid "Media type:"
+msgstr "Vrsta medija:"
+
+#: widgets/widget-person-profile.php:529
+msgid "Image"
+msgstr "Slika"
+
+#: widgets/widget-person-profile.php:530
+msgid "Video"
+msgstr "Video"
+
+#: widgets/widget-person-profile.php:543
+msgid "https://www.proteusthemes.com"
+msgstr "https://www.proteusthemes.com"
+
+#: widgets/widget-person-profile.php:544
+msgid "Optional. Works only with Image media type. If set, the image will link to the specified URL."
+msgstr "Neobavezno. Radi samo s vrstom medija Slika. Ako je postavljeno, slika će voditi na navedeni URL."
+
+#: widgets/widget-person-profile.php:550
+msgid "Remove Carousel Item"
+msgstr "Ukloni stavku karusela"
+
+#: widgets/widget-person-profile.php:557
+msgid "Add New Carousel Item"
+msgstr "Dodaj novu stavku karusela"
+
+#: widgets/widget-person-profile.php:567
+msgid "Skills:"
+msgstr "Vještine:"
+
+#: widgets/widget-person-profile.php:576 widgets/widget-testimonials.php:363
+msgid "Rating:"
+msgstr "Ocjena:"
+
+#: widgets/widget-person-profile.php:578
+msgid "Don't show"
+msgstr "Ne prikazuj"
+
+#: widgets/widget-person-profile.php:590
+msgid "Remove Skill"
+msgstr "Ukloni vještinu"
+
+#: widgets/widget-person-profile.php:597
+msgid "Add New Skill"
+msgstr "Dodaj novu vještinu"
+
+#: widgets/widget-person-profile.php:608
+msgid "Social icons:"
+msgstr "Ikone društvenih mreža:"
+
+#: widgets/widget-person-profile.php:617 widgets/widget-social-icons.php:167
+msgid "Select social icon:"
+msgstr "Odaberite ikonu društvene mreže:"
+
+#: widgets/widget-person-profile.php:627 widgets/widget-social-icons.php:177
+msgid "Remove Social Icon"
+msgstr "Ukloni ikonu društvene mreže"
+
+#: widgets/widget-person-profile.php:634 widgets/widget-social-icons.php:184
+msgid "Add New Social Icon"
+msgstr "Dodaj novu ikonu društvene mreže"
+
+#: widgets/widget-pricing-list.php:18
+msgid "Pricing List"
+msgstr "Cjenovnik"
+
+#: widgets/widget-pricing-list.php:19
+msgid "Displays a simple pricing list"
+msgstr "Prikazuje jednostavan cjenovnik"
+
+#: widgets/widget-pricing-list.php:121 widgets/widget-steps.php:186
+msgid "Widget title:"
+msgstr "Naslov dodatka:"
+
+#: widgets/widget-pricing-list.php:127
+msgid "Items:"
+msgstr "Stavke:"
+
+#: widgets/widget-pricing-list.php:133
+msgid "Pricing list"
+msgstr "Cjenovnik"
+
+#: widgets/widget-pricing-list.php:139
+msgid "Badge:"
+msgstr "Značka:"
+
+#: widgets/widget-pricing-list.php:147
+msgid "Price:"
+msgstr "Cijena:"
+
+#: widgets/widget-skype.php:19
+msgid "Skype"
+msgstr "Skype"
+
+#: widgets/widget-skype.php:20
+msgid "Linkable block with Skype or telephone icon."
+msgstr "Blok s linkom i ikonom Skypea ili telefona."
+
+#: widgets/widget-skype.php:95
+msgid "Skype username:"
+msgstr "Skype korisničko ime:"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: widgets/widget-skype.php:97
+#, php-format
+msgid "Examples of use: %1$sskype:your_skype_username%2$s or %1$stel:your_phone_number%2$s."
+msgstr "Primjeri upotrebe: %1$sskype:your_skype_username%2$s ili %1$stel:your_phone_number%2$s."
+
+#: widgets/widget-social-icons.php:23
+msgid "Social Icons"
+msgstr "Ikone društvenih mreža"
+
+#: widgets/widget-social-icons.php:158
+msgid "Social icons"
+msgstr "Ikone društvenih mreža"
+
+#: widgets/widget-steps.php:18
+msgid "Steps"
+msgstr "Koraci"
+
+#: widgets/widget-steps.php:19
+msgid "Displays multiple steps for your process."
+msgstr "Prikazuje više koraka vašeg procesa."
+
+#: widgets/widget-steps.php:201
+msgid "Steps:"
+msgstr "Koraci:"
+
+#: widgets/widget-steps.php:225
+msgid "Step:"
+msgstr "Korak:"
+
+#: widgets/widget-steps.php:239
+msgid "Remove Step"
+msgstr "Ukloni korak"
+
+#: widgets/widget-steps.php:246
+msgid "Add New Step"
+msgstr "Dodaj novi korak"
+
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
+msgid "Testimonials"
+msgstr "Preporuke"
+
+#: widgets/widget-testimonials.php:330
+msgid "Testimonial"
+msgstr "Preporuka"
+
+#. translators: The testimonial's quoted text, not a price quote.
+#: widgets/widget-testimonials.php:337
+msgid "Quote:"
+msgstr "Citat:"
+
+#: widgets/widget-testimonials.php:342
+msgid "Author:"
+msgstr "Autor:"
+
+#: widgets/widget-testimonials.php:348
+msgid "Author description:"
+msgstr "Opis autora:"
+
+#: widgets/widget-testimonials.php:355
+msgid "Author avatar:"
+msgstr "Avatar autora:"
+
+#: widgets/widget-testimonials.php:378
+msgid "Remove Testimonial"
+msgstr "Ukloni preporuku"
+
+#: widgets/widget-testimonials.php:390
+msgid "Add New Testimonial"
+msgstr "Dodaj novu preporuku"

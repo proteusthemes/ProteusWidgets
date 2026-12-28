@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://support.proteusthemes.com/\n"
 "POT-Creation-Date: 2026-12-18T23:51:05+00:00\n"
-"PO-Revision-Date: 2026-12-20 02:54+0000\n"
+"PO-Revision-Date: 2026-12-26 14:36+0000\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
 "MIME-Version: 1.0\n"
@@ -153,7 +153,7 @@ msgstr "Banner"
 
 #: widgets/widget-banner.php:21
 msgid "Linkable block with title and content."
-msgstr "Blocco collegabile con titolo e contenuto."
+msgstr "Blocco cliccabile con titolo e contenuto."
 
 #: widgets/widget-banner.php:99 widgets/widget-brochure-box.php:111 widgets/widget-icon-box.php:133 widgets/widget-social-icons.php:153
 msgid "Open link in new tab"
@@ -251,7 +251,7 @@ msgstr "Con immagine grande"
 
 #: widgets/widget-featured-page.php:197
 msgid "With small picture, inline"
-msgstr "Con immagine piccola, in linea"
+msgstr "Con immagine piccola accanto al testo"
 
 #: widgets/widget-featured-page.php:205
 msgid "Show read more link?"
@@ -259,7 +259,7 @@ msgstr "Mostrare «Leggi di più»?"
 
 #: widgets/widget-featured-page.php:211 widgets/widget-latest-news.php:229
 msgid "Read more text:"
-msgstr "Testo leggi di più:"
+msgstr "Testo «Leggi di più»:"
 
 #. translators: 1: opening link tag, 2: closing link tag.
 #: widgets/widget-featured-page.php:224
@@ -340,7 +340,7 @@ msgstr "Casella icona"
 
 #: widgets/widget-icon-box.php:23
 msgid "Linkable block with title, text and font awesome icon."
-msgstr "Blocco collegabile con titolo, testo e icona font awesome."
+msgstr "Blocco cliccabile con titolo, testo e icona font awesome."
 
 #: widgets/widget-icon-box.php:121 widgets/widget-person-profile.php:470
 msgid "Text:"
@@ -364,7 +364,11 @@ msgstr "Ultime notizie"
 
 #: widgets/widget-latest-news.php:17
 msgid "Displays one or more latest posts."
-msgstr "Mostra uno o più degli ultimi post."
+msgstr "Mostra uno o più degli ultimi articoli."
+
+#: widgets/widget-latest-news.php:30
+msgid "More news"
+msgstr "Altre notizie"
 
 #. translators: Followed by the post author's name.
 #: widgets/widget-latest-news.php:105
@@ -377,19 +381,19 @@ msgstr "Visualizzazione:"
 
 #: widgets/widget-latest-news.php:206
 msgid "Box (one post)"
-msgstr "Casella (un post)"
+msgstr "Casella (un articolo)"
 
 #: widgets/widget-latest-news.php:208
 msgid "Featured (one post)"
-msgstr "In evidenza (un post)"
+msgstr "In evidenza (un articolo)"
 
 #: widgets/widget-latest-news.php:210
 msgid "Inline (multiple posts)"
-msgstr "In linea (più post)"
+msgstr "Elenco compatto (più articoli)"
 
 #: widgets/widget-latest-news.php:215 widgets/widget-latest-news.php:298
 msgid "Post order number from:"
-msgstr "Numero ordine post da:"
+msgstr "Numero d'ordine articoli da:"
 
 #. translators: End of a range of post numbers. Follows "Post order number from:".
 #: widgets/widget-latest-news.php:218
@@ -402,7 +406,7 @@ msgstr "Collegamento ad altre notizie:"
 
 #: widgets/widget-latest-news.php:235
 msgid "Posts from (author):"
-msgstr "Post di (autore):"
+msgstr "Articoli di (autore):"
 
 #: widgets/widget-latest-news.php:237
 msgid "All users"
@@ -410,7 +414,7 @@ msgstr "Tutti gli utenti"
 
 #: widgets/widget-latest-news.php:247
 msgid "Posts from (category):"
-msgstr "Post di (categoria):"
+msgstr "Articoli di (categoria):"
 
 #: widgets/widget-latest-news.php:249
 msgid "All categories"
@@ -418,7 +422,7 @@ msgstr "Tutte le categorie"
 
 #: widgets/widget-latest-news.php:281 widgets/widget-latest-news.php:294
 msgid "Post order number:"
-msgstr "Numero ordine post:"
+msgstr "Numero d'ordine articolo:"
 
 #: widgets/widget-number-counter.php:18
 msgid "Number Counter"
@@ -509,7 +513,7 @@ msgstr "aperto"
 #. translators: Shown between the opening time and the closing time.
 #: widgets/widget-opening-time.php:228
 msgid "to"
-msgstr "a"
+msgstr "alle"
 
 #: widgets/widget-opening-time.php:234
 msgid "Separator between hours:"
@@ -722,7 +726,7 @@ msgstr "Skype"
 
 #: widgets/widget-skype.php:20
 msgid "Linkable block with Skype or telephone icon."
-msgstr "Blocco collegabile con icona Skype o telefono"
+msgstr "Blocco cliccabile con icona Skype o telefono."
 
 #: widgets/widget-skype.php:95
 msgid "Skype username:"
@@ -766,7 +770,7 @@ msgstr "Rimuovi passaggio"
 msgid "Add New Step"
 msgstr "Aggiungi nuovo passaggio"
 
-#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:321
+#: widgets/widget-testimonials.php:42 widgets/widget-testimonials.php:82 widgets/widget-testimonials.php:203 widgets/widget-testimonials.php:255 widgets/widget-testimonials.php:321
 msgid "Testimonials"
 msgstr "Referenze"
 
